@@ -274,6 +274,8 @@ def render_html(report, groups):
             meta_html += '<br>发表形式：' + esc(p.get('publication_label', '待核对'))
             meta_html += '<br>中科院分区：' + esc(p.get('cas_partition', '待核验'))
             meta_html += '<br>JCR分区：' + esc(p.get('jcr_quartile', '待核验'))
+            if p.get('journal_partition_note'):
+                meta_html += '<br>分区补充说明：' + esc(p['journal_partition_note'])
             if p.get('abstract_status') == 'not_provided':
                 abs_html = '<div class="p-abs">PubMed 未提供摘要，可查看期刊正文。发表形式不代表是否含原始数据。</div>'
             for related in p.get('related_articles', []):
@@ -345,7 +347,7 @@ def build_notion_children(report):
                 if line:
                     b = text_block("bulleted_list_item", line)
                     if b: blocks.append(b)
-            for label, key in [('中科院分区', 'cas_partition'), ('JCR分区', 'jcr_quartile')]:
+            for label, key in [('中科院分区', 'cas_partition'), ('JCR分区', 'jcr_quartile'), ('分区补充说明', 'journal_partition_note')]:
                 if p.get(key):
                     blocks.append(text_block('bulleted_list_item', label + '：' + p[key]))
             if p.get("abstract"):
@@ -387,7 +389,10 @@ def candidate_markdown(report, heading='每周文献候选', scope='不限期刊
         lines += [f"{index}. [{title}]({paper['url']})",
                   f"   {paper['journal']} · {paper['pubdate']} · {paper.get('publication_label','待核对')}",
                   f"   中科院分区：{paper.get('cas_partition', '待核验')}",
-                  f"   JCR分区：{paper.get('jcr_quartile', '待核验')}", '']
+                  f"   JCR分区：{paper.get('jcr_quartile', '待核验')}"]
+        if paper.get('journal_partition_note'):
+            lines.append('   分区补充说明：'+paper['journal_partition_note'])
+        lines.append('')
     return '\n'.join(lines)
 
 

@@ -136,7 +136,8 @@ def paper_fields(paper, fields):
         '优先级': paper.get('priority', '浏览'), '相关度得分': paper.get('relevance_score', 0),
         '日报日期': stamp, '首次发现日期': stamp, '已读': False,
         '发表形式（自动）': paper.get('publication_label', ''),
-        '中科院分区': rankings['cas_partition'], 'JCR分区': rankings['jcr_quartile']}
+        '中科院分区': rankings['cas_partition'], 'JCR分区': rankings['jcr_quartile'],
+        '分区补充说明': rankings.get('journal_partition_note', '')}
     for source, target in [('title_zh', '中文标题'), ('abstract_zh', '中文摘要')]:
         translated = paper.get(source, '')
         if translated and len(re.findall(r'[\u4e00-\u9fff]', translated)) / len(translated) >= .15:

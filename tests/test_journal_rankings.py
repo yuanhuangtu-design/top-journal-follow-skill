@@ -106,6 +106,35 @@ class JournalRankingTests(unittest.TestCase):
         self.assertTrue(generated_pending_ranking('2026发布版（2025数据）｜待核验（JCR资料未匹配）'))
         self.assertFalse(generated_pending_ranking('人工备注：待核验（期刊资料未覆盖）'))
 
+    def test_citescore_note_does_not_turn_unknown_cas_or_jcr_into_q1(self):
+        paper = {'journal': 'AJOB neuroscience', 'issns': ['2150-7759']}
+        result = rankings.paper_rankings(paper)
+        self.assertEqual(result['ranking_status'], 'unverified')
+        self.assertIn('待核验', result['cas_partition'])
+        self.assertIn('待核验', result['jcr_quartile'])
+        self.assertIn('CiteScore=12.3', result['journal_partition_note'])
+        from review_selection import decision
+        self.assertEqual(decision(paper, {'cas_version':'2025','cas_major_partition':1}), 'cas_unverified')
+
+    def test_note_is_written_to_its_own_optional_field(self):
+        fields = {'中科院分区':1,'JCR分区':1,'分区补充说明':1}
+        result = paper_fields({'pmid':'43055733','journal':'AJOB neuroscience','first_seen':'2026-11-30'}, fields)
+        self.assertIn('最佳学科分区Q1', result['分区补充说明'])
+        self.assertIn('待核验', result['中科院分区'])
+        self.assertIn('待核验', result['JCR分区'])
+
+    def test_verified_primary_rankings_take_precedence_over_reference_metrics(self):
+        catalog = copy.deepcopy(CATALOG)
+        catalog['journals'].append({'names':['AJOB neuroscience'],'issns':['2150-7759'],
+            'cas':'2025版｜医学｜2区','jcr':'2026发布版（2025数据）｜NEUROSCIENCES：Q3'})
+        encoded = base64.b64encode(gzip.compress(json.dumps(catalog).encode())).decode()
+        with patch.dict(os.environ, {'JOURNAL_RANKINGS_B64':encoded}):
+            rankings.load_catalog.cache_clear()
+            result = rankings.paper_rankings({'journal':'AJOB neuroscience'})
+        self.assertEqual(result['cas_partition'],'2025版｜医学｜2区')
+        self.assertTrue(result['jcr_quartile'].endswith('Q3'))
+        self.assertIn('CiteScore', result['journal_partition_note'])
+
 
 if __name__ == '__main__':
     unittest.main()
