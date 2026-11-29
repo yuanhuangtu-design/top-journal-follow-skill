@@ -104,13 +104,14 @@ class ReviewSelectionTests(unittest.TestCase):
         config['group_ranking_filters'] = {'ER': POLICY}
         self.assertNotEqual(before,retrieval_policy.fingerprint(config,'ER'))
 
-    def test_selected_collection_keeps_daily_report_and_progress_unchanged(self):
+    def check_selected_collection(self, group):
         root = Path(self.directory.name)
         (root/'reports').mkdir()
         for name in ('latest.json','search_progress.json'):
             (root/'reports'/name).write_text('sentinel',encoding='utf-8')
-        config = {'group_queries':{'ER':'epilep*[Title/Abstract] AND Review[pt]'},
-                  'group_ranking_filters':{'ER':POLICY}, 'group_labels':{'ER':'Reviews'},
+        config = {'group_queries':{'ER':'epilep*[Title/Abstract] AND Review[pt]', 'A':'epilep*[Title/Abstract]'},
+                  'journals':{'ER':'','A':'High Review'},
+                  'group_ranking_filters':{'ER':POLICY}, 'group_labels':{'ER':'Reviews','A':'Main'},
                   'relevance_boost_words':[]}
         config_path = root/'config.json'
         config_path.write_text(json.dumps(config),encoding='utf-8')
@@ -121,10 +122,13 @@ class ReviewSelectionTests(unittest.TestCase):
         def filter_result(result, group, policy, date, **kwargs):
             return selection.select_group(result,group,policy,date,self.path,**kwargs)
         diag = {'verified':True,'status':'ok','pending':0}
-        with patch.object(sys,'argv',['import_review.py','--pmids','1']), \
+        paper = self.paper('1')
+        if group == 'A':
+            paper['publication_types'] = ['Journal Article']
+        with patch.object(sys,'argv',['import_review.py','--pmids','1','--group',group]), \
              patch.object(run_daily,'BASE_DIR',str(root)), \
              patch.object(run_daily,'CONFIG_PATH',str(config_path)), \
-             patch.object(run_daily,'run_search',return_value=self.result([self.paper('1')])), \
+             patch.object(run_daily,'run_search',return_value=self.result([paper])) as search_call, \
              patch.object(run_daily,'translate_with_timeout',return_value='中文摘要'), \
              patch.object(import_review,'prepare_titles',side_effect=translate_titles), \
              patch.object(import_review,'select_group',side_effect=filter_result), \
@@ -132,9 +136,29 @@ class ReviewSelectionTests(unittest.TestCase):
              patch.object(run_daily,'write_feishu',return_value=(1,1,diag)) as writer:
             import_review.main()
         self.assertEqual(writer.call_count,1)
-        self.assertTrue((root/'reports/selected_reviews_latest.json').exists())
+        name = 'selected_reviews_latest.json' if group == 'ER' else 'selected_papers_latest.json'
+        self.assertTrue((root/'reports'/name).exists())
+        query, journals, *_ = search_call.call_args.args
+        self.assertEqual(journals, config['journals'][group])
+        self.assertEqual('Review[pt]' in query, group == 'ER')
         for name in ('latest.json','search_progress.json'):
             self.assertEqual((root/'reports'/name).read_text(encoding='utf-8'),'sentinel')
+
+    def test_selected_collection_keeps_daily_report_and_progress_unchanged(self):
+        self.check_selected_collection('ER')
+
+    def test_selected_original_research_uses_main_query_and_journal_list(self):
+        self.check_selected_collection('A')
+
+    def test_main_collection_stops_if_journal_scope_is_missing(self):
+        config_path = Path(self.directory.name)/'config.json'
+        config_path.write_text(json.dumps({'group_queries':{'A':'epilep*[Title/Abstract]'}}),encoding='utf-8')
+        with patch.object(sys,'argv',['import_review.py','--pmids','1','--group','A']), \
+             patch.object(run_daily,'CONFIG_PATH',str(config_path)), \
+             patch.object(run_daily,'run_search') as search_call:
+            with self.assertRaisesRegex(RuntimeError,'journal list is missing'):
+                import_review.main()
+        search_call.assert_not_called()
 
 
 if __name__ == '__main__':
