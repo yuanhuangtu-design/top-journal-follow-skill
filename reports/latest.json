@@ -1,10 +1,10 @@
 {
   "meta": {
-    "report_date": "2026-11-28",
-    "target_edat": "2026-11-27",
+    "report_date": "2026-11-29",
+    "target_edat": "2026-11-28",
     "pipeline": "PubMed E-utilities",
     "source": "NCBI PubMed（GitHub Actions 定时抓取）",
-    "generated_at": "2026-11-28 03:24:37",
+    "generated_at": "2026-11-29 02:17:17",
     "strategy_version": "2026-11-27-cas1-reviews-v1",
     "priority_note": "自动相关度仅作推荐；必读由读者判断",
     "search_complete": true,
@@ -15,26 +15,24 @@
       "unverified_pmids": [
         "43100212",
         "43097289",
-        "43088379",
-        "43078685",
-        "43078576"
+        "43088379"
       ]
     },
     "title_translation_diag": {
       "status": "ok",
       "missing_title_pmids": [],
       "pending_titles": 0,
-      "cached_titles": 392
+      "cached_titles": 401
     },
     "feishu_diag": {
       "status": "ok",
       "stage": "complete",
-      "searched": 48,
-      "created": 11,
-      "expected": 11,
+      "searched": 35,
+      "created": 9,
+      "expected": 9,
       "verified": true,
-      "candidates": 48,
-      "dedup_skipped": 37,
+      "candidates": 35,
+      "dedup_skipped": 26,
       "rankings_updated": 0,
       "titles_updated": 0,
       "missing_titles": 0,
@@ -53,9 +51,9 @@
         "43102933"
       ],
       "status": "ok",
-      "edat_start": "2026-11-25",
-      "edat_end": "2026-11-27",
-      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])) AND (\"2026-11-25\"[EDAT] : \"2026-11-27\"[EDAT])) AND (\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Med\"[Journal] OR \"Nat Neurosci\"[Journal] OR \"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Lancet Neurol\"[Journal] OR \"JAMA Neurol\"[Journal] OR \"Ann Neurol\"[Journal] OR \"Neurology\"[Journal] OR \"J Neurol Neurosurg Psychiatry\"[Journal] OR \"Stroke\"[Journal] OR \"Mol Neurodegener\"[Journal] OR \"Acta Neuropathol\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Cell Rep Med\"[Journal] OR \"Transl Neurodegener\"[Journal] OR \"eLife\"[Journal] OR \"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal])"
+      "edat_start": "2026-11-26",
+      "edat_end": "2026-11-28",
+      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])) AND (\"2026-11-26\"[EDAT] : \"2026-11-28\"[EDAT])) AND (\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Med\"[Journal] OR \"Nat Neurosci\"[Journal] OR \"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Lancet Neurol\"[Journal] OR \"JAMA Neurol\"[Journal] OR \"Ann Neurol\"[Journal] OR \"Neurology\"[Journal] OR \"J Neurol Neurosurg Psychiatry\"[Journal] OR \"Stroke\"[Journal] OR \"Mol Neurodegener\"[Journal] OR \"Acta Neuropathol\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Cell Rep Med\"[Journal] OR \"Transl Neurodegener\"[Journal] OR \"eLife\"[Journal] OR \"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal])"
     },
     {
       "group": "B1",
@@ -63,6 +61,14 @@
       "count": 24,
       "total": 24,
       "pmids": [
+        "43106154",
+        "43106153",
+        "43106151",
+        "43106127",
+        "43106125",
+        "43106108",
+        "43106051",
+        "43103802",
         "43100068",
         "43099988",
         "43099979",
@@ -78,58 +84,40 @@
         "43097103",
         "43096994",
         "43096886",
-        "43095916",
-        "43085042",
-        "43085041",
-        "43085040",
-        "43084233",
-        "43084225",
-        "43084179",
-        "43084051",
-        "43077845"
+        "43095916"
       ],
       "status": "ok",
-      "edat_start": "2026-11-25",
-      "edat_end": "2026-11-27",
-      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])) AND (\"2026-11-25\"[EDAT] : \"2026-11-27\"[EDAT])) AND (\"Epilepsia\"[Journal] OR \"Epilepsy Behav\"[Journal] OR \"Seizure\"[Journal] OR \"Epilepsy Res\"[Journal] OR \"Epileptic Disord\"[Journal] OR \"Epilepsia Open\"[Journal])"
+      "edat_start": "2026-11-26",
+      "edat_end": "2026-11-28",
+      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])) AND (\"2026-11-26\"[EDAT] : \"2026-11-28\"[EDAT])) AND (\"Epilepsia\"[Journal] OR \"Epilepsy Behav\"[Journal] OR \"Seizure\"[Journal] OR \"Epilepsy Res\"[Journal] OR \"Epileptic Disord\"[Journal] OR \"Epilepsia Open\"[Journal])"
     },
     {
       "group": "B2",
       "label": "神经科学刊 × Epilepsy",
-      "count": 2,
-      "total": 2,
-      "pmids": [
-        "43085725",
-        "43078202"
-      ],
+      "count": 0,
+      "total": 0,
+      "pmids": [],
       "status": "ok",
-      "edat_start": "2026-11-25",
-      "edat_end": "2026-11-27",
-      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])) AND (\"2026-11-25\"[EDAT] : \"2026-11-27\"[EDAT])) AND (\"Brain Stimul\"[Journal] OR \"J Neurosci\"[Journal] OR \"Mol Psychiatry\"[Journal] OR \"Brain Behav Immun\"[Journal] OR \"J Neuroinflammation\"[Journal])"
+      "edat_start": "2026-11-26",
+      "edat_end": "2026-11-28",
+      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])) AND (\"2026-11-26\"[EDAT] : \"2026-11-28\"[EDAT])) AND (\"Brain Stimul\"[Journal] OR \"J Neurosci\"[Journal] OR \"Mol Psychiatry\"[Journal] OR \"Brain Behav Immun\"[Journal] OR \"J Neuroinflammation\"[Journal])"
     },
     {
       "group": "C",
       "label": "脑电信号分析方法",
-      "count": 6,
-      "total": 6,
-      "pmids": [
-        "43085474",
-        "43084852",
-        "43084850",
-        "43077841",
-        "43077836",
-        "43077834"
-      ],
+      "count": 0,
+      "total": 0,
+      "pmids": [],
       "status": "ok",
-      "edat_start": "2026-11-25",
-      "edat_end": "2026-11-27",
-      "query": "(((electroencephalograph*[Title/Abstract] OR intracranial EEG[Title/Abstract] OR intracranial eeg[Title/Abstract] OR SEEG[Title/Abstract] OR \"local field potential\"[Title/Abstract] OR LFP[Title/Abstract] OR electrocorticograph*[Title/Abstract] OR ECoG[Title/Abstract] OR \"high-frequency oscillation\"[Title/Abstract] OR \"high frequency oscillation\"[Title/Abstract] OR HFO[Title/Abstract] OR \"multi-unit activity\"[Title/Abstract] OR MUA[Title/Abstract] OR \"neural signal\"[Title/Abstract] OR \"signal processing\"[Title/Abstract] OR (\"deep learning\"[Title/Abstract] AND EEG[Title/Abstract]))) AND (\"2026-11-25\"[EDAT] : \"2026-11-27\"[EDAT])) AND (\"Clin Neurophysiol\"[Journal] OR \"J Neurophysiol\"[Journal] OR \"J Neural Eng\"[Journal] OR \"NeuroImage\"[Journal] OR \"Brain Topogr\"[Journal] OR \"J Clin Neurophysiol\"[Journal] OR \"Neuromodulation\"[Journal] OR \"J Neurosci Methods\"[Journal] OR \"J Neuroeng Rehabil\"[Journal] OR \"IEEE Trans Neural Syst Rehabil Eng\"[Journal])"
+      "edat_start": "2026-11-26",
+      "edat_end": "2026-11-28",
+      "query": "(((electroencephalograph*[Title/Abstract] OR intracranial EEG[Title/Abstract] OR intracranial eeg[Title/Abstract] OR SEEG[Title/Abstract] OR \"local field potential\"[Title/Abstract] OR LFP[Title/Abstract] OR electrocorticograph*[Title/Abstract] OR ECoG[Title/Abstract] OR \"high-frequency oscillation\"[Title/Abstract] OR \"high frequency oscillation\"[Title/Abstract] OR HFO[Title/Abstract] OR \"multi-unit activity\"[Title/Abstract] OR MUA[Title/Abstract] OR \"neural signal\"[Title/Abstract] OR \"signal processing\"[Title/Abstract] OR (\"deep learning\"[Title/Abstract] AND EEG[Title/Abstract]))) AND (\"2026-11-26\"[EDAT] : \"2026-11-28\"[EDAT])) AND (\"Clin Neurophysiol\"[Journal] OR \"J Neurophysiol\"[Journal] OR \"J Neural Eng\"[Journal] OR \"NeuroImage\"[Journal] OR \"Brain Topogr\"[Journal] OR \"J Clin Neurophysiol\"[Journal] OR \"Neuromodulation\"[Journal] OR \"J Neurosci Methods\"[Journal] OR \"J Neuroeng Rehabil\"[Journal] OR \"IEEE Trans Neural Syst Rehabil Eng\"[Journal])"
     },
     {
       "group": "D",
       "label": "闭环神经调控 · Closed-loop Neuromodulation",
-      "count": 12,
-      "total": 12,
+      "count": 8,
+      "total": 8,
       "pmids": [
         "43102845",
         "43100290",
@@ -138,16 +126,12 @@
         "43097289",
         "43092674",
         "43088379",
-        "43088000",
-        "43084793",
-        "43080516",
-        "43078685",
-        "43078576"
+        "43088000"
       ],
       "status": "ok",
-      "edat_start": "2026-11-25",
-      "edat_end": "2026-11-27",
-      "query": "(((\"closed-loop\"[Title/Abstract] OR \"closed loop\"[Title/Abstract] OR \"close-loop\"[Title/Abstract] OR \"responsive neurostimulation\"[Title/Abstract] OR \"adaptive deep brain stimulation\"[Title/Abstract] OR \"adaptive neurostimulation\"[Title/Abstract] OR \"adaptive stimulation\"[Title/Abstract] OR \"feedback-controlled\"[Title/Abstract] OR \"feedback controlled\"[Title/Abstract] OR \"EEG-triggered\"[Title/Abstract] OR \"biomarker-driven\"[Title/Abstract] OR \"seizure-triggered\"[Title/Abstract] OR \"ictal-triggered\"[Title/Abstract] OR \"state-dependent\"[Title/Abstract]) AND (\"neuromodulation\"[Title/Abstract] OR \"neurostimulation\"[Title/Abstract] OR \"brain stimulation\"[Title/Abstract] OR \"deep brain stimulation\"[Title/Abstract] OR \"vagus nerve stimulation\"[Title/Abstract] OR \"vagal nerve stimulation\"[Title/Abstract] OR \"responsive neurostimulation\"[Title/Abstract] OR \"transcranial magnetic stimulation\"[Title/Abstract] OR \"transcranial electrical stimulation\"[Title/Abstract] OR \"transcranial direct current stimulation\"[Title/Abstract] OR \"focused ultrasound stimulation\"[Title/Abstract] OR \"ultrasound neuromodulation\"[Title/Abstract] OR \"low-intensity focused ultrasound\"[Title/Abstract] OR \"low intensity focused ultrasound\"[Title/Abstract] OR \"transcranial ultrasound\"[Title/Abstract] OR \"cortical stimulation\"[Title/Abstract] OR \"thalamic stimulation\"[Title/Abstract] OR \"hippocampal stimulation\"[Title/Abstract])) AND (\"2026-11-25\"[EDAT] : \"2026-11-27\"[EDAT]))"
+      "edat_start": "2026-11-26",
+      "edat_end": "2026-11-28",
+      "query": "(((\"closed-loop\"[Title/Abstract] OR \"closed loop\"[Title/Abstract] OR \"close-loop\"[Title/Abstract] OR \"responsive neurostimulation\"[Title/Abstract] OR \"adaptive deep brain stimulation\"[Title/Abstract] OR \"adaptive neurostimulation\"[Title/Abstract] OR \"adaptive stimulation\"[Title/Abstract] OR \"feedback-controlled\"[Title/Abstract] OR \"feedback controlled\"[Title/Abstract] OR \"EEG-triggered\"[Title/Abstract] OR \"biomarker-driven\"[Title/Abstract] OR \"seizure-triggered\"[Title/Abstract] OR \"ictal-triggered\"[Title/Abstract] OR \"state-dependent\"[Title/Abstract]) AND (\"neuromodulation\"[Title/Abstract] OR \"neurostimulation\"[Title/Abstract] OR \"brain stimulation\"[Title/Abstract] OR \"deep brain stimulation\"[Title/Abstract] OR \"vagus nerve stimulation\"[Title/Abstract] OR \"vagal nerve stimulation\"[Title/Abstract] OR \"responsive neurostimulation\"[Title/Abstract] OR \"transcranial magnetic stimulation\"[Title/Abstract] OR \"transcranial electrical stimulation\"[Title/Abstract] OR \"transcranial direct current stimulation\"[Title/Abstract] OR \"focused ultrasound stimulation\"[Title/Abstract] OR \"ultrasound neuromodulation\"[Title/Abstract] OR \"low-intensity focused ultrasound\"[Title/Abstract] OR \"low intensity focused ultrasound\"[Title/Abstract] OR \"transcranial ultrasound\"[Title/Abstract] OR \"cortical stimulation\"[Title/Abstract] OR \"thalamic stimulation\"[Title/Abstract] OR \"hippocampal stimulation\"[Title/Abstract])) AND (\"2026-11-26\"[EDAT] : \"2026-11-28\"[EDAT]))"
     },
     {
       "group": "E",
@@ -156,9 +140,9 @@
       "total": 0,
       "pmids": [],
       "status": "ok",
-      "edat_start": "2026-11-25",
-      "edat_end": "2026-11-27",
-      "query": "(((hyperexcitab*[Title/Abstract] OR \"excitation-inhibition\"[Title/Abstract] OR \"excitation inhibition\"[Title/Abstract] OR \"excitatory-inhibitory\"[Title/Abstract]) AND (neuron*[Title/Abstract] OR \"spiking network\"[Title/Abstract]) AND (model*[Title/Abstract] OR simulat*[Title/Abstract] OR inferen*[Title/Abstract] OR compensat*[Title/Abstract] OR homeosta*[Title/Abstract])) AND (\"2026-11-25\"[EDAT] : \"2026-11-27\"[EDAT])) AND (\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Nat Neurosci\"[Journal] OR \"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Nat Commun\"[Journal] OR \"eLife\"[Journal] OR \"J Neurosci\"[Journal] OR \"J Neural Eng\"[Journal] OR \"PLoS Comput Biol\"[Journal] OR \"Neural Comput\"[Journal])"
+      "edat_start": "2026-11-26",
+      "edat_end": "2026-11-28",
+      "query": "(((hyperexcitab*[Title/Abstract] OR \"excitation-inhibition\"[Title/Abstract] OR \"excitation inhibition\"[Title/Abstract] OR \"excitatory-inhibitory\"[Title/Abstract]) AND (neuron*[Title/Abstract] OR \"spiking network\"[Title/Abstract]) AND (model*[Title/Abstract] OR simulat*[Title/Abstract] OR inferen*[Title/Abstract] OR compensat*[Title/Abstract] OR homeosta*[Title/Abstract])) AND (\"2026-11-26\"[EDAT] : \"2026-11-28\"[EDAT])) AND (\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Nat Neurosci\"[Journal] OR \"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Nat Commun\"[Journal] OR \"eLife\"[Journal] OR \"J Neurosci\"[Journal] OR \"J Neural Eng\"[Journal] OR \"PLoS Comput Biol\"[Journal] OR \"Neural Comput\"[Journal])"
     },
     {
       "group": "R",
@@ -166,41 +150,39 @@
       "count": 2,
       "total": 2,
       "pmids": [
-        "43086462",
-        "43078909"
+        "43104072",
+        "43086462"
       ],
       "status": "ok",
-      "edat_start": "2026-11-25",
-      "edat_end": "2026-11-27",
-      "query": "(((\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type])) AND (\"2026-11-25\"[EDAT] : \"2026-11-27\"[EDAT])) AND (\"Nat Rev Neurosci\"[Journal])"
+      "edat_start": "2026-11-26",
+      "edat_end": "2026-11-28",
+      "query": "(((\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type])) AND (\"2026-11-26\"[EDAT] : \"2026-11-28\"[EDAT])) AND (\"Nat Rev Neurosci\"[Journal])"
     },
     {
       "group": "ER",
       "label": "癫痫综述（不限期刊 · 中科院2025大类一区）",
-      "count": 1,
-      "total": 41,
-      "pmids": [
-        "43084901"
-      ],
+      "count": 0,
+      "total": 36,
+      "pmids": [],
       "status": "ok",
-      "edat_start": "2026-11-25",
-      "edat_end": "2026-11-27",
-      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms]) AND (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type])) AND (\"2026-11-25\"[EDAT] : \"2026-11-27\"[EDAT]))",
+      "edat_start": "2026-11-26",
+      "edat_end": "2026-11-28",
+      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms]) AND (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type])) AND (\"2026-11-26\"[EDAT] : \"2026-11-28\"[EDAT]))",
       "ranking_selection": {
         "policy": {
           "cas_version": "2025",
           "cas_major_partition": 1
         },
-        "source_retrieved": 41,
-        "source_total": 41,
-        "qualified_current": 1,
+        "source_retrieved": 36,
+        "source_total": 36,
+        "qualified_current": 0,
         "promoted_candidates": 0,
         "cas_not_1": 6,
-        "cas_unverified": 34
+        "cas_unverified": 30
       }
     }
   ],
-  "dedup_total": 48,
+  "dedup_total": 35,
   "papers": [
     {
       "index": 1,
@@ -222,10 +204,10 @@
       "issns": [
         "2375-2548"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43102933/",
       "abstract": "AMPA receptors (AMPARs) facilitate fast excitatory neurotransmission, while their dysregulation is associated with neurological conditions, including epilepsy, schizophrenia, and Alzheimer's disease. AMPARs coassemble with auxiliary subunits, proteins at the periphery of the transmembrane domain that modulate receptor trafficking, localization, and kinetics. The most abundant auxiliary subunits are transmembrane AMPAR regulatory proteins (TARPs), which are subdivided into type I (γ2, γ3, γ4, and γ8) and type II (γ5 and γ7). Here, we used cryo-electron microscopy, electrophysiology, and molecular dynamics simulations to uncover the mechanisms of GluA1 AMPAR modulation by TARPs γ4 and γ7. We find that the divergent effects of γ4 and γ7 are associated with distinct interfaces between TARP extracellular domains and GluA1 ligand-binding domains, driven by structurally distinct extracellular helix orientation and β-sheet architecture. By completing the TARP structural library, this study provides a framework for understanding how different TARP architectures reshape distinct transitions within the AMPAR gating cycle.",
-      "abstract_zh": "AMPA受体（AMPAR）促进快速兴奋性神经递质传递，而其功能失调与神经系统疾病相关，包括癫痫、精神分裂症和阿尔茨海默病。AMPAR与辅助亚基（位于跨膜结构域外周的蛋白质）共同组装，这些蛋白质调节受体的转运、定位和动力学。最丰富的辅助亚基是跨膜AMPAR调节蛋白（TARPs），\n其又细分为I型（γ2、γ3、γ4和γ8）和II型（γ5和γ7）。在此，我们使用冷冻电子显微镜、电生理学和分子动力学模拟来揭示TARP γ4和γ7对GluA1 AMPAR的调节机制。我们发现，γ4和γ7的不同作用与TARP胞外域和GluA1配体结合域之间不同的界面相关，这些界面由结构上不同的胞外h驱动。\nα螺旋取向和β折叠结构。通过完成TARP结构库，本研究为理解不同的TARP结构如何重塑AMPAR门控循环中的不同转变提供了框架。",
+      "abstract_zh": "AMPA受体（AMPAR）促进快速兴奋性神经递质传递，而其功能失调与神经系统疾病相关，包括癫痫、精神分裂症和阿尔茨海默病。AMPAR与辅助亚基（位于跨膜结构域外周的蛋白质）共同组装，这些蛋白质调节受体的转运、定位和动力学。最丰富的辅助亚基是跨膜AMPAR调节蛋白（TARPs），\n其又细分为I型（γ2、γ3、γ4和γ8）和II型（γ5和γ7）。在此，我们使用冷冻电子显微镜、电生理学和分子动力学模拟来揭示TARP γ4和γ7对GluA1 AMPAR的调节机制。我们发现，γ4和γ7的不同作用与TARP胞外域和GluA1配体结合域之间不同的界面相关，这些界面由结构上不同的胞外h驱动。\nα-螺旋取向和β-折叠结构。通过完成TARP结构库，本研究为理解不同的TARP结构如何重塑AMPAR门控循环中的不同转变提供了框架。",
       "hit_groups": [
         "A"
       ],
@@ -247,6 +229,390 @@
     },
     {
       "index": 2,
+      "pmid": "43106154",
+      "title": "Decreased nucleus basalis cholinergic arousal in focal limbic seizures: Inhibitory pathways from the lateral septum.",
+      "title_zh": "局灶性边缘性癫痫发作中基底核胆碱能兴奋性降低：来自外侧隔的抑制通路。",
+      "journal": "Epilepsia",
+      "iso_journal": "Epilepsia",
+      "authors": [
+        "Liu J",
+        "Sieu LA",
+        "Shi I",
+        "Doan V",
+        "Liu S",
+        "Sun C",
+        "Brodovskaya A",
+        "Kapur J",
+        "Cardin JA",
+        "Blumenfeld H"
+      ],
+      "pubdate": "2026 11 28",
+      "doi": "10.1002/epi.70609",
+      "issns": [
+        "0013-9580",
+        "1528-1167"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106154/",
+      "abstract": "OBJECTIVE: Temporal lobe epilepsy is the most common form of focal epilepsy and is characterized by seizures originating from limbic structures, including the hippocampus. Patients with temporal lobe epilepsy often experience impaired consciousness. Recent animal model studies have shown that decreased behavioral responsiveness and cortical slow-wave activity in focal limbic seizures are related to decreased extracellular acetylcholine release in the frontal cortex. But the mechanisms for reduced extracellular acetylcholine in the cortex are not fully understood.\nMETHODS: This study employs an awake behaving mouse model with electrophysiology, calcium and neurotransmitter sensing, and immediate early gene measurements in key network nodes, including nucleus basalis (NB), the major source of acetylcholine in the cortex.\nRESULTS: We demonstrate that decreased NB cholinergic neuronal activity was associated with both increased extracellular γ-aminobutyric acid (GABA) and decreased extracellular glutamate release in NB. Increased GABAergic neuronal activity was seen in the lateral septum, especially somatostatin-containing neurons. Decreased neuronal activity was found in the thalamic paratenial nucleus, which in turn also showed increased extracellular GABA release.\nSIGNIFICANCE: These findings support a candidate circuit mechanism involving parallel pathways that may contribute to NB suppression during focal limbic seizures, with direct inhibition of NB from the lateral septum and indirect reduced excitatory drive to NB via the paratenial nucleus. This work contributes to a deeper understanding of the neural mechanisms of impaired consciousness during focal seizures and may open the way to new treatments for this disorder.",
+      "abstract_zh": "目的：颞叶癫痫是最常见的局灶性癫痫形式，其特征是癫痫发作源自边缘系统结构，包括海马。颞叶癫痫患者通常会出现意识障碍。最近的动物模型研究表明，局灶性边缘系统癫痫发作时行为反应性降低和皮层慢波活动减弱与\n额叶皮层。但皮层中细胞外乙酰胆碱减少的机制尚不完全清楚。\n方法：本研究采用清醒行为小鼠模型，在关键网络节点（包括皮层中乙酰胆碱的主要来源基底核（NB））进行电生理学、钙和神经递质传感以及即刻早期基因测量。\n结果：我们证明，基底核（NB）胆碱能神经元活性降低\n在NB中，ty与细胞外γ-氨基丁酸（GABA）增加和细胞外谷氨酸释放减少均有相关性。在侧隔中观察到GABA能神经元活性增加，特别是含有生长抑素的神经元。在丘脑旁核中发现神经元活动降低，而该核也表现出细胞外GABA释放增加。\n意义：这些发现支持了一种候选环路机制，\n涉及可能有助于在局灶性边缘系统癫痫发作期间抑制NB的平行通路，包括来自侧隔的对NB的直接抑制，以及通过旁隔核对NB的间接性兴奋性驱动的降低。这项工作有助于更深入地了解局灶性癫痫发作期间意识受损的神经机制，并可能为该疾病的全新治疗方法开辟道路。",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 32,
+      "relevance_hits": [
+        "epilepsy",
+        "seizure",
+        "seizures",
+        "temporal lobe",
+        "focal",
+        "responsive",
+        "thalamic"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 3,
+      "pmid": "43106153",
+      "title": "Palliative reoperation with corpus callosotomy and vagus nerve stimulation in drug-resistant epilepsy: A Bayesian meta-analysis of efficacy, safety, and reoperation order.",
+      "title_zh": "对难治性癫痫进行胼胝体切开术和迷走神经刺激术的姑息性再手术：一项关于疗效、安全性和再手术顺序的贝叶斯荟萃分析。",
+      "journal": "Epileptic disorders : international epilepsy journal with videotape",
+      "iso_journal": "Epileptic Disord",
+      "authors": [
+        "Ahmadvand MH",
+        "Delbari P",
+        "Zare AH",
+        "Masoumi H",
+        "Meybodi KT",
+        "Habibi Z"
+      ],
+      "pubdate": "2026 11 28",
+      "doi": "10.1002/epd2.70470",
+      "issns": [
+        "1294-9361",
+        "1950-6945"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106153/",
+      "abstract": "Epilepsy affects over 65 million people globally, with one-third developing drug-resistant epilepsy (DRE). For patients ineligible for focal resection, sequential palliative reoperation deploying vagus nerve stimulation (VNS) and corpus callosotomy (CC) is increasingly considered when monotherapies fail. This systematic review and Bayesian meta-analysis evaluates clinical response, drop-attack control, seizure freedom, and optimal surgical sequencing. Observational surgical cohorts were reviewed per PRISMA guidelines. Dual reviewers independently screened studies and abstracted data. A Bayesian generalized linear mixed model (GLMM) with binomial likelihood and logit link estimated overall responder rates (≥50% reduction), drop-attack response, seizure freedom, and non-response, comparing VNS-last versus CC-last sequences. Eight studies (188 patients, 88.3% pediatric; follow-up 24-108 months) were synthesized. Sequential palliative reoperation yielded a pooled responder rate of 0.635 (95% CrI: 0.363-0.854) and drop-attack responder rate of 0.778 (95% CrI: 0.215-0.973) in CC-last cohorts. Seizure freedom was rare (0.130, 95% CrI: 0.024-0.513), while non-response occurred in 0.212 (95% CrI: 0.057-0.496). Subgroup analysis indicated responder rates of 0.705 (95% CrI: 0.357-0.924) for CC-last versus 0.576 (95% CrI: 0.272-0.844) for VNS-last (posterior probability: 73.6%, odds ~2.8:1). Extensive credible interval overlap and observational confounding by indication denote clinical equipoise. Formal GRADE certainty was low to very low. Sequential palliative reoperation combining CC and VNS provides worthwhile seizure reduction despite rare complete seizure freedom. While Bayesian trends numerically favored CC-last, marked credible interval overlap indicates clinical equipoise; reoperation sequence should be tailored to individual seizure semiology, fall risk, and surgical morbidity rather than presumed pathway superiority.",
+      "abstract_zh": "癫痫影响着全球超过6500万人，其中三分之一的人患有耐药性癫痫（DRE）。对于不适合进行灶性切除的患者，当单药治疗失败时，越来越多地考虑采用迷走神经刺激（VNS）和胼胝体切开术（CC）的序贯性姑息性再手术。这项系统综述和贝叶斯荟萃分析评估了临床缓解、跌倒发作控制、癫痫发作缓解以及最佳手术顺序。\n根据PRISMA指南对观察性手术队列进行了审查。两位审稿人独立筛选研究并提取数据。采用具有二项式似然和logit联系函数的贝叶斯广义线性混合模型（GLMM）估算了总体缓解率（≥50%的降低）、跌倒发作缓解、癫痫发作缓解和无缓解，并比较了VNS-最后与CC-最后序列。八项研究（188例患者，88.3%为儿童；随访24-108个月）\n进行了综合分析。在CC-last队列中，序贯姑息性再次手术的汇总缓解率为0.635（95% CrI：0.363-0.854），跌倒发作缓解率为0.778（95% CrI：0.215-0.973）。无癫痫发作的情况很少见（0.130，95% CrI：0.024-0.513），而无应答率为0.212（95% CrI：0.057-0.496）。亚组分析显示，CC-last的缓解率为0.705（95% CrI：0.357-0.924），而V的缓解率为0.576（95% CrI：0.272-0.844）。\nNS-last（后验概率：73.6%，几率 ~2.8:1）。广泛的可信区间重叠和因适应症导致的观察性混杂因素表明存在临床等效性。正式的GRADE确定性为低至非常低。尽管完全无癫痫发作的情况很少见，但联合CC和VNS的序贯性姑息性再次手术可显著减少癫痫发作。虽然贝叶斯趋势在数值上倾向于CC-last，但显著的可信区间重叠表明临床等效性；\n再次手术的顺序应根据个体癫痫发作的症状学、跌倒风险和手术并发症来确定，而不是根据假定的途径优越性来确定。",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 22,
+      "relevance_hits": [
+        "epilepsy",
+        "seizure",
+        "drug-resistant",
+        "focal",
+        "generalized",
+        "vagus nerve",
+        "stimulation"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "publication_label": "综述",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜4区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 4,
+      "pmid": "43106151",
+      "title": "Reducing public stigma toward people with epilepsy using a brief video-based intervention: Randomized controlled trial.",
+      "title_zh": "使用简短的视频干预措施减少公众对癫痫患者的污名化：随机对照试验。",
+      "journal": "Epilepsia",
+      "iso_journal": "Epilepsia",
+      "authors": [
+        "Loushy I",
+        "Amsalem D",
+        "Skidmore C"
+      ],
+      "pubdate": "2026 11 28",
+      "doi": "10.1002/epi.70585",
+      "issns": [
+        "0013-9580",
+        "1528-1167"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106151/",
+      "abstract": "OBJECTIVES: Public stigma toward people with epilepsy is pervasive, historically rooted, and associated with personal and clinical burden, including depression, isolation, and avoidance of care. However, scalable, evidence-based interventions to reduce epilepsy-related stigma remain limited. Social contact-based video interventions have demonstrated consistent efficacy in reducing public stigma toward psychiatric conditions, yet they have not been tested rigorously in epilepsy. This study examined whether a brief social contact-based video intervention reduces public stigma toward people with epilepsy compared with an educational control among young adults.\nMETHODS: Young adults 18-30 years of age from the general U.S. population were recruited via Prolific and randomized 1:1 to a 90-s social contact-based narrative video featuring a young adult with epilepsy, or thematically comparable educational text control. Public stigma toward people with epilepsy was assessed using an abbreviated version of the Attitudes and Beliefs about Living with Epilepsy (ABLE) instrument, yielding a total stigma score and two domain scores: cognitive and affective/behavioral. Assessments were conducted at baseline, immediately post-intervention, and at 30-day follow-up. Intervention effects were examined using generalized estimating equations.\nRESULTS: Of the 1260 participants recruited, 1191 were randomized. As hypothesized, the video intervention produced significantly greater immediate reductions in total stigma than the educational control (Cohen's d = .68 vs d = .50; p < .001), with significant effects across cognitive and affective/behavioral domains. The between-group effect was not sustained at 30-day follow-up. Within the intervention group, women showed greater stigma reductions than men, driven primarily by the affective/behavioral domain.\nSIGNIFICANCE: This is the first randomized controlled trial to demonstrate the immediate efficacy of a brief social contact-based video intervention in reducing public stigma toward people with epilepsy, though between-group difference was not sustained at 30 days. Brief narrative videos are a scalable, low-cost tool, deployable on social media to reach young adults, a key target for stigma-reduction efforts. Future studies should examine whether repeated exposures and protagonist diversity produce more durable effects.",
+      "abstract_zh": "目的：公众对癫痫患者的污名化现象普遍存在，其根源由来已久，并与个人和临床负担相关，包括抑郁、孤立和回避就医。然而，旨在减少癫痫相关污名化的可扩展、循证干预措施仍然有限。基于社交接触的视频干预措施已显示出在减轻公众对精神疾病的污名化方面具有一贯的有效性，但它们尚未……\nn在癫痫方面经过严格测试。本研究旨在探讨与教育对照组相比，基于社交接触的简短视频干预是否能减轻年轻成年人对癫痫患者的公众污名。\n方法：通过Prolific招募美国普通人群中18-30岁的青年人，并以1:1的比例随机分配观看一段90秒的基于社交接触的叙事视频，该视频以一名患有癫痫的青年人为主角，或观看一段主题相似的视频。\n教育文本对照组。使用“关于与癫痫共存的态度和信念”（ABLE）量表的缩略版评估公众对癫痫患者的污名化，得出总污名化评分和两个领域的评分：认知和情感/行为。在基线时、干预后立即以及30天随访时进行了评估。使用广义估计方程检验了干预效果。\n结果\nTS：在招募的1260名参与者中，1191名被随机分组。正如假设的那样，与教育对照组相比，视频干预组的总污名化程度的即时降低幅度显著更大（Cohen's d = 0.68 vs d = 0.50；p < 0.001），并且在认知和情感/行为领域均有显著效果。在30天的随访中，组间效应未得到持续。在干预组中，女性的污名化程度降低幅度更大。\n主要受情感/行为领域驱动。\n意义：这是首项随机对照试验，证明了基于短暂社交接触的视频干预在减轻公众对癫痫患者的污名化方面具有即时效果，尽管组间差异在30天时未得到持续。简短的叙事视频是一种可扩展、成本低的工具，可以在社交媒体上发布，以触及青年人这一关键目标群体。\n去污名化努力。未来的研究应探讨反复接触和主角多样性是否会产生更持久的效果。",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 15,
+      "relevance_hits": [
+        "epilepsy",
+        "generalized"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 5,
+      "pmid": "43106127",
+      "title": "Magnetoencephalographic node degree in presurgical focus localization for epilepsy surgery: A phase 1 biomarker study.",
+      "title_zh": "癫痫手术术前病灶定位的脑磁图节点度数：一项1期生物标志物研究。",
+      "journal": "Epilepsia",
+      "iso_journal": "Epilepsia",
+      "authors": [
+        "Ebersbach A",
+        "Kaltenhäuser M",
+        "Walther K",
+        "Hamer H",
+        "Doerfler A",
+        "Delev D",
+        "Schnell O",
+        "Rampp S"
+      ],
+      "pubdate": "2026 11 28",
+      "doi": "10.1002/epi.70603",
+      "issns": [
+        "0013-9580",
+        "1528-1167"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106127/",
+      "abstract": "OBJECTIVE: Interictal resting-state magnetoencephalographic (rsMEG) recordings from individuals with focal epilepsy contain information that could be used to identify the epileptogenic zone and improve surgical outcomes. This study focuses on node degree (ND), a graph theory-based indicator of functional connectivity, and explores its relationship to epilepsy surgery and postoperative outcomes.\nMETHODS: This retrospective study analyzed rsMEG data from 30 healthy controls and 40 adults with drug-resistant focal epilepsy who underwent epilepsy surgery with documented outcomes, including 17 patients with temporal lobe epilepsy (TLE) and 23 with extratemporal lobe epilepsy (ETLE). For each participant, 20 min of rsMEG data were analyzed using a whole-brain, all-to-all connectivity approach based on the imaginary part of coherence in delta, theta, alpha, beta, and gamma frequency bands. ND was calculated using the thresholded connectivity values. ND values for patients were standardized against those of the healthy controls by calculating z-scores. The Automated Anatomical Labeling atlas was used to perform anatomical localization. Surgical resection areas were delineated manually from pre- and postoperative magnetic resonance imaging scans. ND was compared between groups to the resection and postoperative seizure outcome using analysis of variance (ANOVA) and receiver operator characteristic (ROC) analysis.\nRESULTS: Patients showed significantly higher maximum ND values than controls (p < .01, ANOVA). ND values of ETLE patients demonstrated greater accuracy to localize the resection volume than TLE patients (p < .05, ANOVA). The area under the curve (AUC) values from the ROC analysis were .70-.77 for each frequency band in ETLE cases versus .40-.69 in TLE patients. An association between high accuracy (AUC) for resection volume and better postoperative outcomes was demonstrated in patients with ETLE but not TLE.\nSIGNIFICANCE: In patients with ETLE, localization of MEG ND maxima in the resection volume is related to better postoperative seizure control after epilepsy surgery.",
+      "abstract_zh": "目的：局灶性癫痫患者的间歇期静息态脑磁图（rsMEG）记录中包含的信息可用于识别致痫区并改善手术效果。本研究的重点是节点度（ND），这是一种基于图论的功能性连接指标，并探讨了其与癫痫手术及术后结局的关系。\n方法：本项回顾性研究分析了rsMEG数据。\na 来自30名健康对照者和40名接受过癫痫手术且有记录结果的药物难治性局灶性癫痫成年患者，其中包括17名颞叶癫痫（TLE）患者和23名颞外叶癫痫（ETLE）患者。对于每位参与者，使用基于δ、θ、α、β和γ频带相干性虚部的全脑、全对全连接方法分析20分钟的rsMEG数据。ND w\n使用阈值连接性值计算得出。通过计算z分数，将患者的ND值与健康对照组的ND值进行标准化。使用自动解剖学标记图谱进行解剖学定位。通过术前和术后磁共振成像扫描，手动勾画出手术切除区域。使用分析方法，在各组之间比较ND与切除术和术后癫痫发作结局的关系。\n方差分析（ANOVA）和受试者工作特征（ROC）分析。\n结果：患者的最大ND值显著高于对照组（p < .01，ANOVA）。与TLE患者相比，ETLE患者的ND值在定位切除体积方面具有更高的准确性（p < .05，ANOVA）。在ETLE病例中，ROC分析得出的曲线下面积（AUC）值在每个频段均为0.70-0.77，而在TLE患者中则为0.40-0.69。\n在ETLE患者中，切除体积的高准确性（AUC）与更好的术后结局之间存在相关性，但在TLE患者中则未发现此相关性。\n意义：在ETLE患者中，MEG ND最大值在切除体积中的定位与癫痫手术后更好的术后癫痫发作控制相关。",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 23,
+      "relevance_hits": [
+        "epilepsy",
+        "seizure",
+        "drug-resistant",
+        "ictal",
+        "interictal",
+        "temporal lobe",
+        "focal",
+        "biomarker"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 6,
+      "pmid": "43106125",
+      "title": "Ictal semiology of insular and insulo-opercular seizures: A systematic review.",
+      "title_zh": "岛叶和岛盖癫痫发作的发作期症状学：系统综述。",
+      "journal": "Epileptic disorders : international epilepsy journal with videotape",
+      "iso_journal": "Epileptic Disord",
+      "authors": [
+        "Maslias E",
+        "Beuchat I",
+        "Zine-Eddine F",
+        "Nguyen DK",
+        "Ryvlin P"
+      ],
+      "pubdate": "2026 11 28",
+      "doi": "10.1002/epd2.70491",
+      "issns": [
+        "1294-9361",
+        "1950-6945"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106125/",
+      "abstract": "INTRODUCTION AND AIM: Recent advances in stereo-electroencephalography (SEEG) have improved our knowledge of seizures originating in the insulo-opercular complex, but challenges in surgical planning and outcomes remain. This systematic review aims to assess the reproducibility of signs and symptoms of insular and insulo-opercular seizures based on common denominators.\nMETHODS: The systematic review was conducted using a PRISMA-based approach. Studies were identified through PubMed and EMBASE, with eligibility criteria focusing on peer-reviewed articles. Bias was assessed using a QUADAS2-adapted evaluation. Data extraction and synthesis focused on ictal signs and symptoms in insular and insulo-opercular epilepsy, with findings reported qualitatively due to study heterogeneity.\nRESULTS: A total of 52 studies were reviewed, encompassing descriptions of ictal insular and insulo-opercular semiology in 334 patients. Intracranial EEG was performed in 82% of cases (77% SEEG and 5% hybrid implantation combining subdural grid and depth electrodes), 70% of patients undergoing surgery, and 84% of operated patients achieving Engel I outcome. Confidence in the epileptogenic zone was high or very high in approximately 70% of included patients. The most frequent clinical manifestations included sensory symptoms, with non-painful somatosensory sensations reported in 35.6% of patients, as well as motor signs (81.7%), most commonly dystonic posturing (33.8%) and orofacial symptoms (31.1%).\nSIGNIFICANCE: This systematic review offers a comprehensive update on ictal semiology of insular and insulo-opercular seizures. By identifying symptom patterns with varying degrees of reliability, this work enhances diagnostic precision in the assessment of insular and insulo-opercular epilepsies.",
+      "abstract_zh": "引言和目的：立体脑电图（SEEG）的最新进展提高了我们对起源于颞岛盖复合体的癫痫发作的认识，但手术规划和预后方面仍存在挑战。本系统综述旨在基于共同特征评估颞叶岛和颞叶岛-额叶盖癫痫发作的体征和症状的可重复性。\n方法：采用基于PRISMA的方法进行系统性综述。\n通过PubMed和EMBASE检索到相关研究，入选标准侧重于同行评审的文章。使用经QUADAS2改编的评估方法评估了偏倚。数据提取和综合的重点是颞叶内侧和颞叶内侧-额叶癫痫的发作期体征和症状，由于研究的异质性，研究结果以定性方式报告。\n结果：共检索到52项研究，其中包含了对颞叶发作性症状和颞叶-额叶发作性症状的描述。\n334例患者的病因学。82%的病例进行了颅内脑电图检查（77%为立体脑电图，5%为结合硬膜下网格和深度电极的混合植入），70%的患者接受了手术，84%的手术患者达到了Engel I级预后。在大约70%的纳入患者中，对致痫区的置信度较高或非常高。最常见的临床表现包括感觉症状，其中有无痛性躯体感觉症状。\n35.6%的患者报告有感觉症状，以及运动体征（81.7%），最常见的是肌张力障碍姿势（33.8%）和口面部症状（31.1%）。\n意义：本系统综述全面更新了岛叶和岛盖癫痫发作的发作期症状学。通过识别具有不同可靠性程度的症状模式，本研究提高了评估岛叶和岛盖癫痫的诊断准确性。",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 30,
+      "relevance_hits": [
+        "epilepsy",
+        "seizure",
+        "seizures",
+        "ictal",
+        "electroencephalogr",
+        "eeg",
+        "seeg",
+        "intracranial"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "publication_label": "综述",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜4区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 7,
+      "pmid": "43106108",
+      "title": "False-positive catamenial epilepsy classification: A simulation study.",
+      "title_zh": "假阳性经期癫痫分类：一项模拟研究。",
+      "journal": "Epilepsia",
+      "iso_journal": "Epilepsia",
+      "authors": [
+        "Goldenholz DM",
+        "Kerr WT",
+        "Chiang S",
+        "Westover MB",
+        "Sumner RL"
+      ],
+      "pubdate": "2026 11 28",
+      "doi": "10.1002/epi.70639",
+      "issns": [
+        "0013-9580",
+        "1528-1167"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106108/",
+      "abstract": "OBJECTIVE: To quantify false-positive catamenial epilepsy (CE) classification when seizure and menstrual-cycle diaries are independent.\nMETHODS: We simulated 100 000 synthetic participants for 36 months in healthy ovulatory and heterogeneously ovulatory menstruating-age cohorts. CHOCOLATES generated seizure diaries, and HORMONE-CYCLE version 0.4.0 independently generated menstrual events and latent daily hormone envelopes; diaries were aligned by calendar day. A healthy ovulatory cohort and a heterogeneous cohort were separately evaluated. We applied standard phase definitions and hormone pattern-specific seizure-frequency ratio thresholds across calendar, complete-cycle, and full-diary windows. A negative-binomial analysis was used as a statistical calibration check.\nRESULTS: Three-month false-positive rates were 41.6% (healthy cohort) and 51.0% (heterogeneous cohort). In 36-month windows, CE was classified in 11.4% (healthy cohort) and 35.8% (heterogeneous cohort). In the heterogeneous cohort, the C1/C2 rate was 11.6%, whereas C3 occurred in 37.0% of applicable windows. C1/C2 negative-binomial rates were 4.3% and 4.3%; the exploratory C3 model was positive in 6.6% of classifiable audit participants.\nSIGNIFICANCE: False-positive CE classification is common when independent seizure and menstrual-cycle simulations are overlaid, particularly for heterogeneous cycles when C3 logic is used. Population, observation duration, phase definitions, and minimum-data rules materially affect results and should be reported explicitly.",
+      "abstract_zh": "目的：在癫痫发作日记和月经周期日记相互独立的情况下，对假阳性月经性癫痫（CE）分类进行量化。\n方法：我们在健康排卵和异质性排卵的育龄期队列中，对100 000名合成参与者进行了36个月的模拟。CHOCOLATES生成了癫痫发作日记，HORMONE-CYCLE 0.4.0版独立生成了月经事件和潜在的每日激素包络；日记通过……对齐。\n日历日。分别对健康排卵队列和异质队列进行了评估。我们在日历、完整周期和完整日记窗口中应用了标准阶段定义和激素模式特异性癫痫发作频率比阈值。使用负二项式分析作为统计校准检查。\n结果：3个月的假阳性率为41.6%（健康队列）和51.0%（异质性队列）。在36个月的窗口期内，\nws，CE 分类为 11.4%（健康队列）和 35.8%（异质队列）。在异质性队列中，C1/C2的发生率为11.6%，而C3在37.0%的适用窗口中发生。C1/C2的负二项式发生率为4.3%和4.3%；在可分类的审核参与者中，6.6%的人的探索性C3模型为阳性。\n意义：当独立的癫痫发作和月经周期模拟重叠时，假阳性CE分类很常见，p\n特别是在使用C3逻辑的异质周期中。人群、观察持续时间、阶段定义和最小数据规则对结果有重大影响，应明确报告。",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 11,
+      "relevance_hits": [
+        "epilepsy",
+        "seizure"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 8,
+      "pmid": "43106051",
+      "title": "A preclinical pilot study exploring E1R and fenfluramine as early interventions following an epileptogenic insult.",
+      "title_zh": "一项探索E1R和芬氟拉明作为癫痫发作后早期干预措施的临床前试点研究。",
+      "journal": "Epilepsia open",
+      "iso_journal": "Epilepsia Open",
+      "authors": [
+        "Stocker VM",
+        "von Rüden EL",
+        "Golovkina Y",
+        "Zvejniece L",
+        "Potschka H"
+      ],
+      "pubdate": "2026 11 28",
+      "doi": "10.1002/epi4.70387",
+      "issns": [
+        "2470-9239"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106051/",
+      "abstract": "OBJECTIVE: Sigma-1 modulates cellular homeostasis, neuronal excitability, and synaptic transmission by interacting with ion channels and neurotransmitter receptors and is considered a promising target for developing antiseizure and antiepileptogenic therapies. This exploratory study investigated whether E1R, a selective positive allosteric modulator of Sigma-1, and fenfluramine, a multitarget drug and potential Sigma-1 modulator, can modify epileptogenesis following status epilepticus (SE) in the intrahippocampal kainate mouse model.\nMETHODS: Male C57BL/6JRj mice received intraperitoneal injections of E1R (100 mg/kg/day, n = 12), fenfluramine (15 mg/kg/day, n = 8), or vehicle (saline 0.9%, n = 21 in both cohorts) during a phase of 14 days starting after self-terminating SE. After washout, two electroencephalographic patterns were analyzed: hippocampal paroxysmal discharges (HPDs) and high-voltage sharp waves (HVSWs). To contextualize the findings, the results were compared with published data.\nRESULTS: Compared with the vehicle group, in which 85% of animals exhibited HPDs (11/13), only 50% of animals with E1R exposure showed HPDs (6/12). HVSWs occurred in 58% of E1R-treated animals versus 85% in the vehicle group (7/12 vs. 11/13). Both HPDs and HVSWs were characterized by decreased frequency and duration in the E1R-exposed groups. HPDs occurred in 63% of fenfluramine-treated animals versus 88% in the vehicle group (5/8 vs. 7/8), and HVSWs in 75% versus 88% (6/8 vs. 7/8), with each occurring at a lower frequency and for a shorter total duration in the treatment group.\nSIGNIFICANCE: The exploratory findings suggest that early pharmacological Sigma-1 modulation may influence the development of chronic epileptiform activity, supporting further investigation of the potential antiepileptogenic effects of Sigma-1 modulation. Further studies are warranted to validate these preliminary findings.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 8,
+      "relevance_hits": [
+        "epileptic",
+        "epileptiform",
+        "seizure",
+        "status epilepticus",
+        "electroencephalogr",
+        "hippocampal",
+        "antiseizure"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜3区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 9,
+      "pmid": "43103802",
+      "title": "Nonconvulsive status epilepticus: Is coma the phenotype that matters?",
+      "title_zh": "非惊厥性癫痫持续状态：昏迷是重要的表型吗？",
+      "journal": "Seizure",
+      "iso_journal": "Seizure",
+      "authors": [
+        "Magro G"
+      ],
+      "pubdate": "2026 11 27",
+      "doi": "10.1016/j.seizure.2026.09.018",
+      "issns": [
+        "1059-1311",
+        "1532-2688"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103802/",
+      "abstract": "",
+      "abstract_zh": "",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 8,
+      "relevance_hits": [
+        "epileptic",
+        "convulsive",
+        "status epilepticus"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Letter"
+      ],
+      "publication_label": "来信",
+      "abstract_status": "not_provided",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜3区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 10,
       "pmid": "43100068",
       "title": "Terminology in \"epilepsy surgery\".",
       "title_zh": "“癫痫手术”中的术语。",
@@ -262,7 +628,7 @@
         "0013-9580",
         "1528-1167"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43100068/",
       "abstract": "",
       "abstract_zh": "",
@@ -286,7 +652,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 3,
+      "index": 11,
       "pmid": "43099988",
       "title": "Allosteric modulation of GluN2B-containing glutamate receptors reduces seizures in autoimmune encephalitis.",
       "title_zh": "含GluN2B的谷氨酸受体的变构调节可减少自身免疫性脑炎的癫痫发作。",
@@ -311,10 +677,10 @@
         "0013-9580",
         "1528-1167"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099988/",
       "abstract": "OBJECTIVE: Anti-N-methyl-D-aspartate receptor (anti-NMDAR) encephalitis manifests with encephalopathy, seizures, cognitive impairment, and sleep disruption that respond poorly to conventional therapies; novel effective treatments are urgently needed. GluN2B-containing NMDARs play important roles in seizure generation and cognition; however, their contribution to anti-NMDAR encephalitis remains unclear. We investigated whether patient-derived anti-NMDAR antibodies alter synaptic GluN1 and GluN2B receptor expression and whether selective GluN2B inhibition affects seizures, memory, and sleep in a mouse model of anti-NMDAR encephalitis.\nMETHODS: Male C57BL/6 mice (8-12 weeks old, n = 9-11 per group) were continuously infused for 14 days with monoclonal anti-NMDAR antibodies derived from a patient with anti-NMDAR encephalitis or with control IgG. Seizures and sleep were monitored using continuous electroencephalographic recordings. Traxoprodil (10 mg/kg i.p., daily), a selective negative allosteric modulator of GluN2B, was administered throughout the infusion period. Locomotor activity, anxiety-like behavior, and memory were assessed using open field and object location paradigms. Synaptosomes were isolated from whole brain tissue and were processed for GluN1 and GluN2B protein expression by Western blot.\nRESULTS: Consistent with prior studies, 89% of anti-NMDAR antibody-exposed mice developed seizures, with a median of 8 seizures over 2 weeks (interquartile range = 3-18). Antibody-infused mice also demonstrated hippocampus-dependent memory impairment and reduced rapid eye movement (REM) sleep compared to control mice. Traxoprodil diminished seizures (p = .02) but did not alter memory and sleep dysfunction. Anti-NMDAR IgG exposure markedly reduced synaptic GluN1 and GluN2B protein expression, and traxoprodil prevented this (p = .0002 and p = .02, respectively).\nSIGNIFICANCE: Our study demonstrates sleep disruption in an animal model of anti-NMDAR encephalitis and highlights the selective role of GluN2B signaling in seizure expression. The persistence of cognitive and sleep disruption during traxoprodil treatment suggests distinct pathophysiological mechanisms. Selective modulation of GluN2B may represent a promising therapeutic strategy for seizure management in anti-NMDAR encephalitis.",
-      "abstract_zh": "目的：抗N-甲基-D-天冬氨酸受体（抗NMDAR）脑炎表现为脑病、癫痫发作、认知障碍和睡眠紊乱，对常规治疗的反应不佳；迫切需要新型有效治疗方法。含GluN2B的NMDAR在癫痫发作和认知中起着重要作用；然而，它们对抗NMDAR脑炎的贡献仍不清楚。我们研究了患者来源的抗体是否\n-NMDAR抗体改变突触GluN1和GluN2B受体的表达，以及选择性GluN2B抑制是否影响抗NMDAR脑炎小鼠模型的癫痫发作、记忆和睡眠。\n方法：对雄性C57BL/6小鼠（8-12周龄，每组n = 9-11）连续14天持续输注来自抗NMDAR脑炎患者的单克隆抗NMDAR抗体或对照IgG。使用连续监测法监测癫痫发作和睡眠。\n连续脑电图记录。在整个输注期间给予Traxoprodil（10 mg/kg，腹腔注射，每日一次），这是一种GluN2B的选择性负性变构调节剂。使用旷场和物体定位范式评估运动活动、焦虑样行为和记忆。从全脑组织中分离突触小体，并通过蛋白质印迹法处理GluN1和GluN2B蛋白表达。\n结果：与既往研究一致，\n或研究中，89%的抗NMDAR抗体暴露小鼠出现癫痫发作，2周内的癫痫发作中位数为8次（四分位距 = 3-18）。与对照小鼠相比，抗体灌注小鼠还表现出海马依赖性记忆障碍和快速眼动（REM）睡眠减少。曲索普地尔减少了癫痫发作（p = 0.02），但未改变记忆和睡眠功能障碍。抗NMDAR IgG暴露显著降低了突触GluN1和GluN2B p\n蛋白表达，而曲索普地阻止了这种情况（分别为p = 0.0002和p = 0.02）。\n意义：我们的研究在抗NMDAR脑炎的动物模型中证实了睡眠紊乱，并突出了GluN2B信号传导在癫痫发作表现中的选择性作用。在曲拉普罗啶治疗期间，认知和睡眠障碍的持续存在表明存在不同的病理生理机制。GluN2B的选择性调节可能是一种有前景的\n抗NMDAR脑炎癫痫发作的治疗策略。",
+      "abstract_zh": "",
       "hit_groups": [
         "B1"
       ],
@@ -337,7 +703,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 4,
+      "index": 12,
       "pmid": "43099979",
       "title": "Neonatal jitteriness: Navigating the diagnostic challenge of paroxysmal motor events.",
       "title_zh": "新生儿震颤：应对阵发性运动事件的诊断挑战。",
@@ -356,7 +722,7 @@
         "1294-9361",
         "1950-6945"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099979/",
       "abstract": "",
       "abstract_zh": "",
@@ -379,7 +745,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 5,
+      "index": 13,
       "pmid": "43099962",
       "title": "Response to Ipek on seizure freedom and mortality.",
       "title_zh": "对Ipek关于无癫痫发作和死亡率的回复。",
@@ -395,7 +761,7 @@
         "0013-9580",
         "1528-1167"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099962/",
       "abstract": "",
       "abstract_zh": "",
@@ -419,7 +785,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 6,
+      "index": 14,
       "pmid": "43099955",
       "title": "Seizure freedom and mortality: Accounting for a time-dependent exposure.",
       "title_zh": "无癫痫发作和死亡率：考虑时间依赖性暴露。",
@@ -434,7 +800,7 @@
         "0013-9580",
         "1528-1167"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099955/",
       "abstract": "",
       "abstract_zh": "",
@@ -458,7 +824,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 7,
+      "index": 15,
       "pmid": "43099851",
       "title": "The utility of additional electrodes during stereo-electroencephalography for pediatric epilepsy surgery.",
       "title_zh": "在小儿癫痫手术中进行立体脑电图检查时使用附加电极的实用性。",
@@ -481,10 +847,10 @@
       "issns": [
         "2470-9239"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099851/",
       "abstract": "OBJECTIVE: There is increasing use of stereo-electroencephalography (SEEG) for invasive seizure onset zone (SOZ) localization in children due to its broad, three-dimensional, network-based sampling and improved tolerability compared with other strategies of invasive electrodes. However, initial SEEG does not always result in definitive SOZ localization, and diagnostic yield varies depending on patient selection and institution-specific factors. This study explores the benefits of additional electrodes to define the SOZ during the same hospitalization when initial SEEG sampling is insufficient for surgical planning in children.\nMETHODS: A cohort of patients who underwent additional electrode placement during the same hospitalization was identified from a database of pediatric epilepsy surgery cases performed between 2015 and 2025. Charts were retrospectively reviewed to obtain variables of interest, including demographics, electrode placement, and surgical outcomes.\nRESULTS: Fourteen patients underwent additional electrode placement during the same hospitalization. Reasons for additional electrodes include refining surgical resection margins (50%), inconclusive lobar localization (42%), and inconclusive lateralization (7%). Patients had an average of 11 initial and 3 additional electrode arrays implanted. Patients were monitored for seizure activity on average for 7 days for initial electrodes and an additional 4 days following additional electrode implantation. Following SEEG evaluation, patients underwent either laser ablation (50%), surgical resection (42%), or both (8%). Two patients did not proceed to surgery. Of the 12 patients who underwent surgery, 9 patients (75%) had a most recent follow-up outcome of ILAE 1-3.\nCONCLUSIONS: Additional electrode placement during the same hospitalization in this pediatric SEEG cohort was well tolerated with few observed minor complications and is particularly useful when electrodes are added to define surgical margins. Insights from additional electrodes influence subsequent surgical strategy, allowing more limited resections or laser ablations. These findings may contribute to attaining best practices for additional electrode use in pediatric SEEG patients.\nPLAIN LANGUAGE SUMMARY: Stereotactic electrode placement is being increasingly used to define seizure origin in children with medication-resistant epilepsy, but it can fail to localize seizures in some cases. Placement of additional electrodes during the same hospitalization was associated with few observed minor complications in children and can help refine the surgical plan, allowing for more targeted surgery and may prevent the need for a second epilepsy surgery.",
-      "abstract_zh": "目的：由于立体脑电图（SEEG）具有广泛、三维、基于网络的采样，并且与使用其他侵入性电极的策略相比具有更好的耐受性，因此在儿童中越来越多地用于侵入性癫痫发作起始区（SOZ）定位。然而，初始SEEG并不总能确定SOZ的定位，诊断率因患者选择和特定于机构的因素而异。\n本研究探讨了在初始SEEG采样不足以进行儿童手术规划时，在同一住院期间植入额外电极以确定SOZ的益处。\n方法：从2015年至2025年进行的儿童癫痫手术病例数据库中，确定了一组在同一住院期间接受额外电极植入的患者。对病历进行了回顾性审查，以获得变量o\n包括人口统计学特征、电极放置和手术结局。\n结果：14名患者在同一住院期间接受了额外电极植入。植入额外电极的原因包括：细化手术切除缘（50%）、脑叶定位不确定（42%）以及侧定位不确定（7%）。患者平均植入了11个初始电极阵列和3个额外电极阵列。对患者进行了监测，\n对于癫痫发作活动，初始电极平均为7天，额外植入电极后又为4天。在SEEG评估后，患者接受了激光消融（50%）、手术切除（42%）或两者兼有（8%）的治疗。两名患者未接受手术。在接受手术的12例患者中，9例患者（75%）的最近一次随访结果为ILAE 1-3。\n结论：在SEEG评估期间额外植入电极\n在此小儿SEEG队列中，同一住院期间的耐受性良好，仅观察到少数轻微并发症，并且在增加电极以确定手术切缘时尤为有用。来自额外电极的见解会影响后续的手术策略，从而实现更有限的切除或激光消融。这些发现可能有助于在小儿SEEG患者中实现额外电极使用的最佳实践。\n通俗易懂的语言\nGE摘要：立体定向电极植入正被越来越多地用于确定药物难治性癫痫患儿的癫痫发作起源，但在某些情况下，它可能无法定位癫痫发作。在同一住院期间植入额外电极与儿童中观察到的轻微并发症较少有关，这有助于完善手术方案，实现更有针对性的手术，并可能避免进行第二次癫痫\nsurgery.",
+      "abstract_zh": "",
       "hit_groups": [
         "B1"
       ],
@@ -510,7 +876,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 8,
+      "index": 16,
       "pmid": "43099769",
       "title": "Development, expert consensus, and pilot feasibility of a school-integrated telehealth model for childhood epilepsy care in India.",
       "title_zh": "针对印度儿童癫痫护理的学校融合远程医疗模式的制定、专家共识和试点可行性。",
@@ -537,10 +903,10 @@
         "1294-9361",
         "1950-6945"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099769/",
       "abstract": "OBJECTIVE: To develop, validate through expert consensus, and pilot-test the feasibility of Tele-ESSI (Tele-School Health-led Epilepsy Smart Schools in India), a school-integrated telehealth intervention for childhood epilepsy in resource-limited settings.\nMETHODS: A multi-phase, mixed-methods intervention development study was conducted across three geographically diverse districts in India. Phase 1 comprised a stakeholder needs assessment through structured workshops, focus group discussions (FGDs), and semi-structured interviews. Phase 2 involved participatory co-design and intervention development, followed by Phase 3, which involved expert validation using a two-round modified Delphi process (consensus threshold: ≥80% agreement; interquartile range ≤1.0). Phase 4 comprised pilot feasibility testing in five purposively selected schools (n = 30 teachers). Quantitative data were analyzed descriptively, and qualitative data underwent thematic analysis.\nRESULTS: Three stakeholder workshops (n = 364 participants), FGDs, and in-depth interviews identified system-level gaps in epilepsy literacy, seizure first-aid capacity, and school-healthcare coordination. The resulting Tele-ESSI model integrated three core components: (1) telephonic clinical decision support, (2) structured capacity building, and (3) a multilingual digital integration platform. Fourteen experts completed the modified Delphi process, achieving ≥80% consensus across all domains (mean ratings 8.3-8.8/9). Pilot testing demonstrated high feasibility (4.62 ± 0.30), acceptability (4.44 ± 0.33), usability (4.52 ± 0.38), perceived effectiveness (4.38 ± 0.43), and satisfaction (4.13 ± 0.57). FRAME-guided refinements improved training clarity and digital accessibility.\nSIGNIFICANCE: Schools remain underutilized platforms for epilepsy care in low- and middle-income countries, where fragmented health-education coordination contributes to delayed management, stigma, and educational disruption. Tele-ESSI is a stakeholder-informed, consensus-validated, and pilot-tested model that addresses these system-level gaps through integrated clinical support and capacity building within the school setting. Findings support progression to a large-scale effectiveness trial. If effective, the model offers a replicable, scalable, intersectoral framework adaptable to comparable resource-constrained settings.",
-      "abstract_zh": "目的：开发Tele-ESSI（印度远程学校健康主导的癫痫智慧学校），并通过专家共识进行验证，并试点测试其在资源有限的环境中针对儿童癫痫的学校整合远程医疗干预措施的可行性。\n方法：在印度三个地理位置各不相同的地区开展了一项多阶段、混合方法的干预措施开发研究。第一阶段包括通过……对利益相关方需求进行评估\n结构化研讨会、焦点小组讨论（FGD）和半结构化访谈。第2阶段涉及参与式共同设计和干预措施的制定，随后是第3阶段，该阶段涉及使用两轮改良式德尔菲法进行专家验证（共识阈值：一致性 ≥80%；四分位距 ≤1.0）。第4阶段包括在5所经有目的性选定的学校（n = 30名教师）进行试点可行性测试。对定量数据进行了分析。\n进行描述性分析，对定性数据进行主题分析。\n结果：三场利益相关方研讨会（n = 364名参与者）、焦点小组讨论和深度访谈确定了癫痫知识、癫痫发作急救能力以及学校与医疗保健机构协调方面的系统性差距。由此产生的Tele-ESSI模型整合了三个核心组成部分：(1) 电话临床决策支持，(2) 结构化能力建设，以及 (3) 多语言数字集成。\n协作平台。14名专家完成了改良的德尔菲法流程，在所有领域均达到了≥80%的一致性（平均评分为8.3-8.8/9）。试点测试显示出较高的可行性（4.62 ± 0.30）、可接受性（4.44 ± 0.33）、可用性（4.52 ± 0.38）、感知有效性（4.38 ± 0.43）和满意度（4.13 ± 0.57）。在FRAME的指导下进行的改进提高了培训的清晰度和数字无障碍性。\n意义：学校仍然是未得到充分利用的场所。\n中低收入国家癫痫护理平台，在这些国家，卫生与教育协调工作分散，导致管理延迟、污名化和教育中断。Tele-ESSI是一个以利益相关者为基础、经共识验证并经过试点测试的模型，旨在通过在学校环境中提供综合临床支持和能力建设来弥补这些系统层面的缺口。研究结果支持推进大规模有效性试验。\nl. 如果行之有效，该模式将提供一个可复制、可扩展、跨部门的框架，适用于资源同样受限的环境。",
+      "abstract_zh": "",
       "hit_groups": [
         "B1"
       ],
@@ -562,7 +928,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 9,
+      "index": 17,
       "pmid": "43098097",
       "title": "Structural deficits, not surgical ones: organizational barriers and a five-stage implementation framework for multidisciplinary epilepsy committees in intermediate-resource centers.",
       "title_zh": "结构性缺陷而非手术性缺陷：中等资源中心的跨学科癫痫委员会的组织障碍和五阶段实施框架。",
@@ -578,10 +944,10 @@
         "1059-1311",
         "1532-2688"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098097/",
       "abstract": "Drug-resistant epilepsy (DRE), defined by the International League Against Epilepsy as failure of two adequately chosen and tolerated antiseizure medications, affects roughly one-third of people with epilepsy. Epilepsy surgery is the highest-impact therapeutic option for well-selected candidates, yet access depends less on the surgical act itself than on an institutional presurgical pathway and a multidisciplinary team able to identify, study and prioritise candidates in a timely manner. An estimated 10.1 million people with epilepsy are potential surgical candidates, prevalence being highest in Latin America and Africa. In Latin America the mean diagnostic-to-surgery delay is 17.1 years, and in some cohorts only 3.8% of eligible patients reach surgery. This review asks which organisational barriers impede the establishment of a multidisciplinary epilepsy committee in an intermediate-resource public hospital. A structured MEDLINE/PubMed search (2001-2026) combining epilepsy-surgery terms with a mandatory organisational block retrieved 852 records (822 after language limits); screening these plus reference lists yielded 16 included studies, with nine retained purposively as context. Evidence was graded with the Scottish Intercollegiate Guidelines Network scheme, barriers categorised with the Consolidated Framework for Implementation Research, and strategies mapped to the Expert Recommendations for Implementing Change. Six barrier domains emerged - referral, workforce, diagnostic infrastructure, technological resources, clinical governance and geographic inequity - operationalised as a five-stage model with paired process and outcome indicators. No included organisational study reached SIGN 1++ or 1+, whereas the surgery being organised rests on randomised evidence: the deficit is structural on both the clinical and evidential axis.",
-      "abstract_zh": "国际抗癫痫联盟将耐药性癫痫（DRE）定义为两种经过充分选择且耐受的抗癫痫药物治疗失败，约有三分之一的癫痫患者患有耐药性癫痫。对于经过精心挑选的候选人来说，癫痫手术是最具影响力的治疗方案，但能否获得这种治疗方案的机会，并不太取决于手术本身，而是取决于机构的术前Pathway和能够识别、研究和\n及时确定手术候选人的优先次序。据估计，有1010万癫痫患者是潜在的手术候选人，拉丁美洲和非洲的患病率最高。在拉丁美洲，从诊断到手术的平均延迟时间为17.1年，在一些队列中，只有3.8%的符合条件的患者接受了手术。本综述探讨了哪些组织性障碍阻碍了在中等资源国家/地区建立多学科癫痫委员会。\n来源：公立医院。通过结构化的MEDLINE/PubMed检索（2001-2026年），将癫痫手术术语与强制性组织区块相结合，检索到852条记录（在语言限制后为822条）；对这些记录以及参考文献清单进行筛选，得到16项纳入研究，其中9项被有目的地保留作为背景。证据采用苏格兰跨专业指南网络（SIGN）方案进行分级，障碍采用实施综合框架（CFIR）进行分类。\nion Research，以及与《实施变革的专家建议》相对应的策略。出现了六个障碍领域——转诊、劳动力、诊断基础设施、技术资源、临床治理和地域不平等——以具有成对过程和结果指标的五阶段模型的形式付诸实施。没有一项纳入的组织研究达到SIGN 1++或1+，而正在组织的这项手术则基于随机证据：\n缺陷在临床和证据两个方面都具有结构性。",
+      "abstract_zh": "",
       "hit_groups": [
         "B1"
       ],
@@ -606,7 +972,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 10,
+      "index": 18,
       "pmid": "43098096",
       "title": "Seizure-associated injuries in the United States, 2015 to 2025: a national electronic injury surveillance system analysis.",
       "title_zh": "2015年至2025年美国癫痫发作相关损伤：国家电子损伤监测系统分析。",
@@ -622,10 +988,10 @@
         "1059-1311",
         "1532-2688"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098096/",
       "abstract": "PURPOSE: To characterize the national burden, mechanisms and circumstances, and disposition-based severity correlates of emergency department-treated injuries classified as acute seizure-related in the United States.\nMETHODS: We searched National Electronic Injury Surveillance System narratives from January 2015 through December 2025 for seizure-related terms, yielding 27,368 candidate records; narrative-based classification identified 22,646 as definitely or probably related to an acute seizure. Cases were assigned to 10 mutually exclusive product/context categories. National estimates and adjusted associations with admission and severe disposition (admission, transfer, or fatality) used survey-weighted analyses accounting for NEISS stratification and clustering.\nRESULTS: An estimated 907,778 acute seizure-related injuries occurred over the study period, rising from approximately 70,000 in 2015 to 125,400 in 2025. Home furnishings and flooring accounted for 75.1% of cases; thermal and non-bathroom water/aquatic exposure each accounted for <1%. Status epilepticus (aOR 10.11, 95% CI 6.33-16.16) and alcohol/drug-provoked seizure (aOR 3.06, 95% CI 2.51-3.72) were strongly associated with severe disposition. Non-bathroom water/aquatic exposure was associated with severe disposition in the primary model (aOR 2.40, 95% CI 1.36-4.23) but not after restricting to definite-causation cases. Thermal exposure was not significantly associated with severe disposition.\nCONCLUSION: Home furnishings and flooring predominate among seizure-associated emergency department injuries. Status epilepticus and alcohol/drug-provoked seizure carry the strongest association with severe disposition, likely reflecting seizure acuity as well as injury severity. The water/aquatic association is provisional and requires replication. These findings describe emergency department-treated events, not injury incidence among people with epilepsy or per seizure.",
-      "abstract_zh": "目的：描述美国被归类为急性癫痫相关性、在急诊科接受治疗的损伤的全国负担、机制和情况，以及基于处置的严重程度相关因素。\n方法：我们检索了2015年1月至2025年12月期间国家电子伤害监测系统的叙述性记录，以查找与癫痫发作相关的术语，得到27368条候选记录；基于叙述的分类确定了22646条记录为\n肯定或可能与急性癫痫发作相关。病例被归入10个互斥的产品/背景类别。全国估计值以及与住院和严重处置（住院、转院或死亡）的调整后关联性采用了考虑NEISS分层和聚类的调查加权分析。\n结果：在研究期间，估计发生了907,778例与急性癫痫发作相关的损伤，从1990年的约70,000例增加到\n2015年为100,000例，2025年为125,400例。家居用品和地板占病例的75.1%；高温和非卫生间水/水域暴露各占<1%。癫痫持续状态（aOR 10.11，95% CI 6.33-16.16）和酒精/药物诱发的癫痫发作（aOR 3.06，95% CI 2.51-3.72）与严重处置结果密切相关。在主要模型中，非卫生间水/水域暴露与严重处置相关（aOR 2.40，95% CI 1.36-4.23） b\n但在将范围限定为明确因果关系病例后则不然。热暴露与严重处置结果之间没有显著关联。\n结论：在与癫痫发作相关的急诊科损伤中，家居用品和地板占主导地位。癫痫持续状态和酒精/药物诱发的癫痫发作与严重处置措施的关联性最强，这可能反映了癫痫发作的急性和损伤的严重程度。水/水生关联是暂时的。\n且需要重复验证。这些结果描述的是急诊科治疗的事件，而不是癫痫患者中的受伤发生率或每次癫痫发作的受伤发生率。",
+      "abstract_zh": "",
       "hit_groups": [
         "B1"
       ],
@@ -649,7 +1015,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 11,
+      "index": 19,
       "pmid": "43097403",
       "title": "Seizure freedom after temporal resection in KRAS-associated nevus sebaceous syndrome.",
       "title_zh": "KRAS相关皮脂痣综合征患者颞叶切除术后癫痫发作的消失。",
@@ -670,7 +1036,7 @@
         "1294-9361",
         "1950-6945"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097403/",
       "abstract": "",
       "abstract_zh": "",
@@ -695,7 +1061,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 12,
+      "index": 20,
       "pmid": "43097398",
       "title": "Artificial intelligence in epilepsy fellowship training: Aligning emerging technologies with ACGME competency-based education.",
       "title_zh": "癫痫专科医师培训中的人工智能：将新兴技术与 ACGME 能力导向型教育相结合。",
@@ -718,7 +1084,7 @@
       "issns": [
         "2470-9239"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097398/",
       "abstract": "",
       "abstract_zh": "",
@@ -742,7 +1108,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 13,
+      "index": 21,
       "pmid": "43097395",
       "title": "Penetrance of pathogenic epilepsy variants: Lower, not low.",
       "title_zh": "致病性癫痫变异的外显率：较低，而非低。",
@@ -760,7 +1126,7 @@
         "0013-9580",
         "1528-1167"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097395/",
       "abstract": "",
       "abstract_zh": "",
@@ -784,7 +1150,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 14,
+      "index": 22,
       "pmid": "43097103",
       "title": "Understanding psychosis in patients with epilepsy: Insights into demographic, clinical, and treatment-related factors.",
       "title_zh": "了解癫痫患者的精神病：对人口统计学、临床和治疗相关因素的洞察。",
@@ -805,7 +1171,7 @@
         "1294-9361",
         "1950-6945"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097103/",
       "abstract": "OBJECTIVE: Although psychosis affects 2%-7% of patients with epilepsy (PWE), its mechanisms remain unclear. This study aimed to identify clinical, demographic, electrophysiological, and radiological factors associated with psychosis by comparing PWE with and without psychosis.\nMETHODS: Medical records of PWE were retrospectively reviewed. The case group (n = 42) comprised PWE with a psychosis, while controls (n = 84) included PWE without psychiatric comorbidity. Demographic, clinical, EEG, and neuroimaging variables were compared between the groups. Factors associated with psychosis in epilepsy were evaluated using univariate and multivariate logistic regression models, with the final multivariate model incorporating clinically relevant and univariately significant variables.\nRESULTS: Interictal psychosis was the predominant subtype (57.1%), followed by postictal and ictal psychosis. Univariate analysis showed that lower education, unemployment, longer epilepsy duration, higher number of ASMs, history of status epilepticus (SE), increased seizure frequency, poor adherence, cognitive and neurological abnormalities, background EEG slowing, and hippocampal sclerosis (HS) were significantly associated with psychosis. In the multivariate analysis, higher seizure frequency (OR = 15.31, 95% CI: 5.49-42.72; p < .001), and HS (OR = 3.81, 95% CI: 1.06-13.63; p = .04) remained statistically associated with psychosis.\nCONCLUSIONS: Psychosis in epilepsy was associated with a history of SE, higher seizure frequency, poor treatment adherence, and HS in PWE. These findings highlight potentially important clinical associations; however, the retrospective design suggests caution in drawing causal inferences. Early identification of high-risk patients and multidisciplinary collaboration may help optimize patient outcomes and improve clinical management.",
       "abstract_zh": "",
@@ -836,7 +1202,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 15,
+      "index": 23,
       "pmid": "43096994",
       "title": "EEG morphology and peri-ictal MRI abnormalities in status epilepticus and ictal-interictal continuum.",
       "title_zh": "癫痫持续状态和发作间期连续谱中的脑电图形态和发作期MRI异常。",
@@ -860,7 +1226,7 @@
         "0013-9580",
         "1528-1167"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43096994/",
       "abstract": "OBJECTIVE: Status epilepticus (SE) is a neurological emergency that may have long-term consequences. Peri-ictal magnetic resonance imaging (MRI) abnormalities (PMAs) may serve as marker of potential acute ictal brain injury and can be used for estimating the risk of SE-defining electroencephalography (EEG) patterns. We hypothesized that excitatory-predominant EEG morphologies reflect higher metabolic demand and a greater likelihood of PMAs than inhibitory-predominant morphologies.\nMETHODS: In this single-center prospective cohort (February 2019-April 2025), we included patients who had either SE or ictal-interictal continuum (IIC) reported on EEG and underwent acute magnetic resonance imaging (MRI) (≤48 h). Excitatory-predominant morphology was defined by a sharp-wave amplitude greater than those of the positive and slow wave, a broad sharp wave (>200 ms), or superimposed fast activity. Inhibitory-predominant morphology was defined by the positive or slow-wave amplitude greater than that of a sharp wave. Multivariable logistic regression evaluated the association between EEG morphology and PMAs on diffusion-weighted imaging (DWI) or fluid-attenuated inversion recovery (FLAIR). Kendall's tau and Spearman's rho assessed correlations between the number of excitatory features (0-2) and MRI sequences showing PMAs (none, arterial spin labeling [ASL] hyperperfusion only, or DWI/FLAIR).\nRESULTS: Among 205 included patients (134 IIC, 71 SE), excitatory-predominant patterns and lateralized periodic discharges were associated with increased risk of DWI/FLAIR PMAs (p = .001 and p = .02, respectively). In IIC patients, excitatory-predominant morphology was the only predictor of PMAs (p = .002). In the subset with ASL, DWI, and FLAIR sequences (n = 145), the number of excitatory features correlated strongly with types of sequences affected by PMAs (Kendall's tau p < .001; Spearman's rho p < .001).\nSIGNIFICANCE: Excitatory-predominant morphology, as opposed to inhibitory-predominant patterns, was associated with a more frequent occurrence of PMAs. These findings support an EEG morphology framework based on excitatory-inhibitory balance across IIC and SE.",
       "abstract_zh": "",
@@ -889,7 +1255,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 16,
+      "index": 24,
       "pmid": "43096886",
       "title": "Analysis of flurothyl-induced seizures and epileptogenesis in mice with targeted deletions of exons 3 and 4 in Dock7.",
       "title_zh": "对Dock7外显子3和4靶向缺失小鼠氟乙基诱导的癫痫发作和癫痫发生机制的分析。",
@@ -905,7 +1271,7 @@
       "issns": [
         "2470-9239"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43096886/",
       "abstract": "OBJECTIVE: Mutations in DOCK7 have been identified in individuals with epileptic encephalopathies. Given that epileptic encephalopathies are a set of disorders that result in seizure activity and associated cognitive and behavioral impairments, we investigated the role of Dock7 in seizure susceptibility and flurothyl kindling using the repeated flurothyl seizure model.\nMETHODS: Male and female Dock7+/+ and Dock7△ex3-4/△ex3-4 mice (retaining partial Dock7 protein) were subjected to 8 daily flurothyl exposures (kindling; induction phase) followed by a 28-day incubation period and a subsequent flurothyl rechallenge (retest).\nRESULTS: No significant differences were observed in baseline latencies to myoclonic jerks or generalized seizures between genotypes or sexes. However, over the kindling period, male Dock7△ex3-4/△ex3-4 mice exhibited slightly longer latencies to myoclonic jerks and generalized seizures (clonic-forebrain seizures) compared to Dock7+/+ males across trials. Female mice showed similar trends, but with no significant differences. Female Dock7△ex3-4/△ex3-4 mice, but not males, showed longer flurothyl-induced generalized seizure durations than female Dock7+/+ mice across the eight induction trials (emerging after trial 2). Following the 28-day incubation period and flurothyl retest, male mice of both genotypes maintained their latencies to generalized seizures upon retest. Dock7+/+ female mice showed increased latencies to myoclonic jerks and generalized seizures during retest, while Dock7△ex3-4/△ex3-4 females maintained their same latencies. Notably, more severe forebrain→brainstem seizures emerged upon flurothyl retest in a significant percentage of mice across all groups. However, the proportion of mice developing this seizure type did not differ significantly between genotypes.\nSIGNIFICANCE: Although DOCK7 mutations have been linked to human epileptic encephalopathies and neurodevelopmental dysfunction, we find that overall Dock7△ex3-4/△ex3-4 male and female mice (retaining partial Dock7 protein) do not show heightened excitability or seizure susceptibility using the repeated flurothyl seizure model.\nPLAIN LANGUAGE SUMMARY: Mutations in the DOCK7 gene have been linked to severe childhood epilepsy. To understand its role, researchers tested whether mice lacking a segment of Dock7 (exons 3-4) were more prone to seizures using repeated exposures to a chemical that can trigger seizures. Mice with this deletion showed no greater seizure susceptibility than wild-type mice. Differences in latencies to seizures between groups were minimal, although sex differences were observed. These findings suggest that loss of a segment of Dock7 alone may not be sufficient to increase seizure susceptibility in mice.",
       "abstract_zh": "",
@@ -934,7 +1300,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 17,
+      "index": 25,
       "pmid": "43095916",
       "title": "Seizure burden and continuity of care among children with epilepsy during Sudan's armed conflict: A multicenter cross-sectional study.",
       "title_zh": "苏丹武装冲突期间癫痫患儿的癫痫发作负担和持续护理：一项多中心横断面研究。",
@@ -965,7 +1331,7 @@
       "issns": [
         "2470-9239"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43095916/",
       "abstract": "OBJECTIVE: We examined how Sudan's armed conflict changed seizure burden and continuity of care for children on established treatment, and whether the disruptions families described were patterned by conflict exposure or household economic position.\nMETHODS: Between 26 April and 23 September 2024, clinicians interviewed caregivers of children aged 2-18 years whose epilepsy had been diagnosed before April 2023, recruited from an online pediatric neurology tele-clinic and two eastern teaching hospitals. Care and seizure burden before the war were compared with those at interview using exact McNemar tests. Outcomes were compared between conflict-affected and relatively spared states using prevalence ratios, with Benjamini-Hochberg control of the false discovery rate, and four prespecified multivariable models.\nRESULTS: Of 176 interviews, 153 children were analyzed (60.1% male). Follow-up had become irregular for 87 of 152 (57.2%), treatment had been interrupted at least once for 80 of 153 (52.3%), and 66 (43.1%) had lost contact with their physician. The proportion having two or more seizures a month rose from 25.5% to 32.9% (18 deteriorated, 7 improved; exact McNemar p = 0.04). Fifty-six children (36.6%) had a seizure lasting more than 5 min; 34 (60.7%) reached an emergency department immediately and 30 (53.6%) obtained rescue medication. Prolonged seizures (52.1% vs. 28.8%; adjusted prevalence ratio [aPR] 1.74, 95% CI 1.16-2.63) and irregular follow-up (72.3% vs. 51.0%; aPR 1.45, 95% CI 1.11-1.88) were more frequent in conflict-affected states, but neither unadjusted difference remained significant after correction for multiple comparisons (smallest q = 0.12). Interruption of therapy was determined mainly by household income (lowest two bands, aOR 2.98, 95% CI 1.47-6.04) rather than geography.\nSIGNIFICANCE: Epilepsy care in Sudan has been disrupted along the whole pathway and in every region studied. Cost, not distance from the front line, was the dominant barrier to uninterrupted treatment.\nPLAIN LANGUAGE SUMMARY: Sudan has been at war since April 2023, and we interviewed the families of 153 children who already had epilepsy when the war began. More than half had missed their regular clinic visits, and more than half had run out of their seizure medicine at least once, most often because the family could not afford it. Children living in the states where fighting was taking place were more likely to have long seizures and to miss follow-up, though these differences were not statistically conclusive. Making seizure medicines free would help these children more than any other single measure.",
       "abstract_zh": "",
@@ -991,747 +1357,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 18,
-      "pmid": "43085042",
-      "title": "Reclassification of deaths reveals underrecognized epilepsy-related mortality in registry data - a retrospective cohort study from a tertiary epilepsy center.",
-      "title_zh": "死亡病例的重新分类揭示了登记数据中未被充分认识的癫痫相关死亡率——一项来自三级癫痫中心的病例对照研究。",
-      "journal": "Seizure",
-      "iso_journal": "Seizure",
-      "authors": [
-        "Jud J",
-        "Jung R",
-        "Sauseng EM",
-        "Boryshchuk D",
-        "Chambers S",
-        "Berger M",
-        "Pirker AP",
-        "Watschinger C",
-        "Kovačević M",
-        "Aull-Watschinger S",
-        "Bonelli S",
-        "Pataraia E"
-      ],
-      "pubdate": "2026 11 19",
-      "doi": "10.1016/j.seizure.2026.11.012",
-      "issns": [
-        "1059-1311",
-        "1532-2688"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085042/",
-      "abstract": "PURPOSE: Epilepsy-related deaths are underrecognized in registry data due to misclassification or nonspecific coding. We combined national mortality data with systematic case review and research-based reclassification (RBR) to investigate cause-specific mortality in people with epilepsy (PWE).\nMETHODS: We analyzed causes of deaths in adult PWE population of a tertiary epilepsy center between 1994 and 2021. Logistic regression examined clinical factors associated with epilepsy-related versus non-epilepsy-related causes of death. Survival and standardized mortality ratios (SMRs) were calculated using Kaplan-Meier analysis, Cox models, and population-adjusted life tables.\nRESULTS: Among 3,703 PWE (51.2% female; observational period: 48.5 months), 369 (10%) died at a mean age of 57.6 years. Most deaths were non-epilepsy-related (malignancies and cardiovascular diseases; Statistics Austria (SA) 83.2%; RBR 76.2%). Reassessment revealed a significant increase in epilepsy-related mortality (SA 11.9%; RBR 19%, χ2(2)=17.21, p<0.001): 60% occurred during a seizure/status epilepticus (SE), 31.4% were direct seizure consequences, and 8.6% were sudden unexpected death in epilepsy. Epilepsy-related death was associated with early seizure onset (OR 1.04/1.03, p=0.0003/<0.0001, pHolm=0.0094/0.0021 [SA/RBR]), persistent (OR 8.42/5.22, p=0.0038/0.0007, pHolm=0.0956/0.0174) and frequent (OR 14.81/9.96, p=0.0004/<0.0001, pHolm=0.0108/0.0028) seizures, polytherapy (OR 2.29/2.34, p=0.0187/0.0033, pHolm=0.4301/0.0792), history of SE (OR 3.13/3.86, p=0.0015/<0.0001, pHolm=0.0378/0.0005), and comorbidity burden (OR 0.24/0.22, p<0.0001/<0.0001, pHolm=0.0023/<0.0001). Women had lower mortality (HR 0.58, p<0.0001); idiopathic generalized epilepsy carried higher risk than focal epilepsy (HR 1.75, p=0.0064). SMRs were highest in young adults.\nCONCLUSION: RBR revealed significantly higher proportion of epilepsy-related deaths, demonstrating that registry data alone underestimates mortality and limits accurate risk estimation and prevention strategies.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B1"
-      ],
-      "group_count": 1,
-      "relevance_score": 30,
-      "relevance_hits": [
-        "epilepsy",
-        "epileptic",
-        "seizure",
-        "seizures",
-        "status epilepticus",
-        "focal",
-        "generalized",
-        "ecog"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 19,
-      "pmid": "43085041",
-      "title": "Clinical scores for predicting functional and neurological outcomes in paediatric status epilepticus: A focused review.",
-      "title_zh": "用于预测儿童癫痫持续状态的功能和神经系统结局的临床评分：重点综述。",
-      "journal": "Seizure",
-      "iso_journal": "Seizure",
-      "authors": [
-        "Kordcal SR",
-        "Somashekhar A",
-        "Kumar S"
-      ],
-      "pubdate": "2026 11 22",
-      "doi": "10.1016/j.seizure.2026.11.013",
-      "issns": [
-        "1059-1311",
-        "1532-2688"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085041/",
-      "abstract": "Status epilepticus (SE) is a paediatric neurological emergency with outcomes that depend strongly on aetiology and premorbid function. We conducted a focused narrative review of clinical scores evaluated for mortality, refractoriness, or functional outcome in children with SE. Ten primary paediatric reports representing nine distinct cohorts were included in the score-focused synthesis; STEPSS and END-IT reports from India reused the same 140 children. STEPSS performance varied widely across settings, from favourable derivation results to near-chance discrimination in larger retrospective cohorts. PEDSS showed high apparent discrimination in its small derivation cohort, but a later cohort reported poor discrimination for one-year functional decline. END-IT had higher AUCs than STEPSS and mSTEPSS in the only head-to-head comparison; however, it incorporated events occurring during the first 24 h, whereas the other scores used admission variables, and only six deaths occurred. END-IT also performed near chance in an independent PICU cohort. Heterogeneous outcomes, variable score-assessment times, few adverse events and incomplete calibration reporting limit the clinical use of all scores. They may assist exploratory research stratification, but none is validated to determine an individual child's treatment intensity or limitation of care.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B1"
-      ],
-      "group_count": 1,
-      "relevance_score": 9,
-      "relevance_hits": [
-        "epileptic",
-        "status epilepticus"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "publication_label": "综述",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 20,
-      "pmid": "43085040",
-      "title": "Clinical cohort study on the prognosis of drug treatment for malformations of cortical development with epilepsy.",
-      "title_zh": "癫痫性皮质发育畸形药物治疗预后的临床队列研究。",
-      "journal": "Seizure",
-      "iso_journal": "Seizure",
-      "authors": [
-        "Gan Y",
-        "Deng J",
-        "Feng Y",
-        "Zhao D",
-        "Deng Y"
-      ],
-      "pubdate": "2026 11 22",
-      "doi": "10.1016/j.seizure.2026.11.015",
-      "issns": [
-        "1059-1311",
-        "1532-2688"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085040/",
-      "abstract": "OBJECTIVE: Malformations of cortical development (MCD) are a major structural cause of drug-resistant epilepsy (DRE). Evidence regarding appropriate antiseizure medication (ASM) regimens and prognostic predictors in MCD-related epilepsy remains limited.\nMETHODS: We conducted a real-world retrospective cohort study including 176 patients with MCD-related epilepsy from January 2017 to January 2023. Demographic, clinical, imaging, and treatment data were collected. The primary outcomes were DRE and seizure recurrence after achieving seizure freedom (SF). Univariate and multivariate Cox regression analyses were performed to identify independent risk factors. Treatment outcomes associated with different ASM strategies were compared.\nRESULTS: Of 176 patients, 51.7% developed DRE and 40.9% achieved final SF. Independent risk factors for DRE were first‑line ASM treatment failure within 6 months (HR=3.51, 95%CI: 1.98-6.21, P < 0.001) and dominant hemisphere MCD involvement (HR=1.68, 95%CI: 1.01-2.79, P = 0.047). For seizure recurrence, ASM tapering/discontinuation within 2 years after SF was associated with a higher risk (HR=5.06, 95% CI 1.76-14.56, P = 0.003; Firth HR=4.90, 95% CI 1.72-13.91, P = 0.004). Neurological dysfunction was also associated with recurrence (HR=3.83, 95% CI 1.10-13.27, P = 0.035; Firth HR=3.74, 95% CI 1.04-12.01, P = 0.044) and should be considered exploratory. ASMs monotherapy yielded an SF rate of 61.9%, dual therapy 39.2%, and ≥3 drugs 10.3%. Sodium channel blockers (SCBs) were associated with the highest observed SF rate in the monotherapy subgroup, and the combination of synaptic vesicle glycoprotein 2A (SV2A) modulators plus SCBs was associated with the highest observed SF rate in the dual-therapy subgroup.\nCONCLUSION: For patients with MCD-related epilepsy, SCB monotherapy, as well as the combination of an SV2A modulator with an SCB, was associated with a higher observed SF rate. First-line ASM treatment failure within 6 months was associated with a higher risk of DRE; this subgroup may benefit from consideration of early presurgical evaluation. Among patients with at least 24 months of sustained seizure freedom, ASM tapering or discontinuation within the initial 2‑year period was associated with higher seizure‑recurrence risk.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B1"
-      ],
-      "group_count": 1,
-      "relevance_score": 18,
-      "relevance_hits": [
-        "epilepsy",
-        "seizure",
-        "drug-resistant",
-        "antiseizure"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 21,
-      "pmid": "43084233",
-      "title": "Focal FDG-PET hypermetabolism 48 hours after clinico-electrographic resolution of aphasic status epilepticus with lateralized periodic discharges.",
-      "title_zh": "失语性癫痫持续状态临床脑电图缓解48小时后伴有侧向性周期性放电的局灶性FDG-PET高代谢。",
-      "journal": "Epileptic disorders : international epilepsy journal with videotape",
-      "iso_journal": "Epileptic Disord",
-      "authors": [
-        "Gélisse P",
-        "Crespel A"
-      ],
-      "pubdate": "2026 11 25",
-      "doi": "10.1002/epd2.70489",
-      "issns": [
-        "1294-9361",
-        "1950-6945"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084233/",
-      "abstract": "",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B1"
-      ],
-      "group_count": 1,
-      "relevance_score": 8,
-      "relevance_hits": [
-        "epileptic",
-        "status epilepticus",
-        "focal"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Case Reports",
-        "Journal Article"
-      ],
-      "publication_label": "病例报告",
-      "abstract_status": "not_provided",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜4区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 22,
-      "pmid": "43084225",
-      "title": "ILAE genetic literacy series: Variant interpretation in epilepsy.",
-      "title_zh": "ILAE遗传素养系列：癫痫中的变异解读。",
-      "journal": "Epileptic disorders : international epilepsy journal with videotape",
-      "iso_journal": "Epileptic Disord",
-      "authors": [
-        "Lachgar-Ruiz M",
-        "Ahring PK",
-        "Liao VWY",
-        "Scotchman E",
-        "Pritchard AJ",
-        "Perez Caballero A",
-        "Absalom NL",
-        "Kaliakatsos M",
-        "Menzies L",
-        "Cross JH",
-        "Møller RS",
-        "Chandler N",
-        "McTague A",
-        "ILAE Genetics Commission",
-        "ILAE Genetic Literacy Task Force"
-      ],
-      "pubdate": "2026 11 25",
-      "doi": "10.1002/epd2.70456",
-      "issns": [
-        "1294-9361",
-        "1950-6945"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084225/",
-      "abstract": "This article is the first in a two-part primer on variant interpretation in epilepsies, as part of the Genetic Literacy Series by the Genetics Commission of the International League Against Epilepsy. Advances in genetics have significantly improved our understanding of epilepsy, but challenges remain in interpreting the clinical relevance of identified variants. As diagnostic approaches shift from targeted gene panels to broader methods like exome and genome sequencing (ES/GS), the volume of detected variants continues to grow. This primer provides a practical guide to help clinicians navigate variant interpretation, focusing on key aspects such as variant frequency, inheritance, and genotype-phenotype correlations. By equipping clinicians with this knowledge, we aim to improve the integration of genomic testing into routine epilepsy care and enhance patient outcomes. This primer introduces genetic testing strategies, explores the evidence framework for variant interpretation, and concludes by examining common challenges and a case resolution.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B1"
-      ],
-      "group_count": 1,
-      "relevance_score": 9,
-      "relevance_hits": [
-        "epilepsy"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "publication_label": "综述",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜4区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 23,
-      "pmid": "43084179",
-      "title": "ILAE Genetics Literacy Series: Epilepsy-associated ion channel disorders.",
-      "title_zh": "ILAE遗传学知识系列：癫痫相关性离子通道疾病。",
-      "journal": "Epileptic disorders : international epilepsy journal with videotape",
-      "iso_journal": "Epileptic Disord",
-      "authors": [
-        "Lauerer-Braun R",
-        "Lerche H",
-        "Boßelmann CM",
-        "ILAE Genetics Commission",
-        "ILAE Genetic Literacy Task Force"
-      ],
-      "pubdate": "2026 11 25",
-      "doi": "10.1002/epd2.70180",
-      "issns": [
-        "1294-9361",
-        "1950-6945"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084179/",
-      "abstract": "Ion channel disorders, often referred to as channelopathies, are common among rare disorders, representing the majority of genetic findings in people with monogenic epilepsy syndromes. In total, more than 60 genes encoding ion channels associated with epilepsy have been identified. Establishing the diagnosis of an ion channel disorder has the potential to inform clinical management including candidate precision therapies, thus improving the care of these often severely affected individuals. This review is part of the ILAE Genetics Literacy series and will provide a clinically focused introduction to epilepsy-associated ion channel disorders. We include educational case examples to demonstrate the clinical characteristics, genetic testing, and treatment strategies in these disorders.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B1"
-      ],
-      "group_count": 1,
-      "relevance_score": 9,
-      "relevance_hits": [
-        "epilepsy"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "publication_label": "综述",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜4区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 24,
-      "pmid": "43084051",
-      "title": "Outpatient anti-seizure medication tapering following status epilepticus: Clinical predictors and seizure outcomes.",
-      "title_zh": "癫痫持续状态后门诊抗癫痫药物减量：临床预测因素和癫痫发作结局。",
-      "journal": "Epilepsia open",
-      "iso_journal": "Epilepsia Open",
-      "authors": [
-        "Wadi LC",
-        "Unnithan S",
-        "Zawar I",
-        "Al-Khalidi HR",
-        "Parikh P"
-      ],
-      "pubdate": "2026 11 25",
-      "doi": "10.1002/epi4.70388",
-      "issns": [
-        "2470-9239"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084051/",
-      "abstract": "OBJECTIVES: Management of anti-seizure medications (ASMs) after hospitalization for status epilepticus (SE) is poorly defined, particularly regarding outpatient tapering. We aimed to identify factors associated with ASM tapering and compare seizure recurrence between early and late taper strategies.\nMETHODS: We conducted a single-center retrospective study of adults hospitalized for SE between 2011 and 2021 with at least 1 year of outpatient follow-up. Statistical analyses included Wilcoxon rank-sum tests, Pearson's chi-square or Fisher's exact tests, and multivariable logistic regression to evaluate factors associated with ASM tapering within 1-2 years and seizure recurrence.\nRESULTS: Among 282 patients (mean age 55 ± 18 years; 47% female), 37.9% underwent outpatient ASM tapering, of whom 83.7% remained seizure-free for at least 6 months. Early tapering (≤1 year) was associated with higher seizure recurrence compared with late tapering (>1 year) (28.2% vs. 2.7%, p < 0.001). None of eight patients tapered after 2 years experienced recurrence within 6 months. Nonconvulsive SE (odds ratio [OR] 2.21 [1.28-3.84], p = 0.005) and acute symptomatic SE (OR 1.79 [1.01-3.16], p = 0.045) were independently associated with tapering. Most patients who tapered (73.8%) had short SE duration (≤1 day). Acute symptomatic SE was associated with lower 6-months seizure recurrence Odds, approaching significance (adjusted OR 0.27 [0.07-1.03], p = 0.055). Longer SE duration (6-10 days vs. <1 day) was associated with higher odds of recurrence in univariable but not multivariable analysis. SE etiology, number of prehospital ASMs, comorbidities, and outpatient EEG completion were not associated with tapering or recurrence.\nSIGNIFICANCE: Despite a relatively low seizure recurrence rate, fewer than 40% of patients underwent ASM tapering. These findings suggest supervised tapering may be reasonable beginning 1 year after SE, particularly in patients with shorter SE duration. Prospective studies are needed to refine tapering strategies.\nPLAIN LANGUAGE SUMMARY: We reviewed 10 years of medical records from 282 adults hospitalized with status epilepticus to examine when anti-seizure medications were reduced and whether seizures returned. Fewer than 40% had their medications tapered, and most remained seizure-free for at least 6 months. Seizures were more likely to return when medications were reduced within 1 year of hospitalization and less likely following status epilepticus caused by an identifiable trigger, such as a stroke, infection, metabolic disturbance, or missed medication. These findings may help clinicians and patients make more informed decisions about whether and when to reduce anti-seizure medications after status epilepticus.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B1"
-      ],
-      "group_count": 1,
-      "relevance_score": 38,
-      "relevance_hits": [
-        "epileptic",
-        "seizure",
-        "seizures",
-        "convulsive",
-        "status epilepticus",
-        "eeg"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 25,
-      "pmid": "43077845",
-      "title": "Development of a transition summary and checklist for adolescents with epilepsy using the international classification of functioning, disability and health: a modified Delphi study.",
-      "title_zh": "使用国际功能、残疾和健康分类法为癫痫青少年制定过渡期摘要和清单：一项经修订的德尔菲研究。",
-      "journal": "Epilepsy & behavior : E&B",
-      "iso_journal": "Epilepsy Behav",
-      "authors": [
-        "Ogawa M",
-        "Annaka H",
-        "Takahashi YK",
-        "Jin K",
-        "Maruyama S",
-        "Nakakura M",
-        "Honda R",
-        "Aburakawa Y",
-        "Uda T",
-        "Koide Y",
-        "Miyamoto Y",
-        "Mogami Y",
-        "Kunii N",
-        "Kawai K",
-        "Kuroda N"
-      ],
-      "pubdate": "2026 11 24",
-      "doi": "10.1016/j.yebeh.2026.111371",
-      "issns": [
-        "1525-5050",
-        "1525-5069"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077845/",
-      "abstract": "BACKGROUND: Transition from pediatric to adult epilepsy care is a complex process that requires coordinated communication and attention to both medical and psychosocial factors. However, standardized tools to support comprehensive information transfer remain limited. This study aimed to develop a structured transition summary and checklist for adolescents with epilepsy, based on the International Classification of Functioning, Disability and Health (ICF), using a modified Delphi process.\nMETHODS: A three-stage process comprising a literature review, a two-round modified Delphi study, and a public comment process was conducted. Candidate items were identified through a structured PubMed search, categorized according to ICF domains, and evaluated by a multidisciplinary panel including pediatricians, neurologists, neurosurgeons, allied health professionals, and a family representative. Panelists rated each item for importance and feasibility using a five-point Likert scale. Predefined consensus criteria and weighted scores were used to determine item inclusion and develop the prioritized version.\nRESULTS: Of the 53 candidate items, 26 (49.1 %) reached consensus in the first Delphi round, and 46 items reached consensus for inclusion after the second round. The final items covered six domains addressing both medical and psychosocial aspects. Weighted scores, calculated by assigning greater weight to importance than feasibility (2/3 and 1/3, respectively), ranged from 3.6 to 4.8 on a five-point scale.\nCONCLUSIONS: An ICF-based transition summary and checklist for adolescents with epilepsy was developed through a structured consensus process. The tool provides a standardized framework for multidisciplinary information transfer between pediatric and adult epilepsy services and may support continuity of care. Future studies should evaluate its usability, implementation feasibility, and clinical impact in real-world clinical settings.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B1"
-      ],
-      "group_count": 1,
-      "relevance_score": 10,
-      "relevance_hits": [
-        "epilepsy"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3",
-      "ranking_status": "matched"
-    },
-    {
       "index": 26,
-      "pmid": "43085725",
-      "title": "Clinical Observational Study on Individualized Targeted Repetitive Transcranial Magnetic Stimulation for Drug-Resistant Epilepsy.",
-      "title_zh": "个体化靶向重复经颅磁刺激治疗难治性癫痫的临床观察性研究。",
-      "journal": "Brain stimulation",
-      "iso_journal": "Brain Stimul",
-      "authors": [
-        "Li R",
-        "Zhang X",
-        "Bai J",
-        "Chen J",
-        "Guo W",
-        "Liu Z",
-        "Deng Y"
-      ],
-      "pubdate": "2026 11 25",
-      "doi": "10.1016/j.brs.2026.103270",
-      "issns": [
-        "1876-4754"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085725/",
-      "abstract": "",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B2"
-      ],
-      "group_count": 1,
-      "relevance_score": 9,
-      "relevance_hits": [
-        "epilepsy",
-        "drug-resistant",
-        "transcranial",
-        "stimulation"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Letter"
-      ],
-      "publication_label": "来信",
-      "abstract_status": "not_provided",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 27,
-      "pmid": "43078202",
-      "title": "Connectivity, receptor architecture and gene expression are associated with brain-wide responses to intracranial electrical stimulation.",
-      "title_zh": "连通性、受体结构和基因表达与全脑对颅内电刺激的反应相关。",
-      "journal": "Brain stimulation",
-      "iso_journal": "Brain Stimul",
-      "authors": [
-        "Zhang X",
-        "Cao D",
-        "Liu B",
-        "Chen C",
-        "Li J"
-      ],
-      "pubdate": "2026 11 24",
-      "doi": "10.1016/j.brs.2026.103268",
-      "issns": [
-        "1876-4754"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078202/",
-      "abstract": "BACKGROUND: Understanding how neural activity propagates across brain networks is essential for explaining how focal interventions influence cognition and for guiding neuromodulation strategies. Intracranial electrical stimulation can evoke spatially distributed brain responses, yet the biological factors associated with these response patterns remain poorly understood.\nMETHODS: We studied 16 epilepsy patients who underwent medial temporal lobe stimulation during concurrent functional magnetic resonance imaging. Whole-brain blood-oxygen-level-dependent (BOLD) responses were quantified and related to intrinsic functional connectivity, neurotransmitter principal receptor gradient, and regional gene-expression profiles. Stimulation-evoked electrophysiological responses were examined using an independent cortico-cortical evoked potential (CCEP) dataset for comparison.\nRESULTS: Stimulation induced widespread BOLD activation extending beyond the stimulation site, including the insula and middle cingulate cortex. The spatial distribution of BOLD responses was jointly associated with functional connectivity, principal receptor gradient, and gene expression, and could be captured by these biological features in a multivariate model. In contrast, stimulation-evoked electrophysiological responses showed limited spatial correspondence with BOLD responses and were associated with partly different biological features. This suggests that hemodynamic and electrophysiological reactivity capture partly different aspects of stimulation effects.\nCONCLUSIONS: These findings link the spatial distribution of stimulation-induced brain responses to functional connectivity, receptor architecture, and transcriptional profiles. Identifying the biological features associated with this spatial variability may help characterize responses to targeted stimulation.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "B2"
-      ],
-      "group_count": 1,
-      "relevance_score": 16,
-      "relevance_hits": [
-        "epilepsy",
-        "temporal lobe",
-        "focal",
-        "intracranial",
-        "neuromodulation",
-        "stimulation"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 28,
-      "pmid": "43085474",
-      "title": "Unraveling the interplay between sensory information and semantic architecture in brain concept representation: the role of abstraction.",
-      "title_zh": "揭示感官信息与语义结构在大脑概念表征中的相互作用：抽象的作用。",
-      "journal": "NeuroImage",
-      "iso_journal": "Neuroimage",
-      "authors": [
-        "Battaglini C",
-        "Bottari D",
-        "Handjaras G",
-        "Berto M",
-        "Striem-Amit E",
-        "Pietrini P",
-        "Lenci A",
-        "Marotta G",
-        "Ricciardi E"
-      ],
-      "pubdate": "2026 11 25",
-      "doi": "10.1016/j.neuroimage.2026.122364",
-      "issns": [
-        "1053-8119",
-        "1095-9572"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085474/",
-      "abstract": "INTRODUCTION: Understanding how abstract and concrete words are represented in the brain requires disentangling the contribution of sensorimotor information from the organization of semantic knowledge. These dimensions, here referred to as abstractness and abstraction, respectively, are typically confounded, limiting our ability to identify their distinct neural correlates.\nOBJECTIVES: The present study aimed to dissociate the roles of abstractness and abstraction in word processing by introducing superordinate words as a critical comparison category.\nMETHODS: Behavioral norming and feature production tasks were used to quantify sensory-related properties and semantic architecture, operationalized in terms of generalizability, feature relevance, and representational specificity. These measures informed computational models capturing abstractness, abstraction, sensorimotor content, and distributional similarity. Neural data were acquired using electroencephalography and analyzed with representational similarity analysis to assess model-brain correspondence over time.\nRESULTS: Behaviorally, superordinate words patterned with concrete words on sensory properties but with abstract words on measures of semantic architecture. In the electrophysiological data, concrete words elicited stronger negativities than both abstract and superordinate words in the N400 and N700 time windows, whereas the contrast between abstract and superordinate words did not reach significance. Representational similarity analysis revealed that, among the models tested, the abstraction model was significantly associated with the neural response patterns in the N400 and N700 latencies, whereas models based on abstractness, sensorimotor or distributional information did not reach the significance threshold.\nCONCLUSION: Within the participants and stimuli tested, these results indicate that semantic architecture provides a useful framework for understanding the neural dynamics of word processing, alongside sensorimotor grounding. They suggest that abstraction may play a central role in structuring conceptual representations, providing a unifying account that bridges embodied and formal theories of semantic representation.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "C"
-      ],
-      "group_count": 1,
-      "relevance_score": 1,
-      "relevance_hits": [
-        "electroencephalogr"
-      ],
-      "priority": "浏览",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜2区",
-      "jcr_quartile": "2026发布版（2025数据）｜NEUROIMAGING：Q1；NEUROSCIENCES：Q1；RADIOLOGY, NUCLEAR MEDICINE & MEDICAL IMAGING：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 29,
-      "pmid": "43084852",
-      "title": "Task-aware conditional diffusion model for EMG artifact removal in single-channel EEG.",
-      "title_zh": "用于单通道脑电图EMG伪影去除的任务感知条件扩散模型。",
-      "journal": "Journal of neural engineering",
-      "iso_journal": "J Neural Eng",
-      "authors": [
-        "Li W",
-        "Jin LC",
-        "Wang B",
-        "Wei RX",
-        "Meng QH"
-      ],
-      "pubdate": "2026 11 25",
-      "doi": "10.1088/1741-2552/aec6dc",
-      "issns": [
-        "1741-2552"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084852/",
-      "abstract": "OBJECTIVE: Electroencephalography (EEG) is highly susceptible to electromyography (EMG) artifacts, which can obscure task-relevant neural oscillations and degrade downstream analysis. Existing denoising methods usually treat EEG as task-agnostic signals and may attenuate physiologically meaningful rhythms during artifact removal. This study aims to develop a task-aware single-channel EEG denoising framework that suppresses EMG artifacts while preserving task-dependent neural oscillatory characteristics.\nAPPROACH: We propose TaskEEGDiT, a task-conditioned diffusion framework for EMG artifact removal. The model introduces task-wise spectral prototypes as conditioning signals to guide denoising toward task-relevant spectral distributions, while the noisy EEG is used as a sample-specific reference to constrain the reverse diffusion process and enable deterministic reconstruction. TimeMixer is adopted as the noise prediction backbone to capture non-stationary temporal dynamics and multi-scale dependencies. A multi-constraint joint loss further combines denoising diffusion probabilistic model (DDPM) noise prediction, encoder-based temporal content preservation, and power spectral density (PSD)-based spectral style alignment.\nMAIN RESULTS: Experiments on motor imagery EEG and sleep EEG datasets show that TaskEEGDiT outperforms tuned baseline models and a task-conditioned DSATCN variant across correlation coefficient, signal-to-noise ratio, spectral-domain relative root mean square error, and time-domain relative root mean square error. TaskEEGDiT achieves SNRs of 13.841 dB and 15.781 dB on the motor imagery and sleep EEG datasets, respectively, improving over DSATCN (task-conditioned) by 2.177 dB and 2.433 dB. Additional analyses across signal-to-noise ratio (SNR) levels, task conditions, and sleep EEG subjects support robustness, while real-recording results provide preliminary evidence of applicability. With 10-step Denoising Diffusion Implicit Models (DDIM) accelerated sampling, inference time is reduced to 345.684 ms per 2-s EEG segment.\nSIGNIFICANCE: TaskEEGDiT demonstrates that task-wise spectral prototype conditioned diffusion modeling can improve EMG artifact removal while limiting alterations to task-relevant EEG spectral characteristics, supporting faster-than-real-time EEG denoising for online brain-computer interface and neurophysiological monitoring scenarios.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "C"
-      ],
-      "group_count": 1,
-      "relevance_score": 17,
-      "relevance_hits": [
-        "electroencephalogr",
-        "eeg"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜ENGINEERING, BIOMEDICAL：Q2；NEUROSCIENCES：Q2",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 30,
-      "pmid": "43084850",
-      "title": "REALM: Retrospective encoder alignment for LFP modeling.",
-      "title_zh": "REALM：用于LFP建模的回溯编码器对齐。",
-      "journal": "Journal of neural engineering",
-      "iso_journal": "J Neural Eng",
-      "authors": [
-        "Wu P",
-        "Bu Z",
-        "Ma R",
-        "Du L"
-      ],
-      "pubdate": "2026 11 25",
-      "doi": "10.1088/1741-2552/aec6de",
-      "issns": [
-        "1741-2552"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084850/",
-      "abstract": "OBJECTIVE: Spike activity has been the dominant neural signal for behavior decoding because its high spatial and temporal resolution supports accurate decoding. However, as intracortical brain-computer interfaces (iBCIs) move toward higher channel counts and wireless operation, the high sampling rates required to record spike signals create substantial power and data-bandwidth demands. Local field potentials (LFPs) capture brain activity at a different spatiotemporal scale and offer complementary advantages, including greater long-term stability, reduced energy consumption, and lower bandwidth requirements. Despite these benefits, LFP-based decoding models often achieve lower accuracy and rely on non-causal architectures that cannot be used directly for real-time deployment.\nAPPROACH: We propose REALM: a retrospective knowledge distillation (RKD) framework for high-performance causal LFP behavior decoding. Inspired by offline-to-online distillation strategies in speech recognition, REALM transfers non-causal representational knowledge learned by a pretrained, multi-session bidirectional LFP teacher to a causal student model for real-time deployment. Specifically, we first pretrain a bidirectional Mamba-2 teacher model across multiple recording sessions using continuous masked autoencoding (CMAE). We then distill its representation into a compact causal student model using a combined objective of representation alignment and autoencoding.\nMAIN RESULTS: REALM achieves the highest mean accuracy among the decoders compared, under both linear-probe evaluation and per-session fine-tuning. Its improvements over each baseline, including the state-of-the-art CrossModalDistill, are statistically significant. REALM achieves this performance using a single modality-local field potentials-throughout pretraining, distillation, and decoding, while using less than half as many parameters as CrossModalDistill's published student and requiring one-tenth of the pretraining time.\nSIGNIFICANCE: These results demonstrate that REALM effectively bridges the gap between offline and real-time neural decoding. Importantly, REALM shows that a causal LFP-only model can achieve competitive decoding accuracy compared with a non-causal multi-modal model, offering a practical and scalable alternative for next-generation wireless and implantable iBCIs.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "C"
-      ],
-      "group_count": 1,
-      "relevance_score": 7,
-      "relevance_hits": [
-        "ecog",
-        "lfp"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜ENGINEERING, BIOMEDICAL：Q2；NEUROSCIENCES：Q2",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 31,
-      "pmid": "43077841",
-      "title": "Emotion recognition oriented to hierarchical brain networks: A contrastive learning-driven novel dual-geometric space framework.",
-      "title_zh": "面向分层脑网络的“情绪识别”：一种由对比学习驱动的新型双几何空间框架。",
-      "journal": "Journal of neural engineering",
-      "iso_journal": "J Neural Eng",
-      "authors": [
-        "Liu S",
-        "Zhang Y",
-        "Xu X",
-        "Zhao S",
-        "Zhang Y",
-        "An Y"
-      ],
-      "pubdate": "2026 11 24",
-      "doi": "10.1088/1741-2552/aec66c",
-      "issns": [
-        "1741-2552"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077841/",
-      "abstract": "OBJECTIVE: Electroencephalography (EEG) has emerged as a promising tool for decoding emotional states and investigating affective disorders. However, existing EEG-based emotion recognition methods often process frequency bands separately and rely on naive feature concatenation, limiting their ability to capture complex nonlinear inter-band interactions. Furthermore, the hierarchical and non-Euclidean nature of cross-band dependencies poses challenges for learning discriminative emotion-related representations. This study aims to address these limitations by developing a hierarchical brain network framework (HBNet) for EEG-based emotion analysis.\nAPPROACH: HBNet employs a dual-geometric architecture to learn hierarchical EEG representations in Euclidean and hyperbolic spaces. The Band Base Representation (BBR) branch integrates multi-layer residual self-attention with frequency-aware encoding to capture global cross-band dependencies and extract discriminative band-level features. The Band Interaction Enhancement (BIE) branch employs cross-band attention to model inter-band correlations and integrate complementary information, followed by hyperbolic mapping to characterize hierarchical cross-band relationships. Additionally, Dual-Geometric Cross-Band Contrastive Learning (DGCB-CL) is introduced to align representations across the two geometric spaces while preserving their respective geometric properties, thereby enhancing feature discrimination and generalization.\nMAIN RESULTS: Extensive experiments on public EEG emotion recognition datasets demonstrate that HBNet outperforms state-of-the-art methods, validating the effectiveness of the proposed dual-geometric architecture and cross-band representation learning strategy.\nSIGNIFICANCE: HBNet provides a framework for modeling complex cross-band dependencies in EEG signals by integrating Euclidean and hyperbolic representations with contrastive learning. It offers a potential approach for analyzing emotion-related brain activity and may support further investigations into the neural mechanisms of affective disorders and their auxiliary assessment. The source code is publicly available at: https://github.com/cvmdsp/HBNet.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "C"
-      ],
-      "group_count": 1,
-      "relevance_score": 10,
-      "relevance_hits": [
-        "electroencephalogr",
-        "eeg",
-        "ecog"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜ENGINEERING, BIOMEDICAL：Q2；NEUROSCIENCES：Q2",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 32,
-      "pmid": "43077836",
-      "title": "Target-label-free cross-dataset monitoring detects failed motor-imagery BCI sessions.",
-      "title_zh": "无目标标签的跨数据集监测可检测到失败的运动想象 BCI 过程。",
-      "journal": "Journal of neural engineering",
-      "iso_journal": "J Neural Eng",
-      "authors": [
-        "Lee S"
-      ],
-      "pubdate": "2026 11 24",
-      "doi": "10.1088/1741-2552/aec66d",
-      "issns": [
-        "1741-2552"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077836/",
-      "abstract": "&#xD;We tested whether decoder posteriors identify failed motor-imagery (MI) brain-computer interface sessions without trustworthy intent labels. The monitor is target-label-free but source-supervised: historical cohorts provide training labels; monitored sessions and cohorts do not. Each subject-specific decoder uses the participant's labelled calibration data.&#xD;&#xD;Approach.&#xD;We analysed 38,733 trials in 190 held-out sessions from 181 participants across five public cohorts, treating participants as resampling clusters. Common spatial patterns and linear discriminant analysis (CSP-LDA) provided decoder posteriors. A nested leave-one-dataset-out ridge monitor predicted chance-normalized balanced accuracy $S$ from posterior summaries. Comparators included confidence-based estimators, normalized decoder-output&#xD;information $I_{\\mathrm{out}}$ and cue-labelled prefix accuracy. Post hoc analyses tested command priors, class substitution, calibration and source-selected alarm cutoffs.&#xD;&#xD;Main results.&#xD;The full monitor achieved mean absolute error 0.124 and dataset-stratified failure ($S<0.20$) area under the receiver operating characteristic curve (AUROC) 0.883 (95\\% confidence interval 0.826-0.930); a count-free variant achieved 0.117 and 0.872. $I_{\\mathrm{out}}$ alone reached AUROC 0.877. From 20 trials, output information and labelled prefix accuracy had future-failure AUROCs of 0.852 and 0.842; non-inferiority was not established.&#xD;For the full monitor without a gate, a cutoff targeting 90% source sensitivity yielded 0.932 target sensitivity and 0.644 specificity. At 90% command dominance, mean information decreased by 31.8%, AUROC changed from 0.879 to 0.861, and false alarms rose from 34 to 37. Information retained discrimination under temperature scaling but was unchanged by systematic class substitution.&#xD;&#xD;Significance.&#xD;CSP-LDA posteriors carry session-level failure risk. Cue labels remain preferable for point estimation. Consistent transfer to Riemannian minimum-distance to-mean posteriors was not established; online and asynchronous validity remain untested.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "C"
-      ],
-      "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
-      "priority": "浏览",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜ENGINEERING, BIOMEDICAL：Q2；NEUROSCIENCES：Q2",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 33,
-      "pmid": "43077834",
-      "title": "GRLV: Gradient reversal layer with variance loss for major depressive disorder detection.",
-      "title_zh": "GRLV：用于检测重度抑郁症的具有方差损失的梯度反转层。",
-      "journal": "Journal of neural engineering",
-      "iso_journal": "J Neural Eng",
-      "authors": [
-        "Sun W",
-        "Pei C",
-        "Shao J",
-        "Wang S",
-        "Wang Y",
-        "Yao Z",
-        "Lu Q"
-      ],
-      "pubdate": "2026 11 24",
-      "doi": "10.1088/1741-2552/aec66e",
-      "issns": [
-        "1741-2552"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43077834/",
-      "abstract": "OBJECTIVE: Deep learning models have been widely applied to predict major depressive disorder (MDD) using magnetoencephalography (MEG) signals. However, these models often suffer from limited performance and generalization. This is primarily due to the strong individual heterogeneity inherent in MEG temporal signals, which makes it difficult for models trained on small samples to distinguish disease-related features and individual-specific features.\nAPPROACH: To address this issue, we propose GRLV, a plug-and-play framework based on gradient reversal layer with variance loss, that can be readily embedded into existing deep learning classification models. This framework introduces a variance loss function to the gradient reversal layer (GRL) framework to compensate for its convergence limitations.\nMAIN RESULTS: We evaluated GRLV on 10 backbone models, achieving an average classification accuracy of 68.2%, and surpassing baseline models by 3.5%.\nSIGNIFICANCE: Visualization results prove that the GRLV framework effectively attends to bilateral occipital activities within the first 100 ms post stimulus on-set, which is associated with the early processing of negative emotional faces in MDD patients, and is a better disease marker due to less contamination from individual heterogeneity. These findings fully demonstrate the broad application potential of GRLV in existing MEG/EEG decoding models and the discovery of mental diseases. These findings fully demonstrate the broad applicability of GRLV on existing MEG/EEG decoding models and its potential for advancing the discovery of biomarkers of mental disorders.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "C"
-      ],
-      "group_count": 1,
-      "relevance_score": 5,
-      "relevance_hits": [
-        "eeg",
-        "deep learning",
-        "biomarker"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜ENGINEERING, BIOMEDICAL：Q2；NEUROSCIENCES：Q2",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 34,
       "pmid": "43102845",
       "title": "STRIDE: A Flexible, Depth-Controlled Intramuscular EMG Platform for Small-Animal Studies.",
       "title_zh": "STRIDE：用于小型动物研究的灵活、深度可控的肌内肌电图平台。",
@@ -1748,7 +1374,7 @@
         "1534-4320",
         "1558-0210"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43102845/",
       "abstract": "Reliable electromyography (EMG) recording can substantially improve closed-loop neuromodulation workflows by providing timely feedback on muscle recruitment. Conventional EMG needles limit intramuscular EMG recordings through placement variability, motion sensitivity, and inconsistent SNR. We introduce STRIDE (Stable Targeted Recording, Intramuscular Depth-controlled Electromyography), a flexible printed-circuit array with depth stops and selectable cross- and down-fiber bipolar pairings. In vivo in the mouse hindlimb, we compared STRIDE to EMG needles during non-selective sciatic electrical stimulation and physiological toe-pinch. Arrays were implanted at mid-belly using the depth stop and verified post-hoc by micro-computed tomography. Within a single muscle, STRIDE recordings produced lower baseline noise and higher SNR than the needle, despite the needle's larger compound muscle action potential amplitude. Frequency spectra showed reduced line and broadband interference on STRIDE channels. Concurrent recordings from four muscles in a mouse hind limb at identical stimulation amplitudes revealed a tibial-leaning recruitment profile at maximal drive, consistent with branch anatomy and array placement. During physiological toe-pinch, artifactcontrolled analysis showed that STRIDE captured more array-level event times than the single bipolar needle channel and yielded two to three recurring waveform classes per STRIDE channel, supporting broader multi-site sampling of putative physiological EMG activity. Furthermore, STRIDE required no reinsertions, whereas the needles required many. STRIDE also exhibited higher axial retention, and landed within the intended depth-stop increment, supporting depth-guided and stable implantation in this study. STRIDE provides a more stable, multi-site intramuscular high-density EMG recording platform and, in this acute comparison, achieved improved practical SNR consistent with contributions from recording geometry and reduced baseline noise beyond raw amplitude alone. Our platform supports multi-muscle readouts for neuromuscular physiology, mapping, and future closed-loop applications.",
       "abstract_zh": "",
@@ -1774,7 +1400,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 35,
+      "index": 27,
       "pmid": "43100290",
       "title": "State-dependent gating of sensory and cortical inputs by median raphe neurons.",
       "title_zh": "中缝核神经元对感觉和皮层输入的“状态依赖性”门控。",
@@ -1789,7 +1415,7 @@
       "issns": [
         "2692-8205"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43100290/",
       "abstract": "The mesopontine median raphe (MnR) plays an important role in regulating brain states, hippocampal network activity, and memory processes. Recent studies have revealed that the MnR comprises three major neuronal populations: serotonergic (5-HT), glutamatergic (Vglut3-expressing), and GABAergic neurons. How these distinct neuronal populations may gate sensory and cortical inputs across different brain states remains largely unknown. Here, we combined in vivo electrophysiological recording, sensory or optogenetic stimulation, and transgenic approaches to characterize the response properties of 5-HT, Vglut3, and GABAergic MnR neurons during wakefulness and sleep. We found that MnR neurons exhibited pronounced state-dependent responses to both sensory and cortical stimulation, with response amplitudes significantly greater during slow-wave sleep than during wakefulness. Auditory and somatosensory stimuli elicited fast responses in the MnR: 5-HT neurons were primarily suppressed, whereas Vglut3 and GABAergic neurons were primarily activated, suggesting the presence of direct inputs from sensory thalamic or brainstem structures. Retrograde tracing identified several brainstem structures and, notably, the medial prefrontal cortex as sources of direct projections to the MnR. Optogenetic stimulation of prefrontal inputs to the MnR evoked inhibition of 5-HT neurons but robust excitation of Vglut3 neurons during slow-wave sleep, suggesting top-down control of MnR activity by the prefrontal cortex. Together, these findings reveal that the MnR exhibits enhanced sensitivity to both ascending sensory and descending cortical inputs during sleep, suggesting that it may integrate environmental and cortical signals to regulate hippocampal network activity and gate sleep-dependent memory processing.",
       "abstract_zh": "",
@@ -1818,7 +1444,7 @@
       "ranking_status": "not_applicable"
     },
     {
-      "index": 36,
+      "index": 28,
       "pmid": "43100212",
       "title": "Multiloop Feedback Model of Metabolic-Blood Flow-Electrical Activity Coupling and Its Potential for Closed-Loop Regulation.",
       "title_zh": "代谢-血流-电活动耦合的多环反馈模型及其闭环调节的潜力。",
@@ -1838,7 +1464,7 @@
       "issns": [
         "1687-5443"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43100212/",
       "abstract": "The brain's physiological function depends on tightly coupled interactions among neural activity, metabolism, and cerebral blood flow (CBF), involving interconnected processes of neurovascular and neurometabolic coupling (NMC). While previous studies have often examined these relationships within individual regulatory pathways, growing evidence suggests that their interactions across multiple spatial and temporal scales may contribute to the maintenance of energy homeostasis and neural stability. This review synthesizes the physiological foundations of metabolic-hemodynamic-electrical coupling and reviews emerging modeling and imaging approaches for characterizing these interactions, including dynamic fluid-reaction-diffusion (DFRD) modeling, photoacoustic and two-photon imaging (2PM), and physics-informed neural networks (PINNs). A central focus of this review is a conceptual closed-loop framework in which metabolic and blood-flow variables could be incorporated into neuromodulation objectives alongside neural activity, with the potential to jointly consider therapeutic efficacy, metabolic burden, and neurovascular state. Key methodological, technical, and translational challenges are discussed, including multimodal data integration, temporal and spatial alignment, model identifiability, computational efficiency, and experimental validation. Future directions toward personalized and metabolism-aware neural interfaces are also outlined. This article is a narrative review with a forward-looking conceptual framework; it does not report original simulations, controller benchmarking, or clinical validation.",
       "abstract_zh": "",
@@ -1865,7 +1491,7 @@
       "ranking_status": "unverified"
     },
     {
-      "index": 37,
+      "index": 29,
       "pmid": "43098286",
       "title": "Ascending somatosensory systems processing affiliative social touch.",
       "title_zh": "处理亲密性社交触摸的上行躯体感觉系统。",
@@ -1884,7 +1510,7 @@
         "0149-7634",
         "1873-7528"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098286/",
       "abstract": "Affiliative social touch is a fundamental channel of mammalian communication that influences attachment, parenting, social buffering, play, and reproduction. Traditionally, somatosensory research focused on discriminative properties of touch, while later studies emphasized affective touch mediated by C-tactile afferents and related pathways. Here, we propose a broader framework in which affiliative social touch is understood not as a specialized affective modality but as a multidimensional social signal whose meaning depends on context, internal state, social relationship, and behavioral goals. Drawing primarily on rodent models, we review the ascending somatosensory systems that convey affiliative tactile information from the periphery to the brain. We discuss the contributions of low-threshold mechanoreceptors, the vibrissal system, and also spinal circuits that begin transforming tactile signals into affectively relevant representations. We further examine parallel ascending pathways through the brainstem, thalamus, and cortex, highlighting the roles of the parabrachial nucleus, posterior intralaminar thalamic nucleus, hypothalamic and limbic networks, and cortical systems involved in sensory processing, salience detection, and social cognition. Neuromodulatory systems, including oxytocin, endogenous opioids, dopamine, and serotonin, which shape the behavioral interpretation of affiliative social touch are also discussed. Finally, we consider the conservation of these mechanisms in human. The paper argues that affiliative social touch is not encoded by dedicated pathways for specific social behaviors; rather, common somatosensory signals gain social meaning through interactions with distributed neural circuits and state-dependent modulatory mechanisms. Understanding how ascending somatosensory pathways transform affiliative social contact into socially meaningful representations provides a unifying framework for investigating the neural basis of social behavior.",
       "abstract_zh": "",
@@ -1909,7 +1535,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 38,
+      "index": 30,
       "pmid": "43097289",
       "title": "Device - Based Autonomic Modulation in Arrhythmia and Beyond.",
       "title_zh": "在心律失常及其他疾病中基于设备的自主神经调节。",
@@ -1926,7 +1552,7 @@
         "1523-3782",
         "1534-3170"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43097289/",
       "abstract": "PURPOSE OF REVIEW: Autonomic imbalance contributes to the initiation and maintenance of cardiac arrhythmias and represents an emerging therapeutic target. This review summarizes the current evidence for device-based and targeted autonomic neuromodulation and evaluates its potential across arrhythmias and cardiovascular disease.\nRECENT FINDINGS: Preclinical and clinical studies of vagus nerve stimulation, ganglionated plexus ablation, renal and cardiac sympathetic denervation and baroreflex activation therapy demonstrate beneficial effects on autonomic tone, electrophysiological remodeling, inflammation and arrhythmic burden. Emerging evidence also supports applications beyond arrhythmias, including heart failure and systemic inflammatory disease. Although neuromodulation shows promising therapeutic potential, clinical efficacy remains heterogeneous, with important uncertainties regarding optimal targets, stimulation parameters, patient selection, and treatment monitoring. Future research should prioritize standardized protocols, validated biomarkers, phenotype-specific strategies, and closed-loop approaches.",
       "abstract_zh": "",
@@ -1955,7 +1581,7 @@
       "ranking_status": "unverified"
     },
     {
-      "index": 39,
+      "index": 31,
       "pmid": "43092674",
       "title": "AI-Driven Non-Invasive Scalp EEG Biosensing for Real-Time Seizure Prediction Using Lightweight Gradient Boosting Ensembles.",
       "title_zh": "使用轻量级梯度提升集成算法，通过人工智能驱动的无创头皮脑电生物传感实现实时癫痫发作预测。",
@@ -1971,7 +1597,7 @@
       "issns": [
         "1424-8220"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43092674/",
       "abstract": "BACKGROUND: Clinical translation of non-invasive scalp electroencephalography (EEG) seizure prediction is severely hindered by patient-dependency, elevated false alarm rates, and excessive computational latency. This study introduces a computationally lightweight, patient-independent machine learning pipeline designed to achieve cross-patient generalization and robust false alarm suppression without requiring subject-specific calibration.\nMETHODS: Using the continuous multi-channel scalp EEG dataset from the CHB-MIT benchmark (materials/setting), signals underwent dual-stage filtering (1-70 Hz bandpass, 60 Hz notch), artifact removal via Extended FastICA, and Common Average Referencing. Dimensionality was reduced via Principal Component Analysis (12 orthogonal components, >95.4% variance explained). Continuous streams were partitioned into 5 s sliding windows (90% overlap) to extract multi-domain temporal, spectral, and discrete wavelet features, subsequently pruned via ANOVA F-testing to 168 salient predictors. Pre-ictal transitions (20 to 5 min prior to seizure onset, incorporating an excluded 5 min prediction horizon buffer) were classified using a synchronized ensemble of regularized XGBoost and leaf-wise LightGBM models. Dual-model coincidence was governed by a 30 s moving temporal alignment window coupled with 12-epoch persistence smoothing and a 30 min refractory lockout. To prevent intra-subject data leakage, multi-session recordings from the same individual (Cases 01 and 21) were strictly co-located within the training set, and the pipeline was evaluated on an isolated cohort of four completely unseen subjects (Patients 20, 22-24) across 156.5 continuous, unsampled hours.\nRESULTS: On the independent unseen test cohort, the post-processed framework achieved a primary event-level seizure sensitivity of 100% (34/34 seizures detected; 95% Clopper-Pearson CI: 89.72-100.0%), mathematically bounded by the test sample size, with a false alarm rate of 0.415/h (an 89.5% reduction versus the raw ensemble) and a mean Seizure Prediction Horizon of 17.03 min. Under continuous 0.5 s sliding-window streaming (designed for real-time edge persistence filtering), the framework demonstrated 99.80% operational pre-ictal alert consistency (60,772/60,894 sliding windows; specificity: 98.64%, precision: 91.20%, F1-score: 95.31%). Evaluated on strictly independent, non-overlapping 5 s epochs (N = 6120), the ensemble retained a pre-ictal sensitivity of 99.1%, confirming robust performance independent of window overlap. Execution latency was 0.0057 ms per window, delivering a >1000× speedup over state-of-the-art 3D-CNN and Transformer architectures.\nCONCLUSIONS: By eliminating multi-session data leakage and mitigating clinical alarm fatigue, this pipeline offers reliable cross-patient generalizability, practical intervention timing, and ultra-low computational latency suitable for real-time deployment on low-power wearable closed-loop neurostimulation devices.",
       "abstract_zh": "",
@@ -2002,7 +1628,7 @@
       "ranking_status": "matched"
     },
     {
-      "index": 40,
+      "index": 32,
       "pmid": "43088379",
       "title": "Proprioception and Sensorimotor Control After Stroke: A Systematic Review of Non-Invasive Peripheral Neuromodulation and Neurorehabilitation Technologies.",
       "title_zh": "中风后的本体感觉和感觉运动控制：对非侵入性外周神经调节和神经康复技术的系统综述。",
@@ -2021,7 +1647,7 @@
       "issns": [
         "2076-3425"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43088379/",
       "abstract": "BACKGROUND/OBJECTIVES: Proprioceptive impairment can limit recovery after stroke, yet functional gains may be mistaken for sensory recovery. This systematic review evaluated non-invasive vibratory and peripheral or afferent electrical stimulation targeting proprioception, kinesthetic perception, sensorimotor processing, and neurorehabilitation technologies.\nMETHODS: Following PRISMA 2020, we synthesized 38 publications: 33 primary empirical studies spanning clinical, mechanistic, and technological research, and five secondary reviews (three systematic/meta-analytic and two narrative/technical). Historical search records were incompletely recoverable. Evidence was classified by design and outcome domain, distinguishing direct proprioceptive assessments, neurophysiological correlates, and motor or functional outcomes. Methodological quality was appraised using design-specific tools.\nRESULTS: Direct proprioceptive assessment was uncommon. Focal and whole-body vibration, afferent electrical stimulation, neuromuscular and functional electrical stimulation, and technology-assisted approaches showed variable effects on kinesthetic perception, cortical activity, balance, gait, and motor performance. However, motor and functional gains did not consistently coincide with measurable proprioceptive recovery. Among 15 parallel-group randomized trials, eight raised some concerns and seven were judged at high overall risk of bias.\nCONCLUSIONS: The evidence supports possible sensorimotor effects of peripheral neuromodulation but cannot establish an optimal protocol for proprioceptive restoration. Future controlled trials should jointly measure proprioception, neurophysiological responses, and functional outcomes, including retention and transfer.",
       "abstract_zh": "",
@@ -2048,7 +1674,7 @@
       "ranking_status": "unverified"
     },
     {
-      "index": 41,
+      "index": 33,
       "pmid": "43088000",
       "title": "Neural State Geometry: Unifying Amplitude Landscapes, Coherency Geometry and Information Geometry for EEG State Estimation.",
       "title_zh": "神经状态几何：统一振幅景观、相干性几何和信息几何，用于脑电图状态估计。",
@@ -2069,7 +1695,7 @@
       "issns": [
         "2306-5354"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43088000/",
       "abstract": "Brain-state engineering requires measurement and modulation through interpretable, physics-informed coordinates of EEG state structure, change and intervention response. Applications include cognitive fatigue monitoring, neuromodulation readout and progress toward adaptive closed-loop neurotechnology. We introduce Neural State Geometry (NSG), which is a sensor-space framework derived from the complex analytic EEG field rather than a biophysical neuronal model. NSG integrates a Neural Amplitude Landscape (NAL), mapping analytic-amplitude distributions to statistical temperature, internal energy, entropy and heat capacity through exact canonical statistical thermodynamics; pairwise Stokes/coherency geometry representing inter-channel organisation using electromagnetic coherence theory; and quantum-information-inspired state-space geometry quantifying selected-basis organisation. We evaluate NSG through controlled synthetic tests, outcome-blind human-EEG amplitude-model comparison, a single-participant cognitive fatigue example, and a single-investigator transcranial focused ultrasound (TUS) neuromodulation feasibility case. Synthetic tests established descriptor selectivity and common-source sensitivity of zero-lag second-order geometry. NAL/generalised-gamma improved participant-balanced held-out prediction over Rayleigh, Nakagami and gamma but not lognormal. The cognitive fatigue example showed predominantly positive PRE-POST NAL shifts with spectral and second-order deformation. In the fixed-order TUS case, the largest reference-stable NAL displacement occurred at the application site alongside broader sensor-space deformation. NSG provides an interpretable layer for comparing natural and intervention-associated EEG states, supporting future biomarker and target-engagement validation, mechanistic investigation and closed-loop neural engineering.",
       "abstract_zh": "",
@@ -2099,141 +1725,33 @@
       "ranking_status": "matched"
     },
     {
-      "index": 42,
-      "pmid": "43084793",
-      "title": "Dual-Target Adaptive Deep-Brain Stimulation for Tourette Syndrome.",
-      "title_zh": "用于治疗抽动秽语综合征的双靶点自适应深部脑刺激。",
-      "journal": "The New England journal of medicine",
-      "iso_journal": "N Engl J Med",
+      "index": 34,
+      "pmid": "43104072",
+      "title": "The role of circadian clock dysfunction in Alzheimer disease pathogenesis.",
+      "title_zh": "昼夜节律时钟功能障碍在阿尔茨海默病发病机制中的作用。",
+      "journal": "Nature reviews. Neuroscience",
+      "iso_journal": "Nat Rev Neurosci",
       "authors": [
-        "Okun MS",
-        "Gómez Durán J",
-        "Lowor GT",
-        "Hook MP",
-        "Pontone GM",
-        "Bowers D",
-        "Arias F",
-        "Allen W",
-        "Cagle J",
-        "Rafferty EC",
-        "Korytov I",
-        "Malaty I",
-        "Foote KD",
-        "Butson CR",
-        "Gunduz A"
+        "Sharma A",
+        "Musiek ES"
       ],
-      "pubdate": "2026 Nov 26",
-      "doi": "10.1056/NEJMc2608489",
+      "pubdate": "2026 11 27",
+      "doi": "10.1038/s41583-026-01104-7",
       "issns": [
-        "0028-4793",
-        "1533-4406"
+        "1471-003X",
+        "1471-0048"
       ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084793/",
-      "abstract": "",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104072/",
+      "abstract": "The circadian clock generates 24-hour rhythms in mammalian behaviour, physiology and gene expression. Fragmentation of daily activity rhythms is among the earliest clinical features of Alzheimer disease (AD), and there is accumulating evidence that circadian disruption contributes to AD pathogenesis. This Review examines the bidirectional relationship between AD pathology and the molecular circadian clock. At the cellular level, ageing and AD pathology extensively reprogramme circadian rhythms of gene expression in a cell-type-specific manner. Conversely, genetic manipulation of clock genes in defined cell populations has revealed that astrocyte and microglial clocks control glial reactivity, neuroinflammation, lysosomal function, lipid handling and the aggregation of amyloid-β, tau and α-synuclein. The circadian clock also governs brain waste clearance through its interaction with sleep, and circadian interventions (behavioural and pharmacological) modify pathology in mouse models. We close with the questions that future longitudinal human studies and cell-type-resolved experiments will need to answer.",
       "abstract_zh": "",
       "hit_groups": [
-        "D"
+        "R"
       ],
       "group_count": 1,
-      "relevance_score": 3,
-      "relevance_hits": [
-        "adaptive",
-        "brain stimulation",
-        "stimulation"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Letter"
-      ],
-      "publication_label": "来信",
-      "abstract_status": "not_provided",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜MEDICINE, GENERAL & INTERNAL：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 43,
-      "pmid": "43080516",
-      "title": "Task exposure and stimulation duration modulate HD-tDCS effects on working memory in older adults.",
-      "title_zh": "任务暴露和刺激持续时间调节HD-tDCS对老年人工作记忆的影响。",
-      "journal": "Frontiers in aging neuroscience",
-      "iso_journal": "Front Aging Neurosci",
-      "authors": [
-        "Tan DGH",
-        "Lam TLH",
-        "Fu YY",
-        "Lau BW",
-        "Liu KPY",
-        "Datta A",
-        "Alain C"
-      ],
-      "pubdate": "2026 11 10",
-      "doi": "10.3389/fnagi.2026.1891406",
-      "issns": [
-        "1663-4365"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43080516/",
-      "abstract": "INTRODUCTION: Age-related working-memory decline has been associated with altered neural oscillations, and high-definition transcranial direct current stimulation (HD-tDCS) may improve cognition. However, responses vary and may depend on prior task engagement and stimulation duration.\nMETHODS: We examined these factors in a randomized, double-blind, sham-controlled crossover study of 39 healthy older adults (65.4 ± 3.0 years). Participants received real and sham 2-mA HD-tDCS over the left dorsolateral prefrontal cortex for 10 or 20 min. Task exposure before real stimulation was determined by stimulation sequence, creating less- and more-exposure groups. Working-memory performance and EEG spectral power were assessed during two-back tasks before and after stimulation.\nRESULTS: Change in discrimination sensitivity (Δd') showed a Stimulation × Duration × Exposure interaction. Exploratory comparisons indicated that 10-min real stimulation improved Δd' relative to sham in the less-exposure group but reduced Δd' in the more-exposure group; neither 20-min subgroup showed a significant effect. Secondary inverse-efficiency analyses showed improved efficiency after real stimulation under less exposure and poorer efficiency under more exposure. The more-exposure, 10-min group also showed increased central beta power following real stimulation. Associations between beta-power changes and poorer behavioral performance did not remain significant after false-discovery-rate correction.\nDISCUSSION: These findings suggest that HD-tDCS effects vary with stimulation duration and prior task context. However, the small subgroups and confounding of task exposure with stimulation order and session position require cautious interpretation. Larger studies independently manipulating exposure and stimulation order are needed to confirm these potentially state-dependent effects.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "D"
-      ],
-      "group_count": 1,
-      "relevance_score": 15,
-      "relevance_hits": [
-        "eeg",
-        "transcranial",
-        "stimulation"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜3区",
-      "jcr_quartile": "2026发布版（2025数据）｜GERIATRICS & GERONTOLOGY：Q1；NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 44,
-      "pmid": "43078685",
-      "title": "Spasmodic Dysphonia and Muscle Tension Dysphonia: A Review of Neuroimaging and Neurophysiological Evidence.",
-      "title_zh": "痉挛性发音障碍和肌张力性发音障碍：神经影像学和神经生理学证据综述。",
-      "journal": "Journal of voice : official journal of the Voice Foundation",
-      "iso_journal": "J Voice",
-      "authors": [
-        "Safia IH",
-        "Chen Y",
-        "Yu Q",
-        "Chen D",
-        "Yang H"
-      ],
-      "pubdate": "2026 11 24",
-      "doi": "10.1016/j.jvoice.2026.10.061",
-      "issns": [
-        "0892-1997",
-        "1873-4588"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078685/",
-      "abstract": "OBJECTIVES: Spasmodic dysphonia (SD), or laryngeal dystonia (LD), and muscle tension dysphonia (MTD) are clinically overlapping voice disorders with different positions in current pathophysiological models. This review synthesizes multimodal neuroimaging and neurophysiological evidence on their central mechanisms, compares the implicated neural systems, and assesses whether such measures can aid future differential diagnosis.\nMETHODS: A structured search was conducted in PubMed/MEDLINE, Europe PMC, and Google Scholar (final search, March 29, 2026), limited to English-language publications from January 2000 through March 2026 and supplemented by reference-list screening and forward citation tracking. Evidence was synthesized across task-based and resting-state fMRI, structural MRI and morphometry, diffusion tensor and kurtosis imaging, PET, transcranial magnetic stimulation (TMS), and magnetoencephalography. Studies were appraised qualitatively for design, sample size, diagnostic phenotype, comparator groups, treatment or botulinum toxin washout status, findings, and limitations.\nRESULTS: The SD/LD literature provided relatively consistent evidence of abnormalities across distributed voice-control networks involving cortical, subcortical, cerebellar, and brainstem systems, recurring in primary sensorimotor cortex, supplementary and premotor regions, inferior frontal and parietal cortices, insula, putamen, thalamus, cerebellum, and their white-matter connections. Some abnormalities persisted outside phonation or before movement onset, supporting a trait-like component; TMS showed impaired cortical inhibition and a shortened cortical silent period (CSP) in SD/LD. The MTD evidence base remained limited, comprising one case-control task-fMRI study of ten women, one single-patient pre-/post-treatment fMRI study, and one TMS study with an MTD comparator. These findings suggested possible central involvement but did not establish a causal mechanism, a stable MTD-specific network, or the contributions of compensation, state-dependent effects, and phonatory effort; comparable CSP shortening was not reported in MTD.\nCONCLUSIONS: SD/LD is best understood as a distributed disorder of central voice-control networks, whereas MTD appears to be a hyperfunctional voice disorder with plausible but incompletely characterized central influences. Unequal evidence volume should not be read as established biological divergence, and the \"neurological\" versus \"non-neurological\" distinction remains provisional. Imaging and physiological measures are not yet validated biomarkers, and CSP is only a candidate marker pending replication and validation. Larger, clinically stratified, harmonized multimodal head-to-head studies are needed, potentially integrating neural, physiological, acoustic, and clinical measures for reliable differential diagnosis.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "D"
-      ],
-      "group_count": 1,
-      "relevance_score": 3,
-      "relevance_hits": [
-        "transcranial",
-        "biomarker",
-        "stimulation"
-      ],
-      "priority": "推荐",
+      "relevance_score": 0,
+      "relevance_hits": [],
+      "priority": "浏览",
       "publication_types": [
         "Journal Article",
         "Review"
@@ -2241,65 +1759,12 @@
       "publication_label": "综述",
       "abstract_status": "available",
       "related_articles": [],
-      "cas_partition": "2025版｜待核验（期刊资料未覆盖）",
-      "jcr_quartile": "2026发布版（2025数据）｜待核验（期刊资料未覆盖）",
-      "ranking_status": "unverified"
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
+      "ranking_status": "matched"
     },
     {
-      "index": 45,
-      "pmid": "43078576",
-      "title": "Adaptive Subthalamic Nucleus Deep Brain Stimulation in Parkinson's Disease: Results and Learnings from a Consecutive, Real-World Cohort.",
-      "title_zh": "帕金森病患者的自适应丘脑底核深部脑刺激：来自连续性真实世界队列的结果和经验教训。",
-      "journal": "Movement disorders clinical practice",
-      "iso_journal": "Mov Disord Clin Pract",
-      "authors": [
-        "Gonzalez-Robles C",
-        "Mancuso M",
-        "Candelario-McKeown J",
-        "Krueger MT",
-        "Akram H",
-        "Zrinzo L",
-        "Foltynie T",
-        "Xu SS",
-        "Limousin P"
-      ],
-      "pubdate": "2026 11 24",
-      "doi": "10.1002/mdc3.70918",
-      "issns": [
-        "2330-1619"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078576/",
-      "abstract": "BACKGROUND: Adaptive deep brain stimulation (aDBS)-automatically modulating amplitude based on local field potential (LFP) activity -is a promising alternative to continuous amplitude DBS delivery (cDBS). Data on its efficacy and safety in real-world conditions are scarce.\nOBJECTIVES: The aim of the study was to report on the initial experience with alpha-beta (8-30 Hz)-guided subthalamic nucleus (STN) aDBS in Parkinson's disease (PD) in a single-center cohort.\nMETHODS: PD patients were consecutively enrolled after STN DBS surgery, had traditional cDBS programming postoperatively, and were systematically reviewed at 3 months (initial LFP-guided cDBS setup), 6 months (preadaptive setup), 7 months (aDBS initiation), 8-9 months (short-term visit), and 10-13 months (medium-term visit). Clinical, neurophysiological, and patient perception data were collected.\nRESULTS: Of 18 patients (34 hemispheres) who were switched to aDBS, 17 and 15 remained on aDBS at the short-term and medium-term time points, respectively. aDBS was comparable to cDBS in most outcomes, and better outcomes were observed on motor fluctuations (Movement Disorder Society-Unified Parkinson's Disease Rating Scale [MDS-UPDRS] Part IV-1.5 points, P = 0.02) and quality of life (39-item Parkinson's Disease Questionnaire [PDQ-39] Summary Index-1.4 points, P = 0.01) compared to LFP-guided cDBS. After aDBS setup, an 80% patient-reported improvement was observed in symptoms persisting on cDBS (mainly gait problems, tremor, and dyskinesia). LFP peak frequency remained stable over time.\nCONCLUSIONS: aDBS was safe, feasible, preferred by patients, and clinically comparable to optimized cDBS for most outcomes in a consecutive, unblinded cohort, providing additional benefits on motor fluctuations and quality of life. A systematic approach in selecting the LFP band and thresholds pre-aDBS and programming settings post-aDBS is recommended.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "D"
-      ],
-      "group_count": 1,
-      "relevance_score": 28,
-      "relevance_hits": [
-        "lfp",
-        "adaptive",
-        "brain stimulation",
-        "deep brain stimulation",
-        "stimulation",
-        "thalamic",
-        "subthalamic",
-        "aDBS"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜待核验（期刊资料未覆盖）",
-      "jcr_quartile": "2026发布版（2025数据）｜待核验（期刊资料未覆盖）",
-      "ranking_status": "unverified"
-    },
-    {
-      "index": 46,
+      "index": 35,
       "pmid": "43086462",
       "title": "The what, how and where of statistical learning: a neurocognitive synthesis.",
       "title_zh": "统计学习的“什么”、“如何”和“在哪里”：神经认知综合。",
@@ -2317,7 +1782,7 @@
         "1471-003X",
         "1471-0048"
       ],
-      "first_seen": "2026-11-28",
+      "first_seen": "2026-11-29",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43086462/",
       "abstract": "The ability to learn environmental regularities - statistical learning - is crucial for language, cognition and behaviour. Despite decades of research, fundamental questions remain about what statistical learning is, how the mind supports it and where in the brain it is implemented. We address these questions with a framework based on Marr's levels of analysis. At the 'what' level, we suggest that statistical learning is best defined in terms of its goal: to learn latent structure in the input across repeated exposures. We focus on three widely studied sequential statistical learning tasks that embody this definition: embedded pattern, artificial grammar and serial reaction time tasks. At the 'how' and 'where' levels, our comprehensive reviews reveal that sequential statistical learning depends on at least two cognitive learning processes (prediction-based learning and chunking) and two well-established neural learning circuits (rooted in the basal ganglia and the medial temporal lobe). We describe empirically motivated 'many-to-many' mappings between the tasks, learning processes and neural circuits that integrate the three levels. Further, we suggest that task, input and learner characteristics can shift the relative reliance on these processes and circuits. Overall, our synthesis elucidates the cognitive and neural substrates of sequential statistical learning and provides predictions to guide future research.",
       "abstract_zh": "",
@@ -2339,94 +1804,6 @@
       "related_articles": [],
       "cas_partition": "2025版｜医学｜1区",
       "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 47,
-      "pmid": "43078909",
-      "title": "Rewiring cancer: peripheral nerves control tumours.",
-      "title_zh": "重塑癌症：外周神经控制肿瘤。",
-      "journal": "Nature reviews. Neuroscience",
-      "iso_journal": "Nat Rev Neurosci",
-      "authors": [
-        "Kovacs AD",
-        "Brockhaus DS",
-        "Vermeer PD"
-      ],
-      "pubdate": "2026 11 24",
-      "doi": "10.1038/s41583-026-01105-6",
-      "issns": [
-        "1471-003X",
-        "1471-0048"
-      ],
-      "first_seen": "2026-11-28",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078909/",
-      "abstract": "The peripheral nervous system has emerged as an important regulator of cancer biology. Once considered passive bystanders, tumour-infiltrating neurites are now recognized as active components of the tumour microenvironment that influence tumour progression through direct and indirect interactions with malignant, immune, stromal, glial and vascular cells. Recent studies have demonstrated that peripheral tumours recruit and remodel infiltrating neurites, inducing transcriptional, structural and functional changes that resemble neural injury and regenerative programs. These reprogrammed neurites release neurotransmitters, neuropeptides and other factors that directly promote tumour cell proliferation, migration and survival while reshaping the surrounding microenvironment. Neural signalling influences antitumour immunity, reprogrammes fibroblasts and promotes angiogenesis, collectively generating conditions that support disease progression. In turn, tumour-associated neurites undergo profound alterations in their connectivity, activity and molecular state, highlighting the dynamic and reciprocal nature of tumour-nerve interactions. These discoveries have reshaped our understanding of how pro-tumorigenic microenvironments are established and maintained. Importantly, defining the molecular pathways that mediate neural regulation of cancer has revealed new therapeutic opportunities, including the potential repurposing of FDA-approved agents that target neural signalling pathways. As the field of cancer neuroscience continues to advance, the nervous system is increasingly recognized not only as a regulator of tumour behaviour but also as a promising target for therapeutic intervention.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "R"
-      ],
-      "group_count": 1,
-      "relevance_score": 2,
-      "relevance_hits": [
-        "ecog"
-      ],
-      "priority": "浏览",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "publication_label": "综述",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 48,
-      "pmid": "43084901",
-      "title": "The aging brain and epilepsy: Current knowledge and novel therapeutic targets.",
-      "title_zh": "衰老的大脑和癫痫：当前知识和新型治疗靶点。",
-      "journal": "Pharmacological reviews",
-      "iso_journal": "Pharmacol Rev",
-      "authors": [
-        "Löscher W",
-        "Forcelli PA"
-      ],
-      "pubdate": "2026 10 30",
-      "doi": "10.1016/j.pharmr.2026.100168",
-      "issns": [
-        "0031-6997",
-        "1521-0081"
-      ],
-      "first_seen": "2026-11-27",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084901/",
-      "abstract": "The prevalence and incidence of unprovoked seizures and epilepsy markedly increase in older populations, most commonly secondary to cerebrovascular disease or neurodegenerative processes such as Alzheimer disease. This late-onset epilepsy (LOE) carries unique clinical challenges, including altered drug metabolism and drug efficacy. Despite this, animal models of aging are rarely included in the preclinical development of novel antiseizure medications (ASMs). Here, we provide a comprehensive perspective on the basic and cellular physiology and pharmacology underlying LOE pathogenesis and treatment. Aged rodents exhibit profoundly altered seizure susceptibility, including an increased vulnerability to focal seizures and epileptogenesis caused by physiological changes in the aging brain. Despite this, both aged rodents and older patients demonstrate an increased sensitivity to the anticonvulsant effects of several established ASMs. We highlight how this enhanced efficacy is driven not only by pharmacokinetic alterations but also by complex pharmacodynamic shifts, including altered GABAA and glutamate receptor subunit composition, ion channel modifications, and compensatory network adaptations. These occur on the background of neuroinflammation, oxidative stress, and the accumulation of senescent cells, all emerging therapeutic targets in the epilepsy. Finally, this review explores the intersection of Alzheimer disease and epilepsy, and evaluates the potential of newer experimental therapeutic pathways, including mechanistic target of rapamycin inhibition, senolytics, sirtuin activators, and blood-brain barrier protection. By integrating basic cellular mechanisms with preclinical in vivo data, this review emphasizes the urgent need to incorporate aged animal models in ASM discovery pipelines to successfully identify novel therapies for the treatment of LOE and tailor treatments for the aging brain. SIGNIFICANCE STATEMENT: Late-onset epilepsy (LOE) is the third most common neurological disorder in older people after stroke and dementia and is often associated with high cognitive, psychological, and psychosocial comorbidity burden and frailty, however, has received comparatively little attention. This review evaluates animal models for LOE, assesses the neurobiological mechanisms of the aged brain's increased sensitivity to seizures and epilepsy, and discusses current and potential novel therapeutic targets, providing a vital resource for advancing LOE research and improving therapeutic approaches.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "ER"
-      ],
-      "group_count": 1,
-      "relevance_score": 23,
-      "relevance_hits": [
-        "epilepsy",
-        "seizure",
-        "seizures",
-        "anticonvulsant",
-        "focal",
-        "antiseizure"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "publication_label": "综述",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜PHARMACOLOGY & PHARMACY：Q1",
       "ranking_status": "matched"
     }
   ]
