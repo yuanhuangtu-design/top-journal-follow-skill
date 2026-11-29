@@ -52,7 +52,7 @@ def load_catalog():
     return names, identifiers
 
 
-def paper_rankings(paper):
+def _paper_rankings(paper):
     names, identifiers = load_catalog()
     matches = [identifiers[value.upper()] for value in paper.get('issns', [])
                if value.upper() in identifiers]
@@ -80,6 +80,24 @@ def paper_rankings(paper):
         return {'cas_partition': value, 'jcr_quartile': value, 'ranking_status': 'not_applicable'}
     return {'cas_partition': CAS_PREFIX + '待核验（期刊资料未覆盖）',
             'jcr_quartile': JCR_PREFIX + '待核验（期刊资料未覆盖）', 'ranking_status': 'unverified'}
+
+
+@lru_cache(maxsize=1)
+def load_journal_notes():
+    path = Path(__file__).resolve().parents[1] / 'config/journal_notes.json'
+    return json.loads(path.read_text(encoding='utf-8'))['journals'] if path.exists() else []
+
+
+def paper_rankings(paper):
+    result = _paper_rankings(paper)
+    identifiers = {value.upper() for value in paper.get('issns', [])}
+    names = {journal_key(paper.get(key, '')) for key in ('journal', 'iso_journal')}
+    for note in load_journal_notes():
+        matched = bool(identifiers & set(note['issns'])) if identifiers else bool(names & {journal_key(n) for n in note['names']})
+        if matched:
+            result['journal_partition_note'] = note['note']
+            break
+    return result
 
 
 def enrich_report(report):
