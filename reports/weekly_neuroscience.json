@@ -1,11 +1,11 @@
 {
   "meta": {
-    "report_date": "2026-11-22",
-    "target_edat": "2026-11-21",
+    "report_date": "2026-11-29",
+    "target_edat": "2026-11-28",
     "pipeline": "PubMed E-utilities",
     "source": "NCBI PubMed · Neuron、Brain、Nature Neuroscience",
-    "generated_at": "2026-11-22 01:29:37",
-    "strategy_version": "2026-11-07-coverage-v1",
+    "generated_at": "2026-11-29 02:24:46",
+    "strategy_version": "2026-11-27-cas1-reviews-v1",
     "priority_note": "自动相关度仅作推荐；必读由读者判断",
     "search_complete": true,
     "journal_rankings": {
@@ -23,59 +23,156 @@
       "count": 18,
       "total": 18,
       "pmids": [
-        "43063940",
-        "43062366",
-        "43061830",
-        "43057232",
-        "43053524",
-        "43052404",
-        "43052403",
-        "43049192",
-        "43045847",
-        "43045846",
-        "43044584",
-        "43043870",
-        "43043867",
-        "43040885",
-        "43040875",
-        "43040038",
-        "43039018",
-        "43038986"
+        "43104062",
+        "43103406",
+        "43099166",
+        "43098138",
+        "43095792",
+        "43094361",
+        "43094358",
+        "43094294",
+        "43079974",
+        "43079064",
+        "43078095",
+        "43077319",
+        "43076871",
+        "43073587",
+        "43073586",
+        "43072373",
+        "43067349",
+        "43066526"
       ],
       "status": "ok",
-      "edat_start": "2026-11-15",
-      "edat_end": "2026-11-21",
-      "query": "((\"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Nat Neurosci\"[Journal]) AND (\"2026-11-15\"[EDAT] : \"2026-11-21\"[EDAT]))"
+      "edat_start": "2026-11-22",
+      "edat_end": "2026-11-28",
+      "query": "((\"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Nat Neurosci\"[Journal]) AND (\"2026-11-22\"[EDAT] : \"2026-11-28\"[EDAT]))"
     }
   ],
   "dedup_total": 18,
   "papers": [
     {
       "index": 1,
-      "pmid": "43063940",
-      "title": "Spectral envelopes of facial movements predict intention, cortical representations, and neural prosthetic control.",
+      "pmid": "43104062",
+      "title": "Hippocampal reactivation of aversive experience promotes a slow-breathing recovery state.",
+      "title_zh": "",
+      "journal": "Nature neuroscience",
+      "iso_journal": "Nat Neurosci",
+      "authors": [
+        "Mahéo B",
+        "Bagur S",
+        "Hayhurst C",
+        "Bryzgalov D",
+        "Chouvaeff M",
+        "Callas E",
+        "Schmidt C",
+        "Gallopin T",
+        "Benchenane K"
+      ],
+      "pubdate": "2026 11 27",
+      "doi": "10.1038/s41593-026-02519-2",
+      "issns": [
+        "1097-6256",
+        "1546-1726"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104062/",
+      "abstract": "Adaptive responses to threat require both defensive behaviors that minimize danger and mechanisms that restore physiological balance. The behavioral and neural substrates of such recovery processes remain poorly defined. Here, using a two-location fear conditioning paradigm in male mice, we identify a distinct slow-breathing immobility state that emerges after threat avoidance in safe parts of the environment and supports poststress recovery. This state is characterized by 2- to 4-Hz respiration and hippocampal reactivation of the aversive experience during sharp-wave ripples (SWRs). Post-task stress levels were predicted by the balance between time spent in defensive freezing and in the slow-breathing recovery state, rather than by the number of shocks received. Disruption of hippocampal SWRs reduced the occurrence of this state and increased stress levels, whereas diazepam promoted this state while suppressing SWRs, dissociating immediate physiological relief from hippocampus-dependent processes. These findings identify a brain-body recovery state that regulates stress and suggest that hippocampal reactivation contributes to emotional resilience.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "POOL"
+      ],
+      "group_count": 1,
+      "relevance_score": 5,
+      "relevance_hits": [
+        "hippocampal",
+        "adaptive"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 2,
+      "pmid": "43103406",
+      "title": "Tuning curves as random projections.",
       "title_zh": "",
       "journal": "Neuron",
       "iso_journal": "Neuron",
       "authors": [
-        "Hakim R",
-        "Jaggi A",
-        "Heo G",
-        "Matsumoto H",
-        "Uchida N",
-        "Watabe-Uchida M",
-        "Datta SR",
-        "Musall S",
-        "Sabatini BL"
+        "Yan X",
+        "Hennig JA",
+        "Sheth SA",
+        "Hayden BY"
       ],
-      "pubdate": "2026 11 16",
-      "doi": "10.1016/j.neuron.2026.10.016",
+      "pubdate": "2026 11 27",
+      "doi": "10.1016/j.neuron.2026.10.029",
       "issns": [
         "0896-6273",
         "1097-4199"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43063940/",
-      "abstract": "Animals use coordinated facial movements to sample the environment, ingest nutrients, and communicate. Rodents produce rhythmic facial movements during spontaneous behavior and cognitive tasks. Measuring these movements precisely and linking them to neural activity remains challenging. We introduce face-rhythm, an unsupervised pipeline that combines markerless point-tracking, spectral analysis, and non-negative tensor decomposition to reduce facial video to a small set of interpretable components. Applied to videos of mice performing Pavlovian conditioning, a brain-machine interface task, and free behavior, face-rhythm recovers whisking, sniffing, licking, and subtler motifs. The resulting components are consistent across animals, decode task variables and internal states, and explain cortical activity with a low-rank representation. Facial motor cortex neurons are predicted well by a phase-invariant spectral transformation of movements above roughly 0.5 Hz, whereas slower movements retain a phase-variant representation. Face-rhythm compares favorably with deep-learning tracking and embedding methods while yielding an interpretable description of facial behavior.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103406/",
+      "abstract": "The random projection hypothesis proposes that some neurons' tuning functions correspond to a random projection of the space of encoded variables. Random projections result in neural codes with several appealing features, including preservation of geometry (enabling compressed sensing and increased storage capacity), robustness to both noise and damage, high dimensionality (when combined with standard non-linearities), lack of need for centralized organization, and easy and cheap scalability. The random projection hypothesis is supported by a growing body of neuroscientific findings. It is also supported by parallel findings in artificial intelligence (AI), where it describes many properties of the responses of neurons in many deep learning systems. Indeed, the shared use of random projection-like features in the brain and in AI may reflect their shared need to extract behaviorally relevant structure from a vast feature space without sacrificing the expressive capacity needed for flexible behavior.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "POOL"
+      ],
+      "group_count": 1,
+      "relevance_score": 1,
+      "relevance_hits": [
+        "deep learning"
+      ],
+      "priority": "浏览",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "publication_label": "综述",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 3,
+      "pmid": "43099166",
+      "title": "The identity gene Fezf2 is repurposed postnatally to specify inhibitory input in an activity-dependent manner.",
+      "title_zh": "",
+      "journal": "Nature neuroscience",
+      "iso_journal": "Nat Neurosci",
+      "authors": [
+        "Kroon T",
+        "Sanalidou S",
+        "Maeso P",
+        "Yang H",
+        "Garces T",
+        "Ahmed N",
+        "Alis R",
+        "Dominguez-Canterla Y",
+        "Niñerola S",
+        "Dunville K",
+        "Del Blanco B",
+        "Barco A",
+        "Flames N",
+        "Rico B"
+      ],
+      "pubdate": "2026 11 26",
+      "doi": "10.1038/s41593-026-02515-6",
+      "issns": [
+        "1097-6256",
+        "1546-1726"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099166/",
+      "abstract": "The development and function of cortical circuits require an appropriate balance of excitation and inhibition. Pyramidal cells, the principal excitatory cells in the cerebral cortex, recruit inhibitory synapses in proportion to their activity. How each pyramidal cell subtype achieves the cell-type-specific levels of inhibition it requires is unknown. Here we show in mice that a neuronal identity gene is repurposed postnatally to regulate inhibitory connectivity. Fezf2, which encodes a transcription factor that establishes the identity of extratelencephalic pyramidal cells in layer 5 during embryonic development, is regulated by activity after birth only in those neurons. Activity-dependent FEZF2 controls the number of inhibitory synapses formed by parvalbumin-expressing interneurons through regulation of the cell-surface protein Cadherin-22. Our findings reveal that a gene specifying neuronal subtype identity is redeployed to control how activity refines wiring, giving activity-dependent circuit development its cell-type specificity.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
@@ -95,118 +192,35 @@
       "ranking_status": "matched"
     },
     {
-      "index": 2,
-      "pmid": "43062366",
-      "title": "Correction to: Treatment evolution in spinal muscular atrophy: insights from the SMArtCARE registry.",
-      "title_zh": "",
-      "journal": "Brain : a journal of neurology",
-      "iso_journal": "Brain",
-      "authors": [],
-      "pubdate": "2026 11 20",
-      "doi": "10.1093/brain/awag397",
-      "issns": [
-        "0006-8950",
-        "1460-2156"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43062366/",
-      "abstract": "",
-      "abstract_zh": "",
-      "hit_groups": [
-        "POOL"
-      ],
-      "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
-      "priority": "浏览",
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "not_provided",
-      "related_articles": [
-        {
-          "relation": "ErratumFor",
-          "pmid": "41431300",
-          "source": "Brain. 2026 Mar 5;149(3):818-827. doi: 10.1093/brain/awaf472."
-        }
-      ],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 3,
-      "pmid": "43061830",
-      "title": "Cortical and meningeal neuroimmune interactions contribute to the generation of migraine headaches.",
-      "title_zh": "",
-      "journal": "Brain : a journal of neurology",
-      "iso_journal": "Brain",
-      "authors": [
-        "Erdener ŞE",
-        "Kaya Z",
-        "Dalkara T"
-      ],
-      "pubdate": "2026 11 20",
-      "doi": "10.1093/brain/awag413",
-      "issns": [
-        "0006-8950",
-        "1460-2156"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43061830/",
-      "abstract": "Migraine is a prevalent disorder that ranks as the second leading cause of disability among all diseases. Recent advancements have significantly enhanced our comprehension of its underlying pathophysiology. Growing evidence highlights complex neuroimmune signaling networks-particularly interactions between meningeal nociceptors and resident immune cells-as key contributors to headache generation. The clinical success of anti-calcitonin gene-related peptide (CGRP) antibodies underscores the importance of intercellular communication between the dural nociceptive nerves and adjacent resident immune cells such as macrophages in migraine headache. Notably, the intercellular inflammatory interplay is not confined to the meninges. Disturbances within the brain parenchyma potentially act as initiating triggers, as suggested by the presence of aura and premonitory symptoms preceding the headache. Recent experimental discoveries indicate that neuronal stress triggers an inflammatory signaling cascade that, through interactions with astrocytes and microglia, propagates to the meninges, ultimately inducing meningeal neurogenic inflammation and headache. This model is supported by converging experimental evidence and human imaging studies employing PET and quantitative MRI, which document the presence of changes compatible with inflammatory activity within the brain parenchyma and overlying meninges of patients with migraine with aura. Genetic studies identifying several inflammation-related genes and pathways as risk factors for migraine further corroborate this concept. Furthermore, cell-specific transcriptomic analyses of mouse brains have revealed astrocyte-selective activation of nuclear factor kappa B -regulated inflammatory transcriptional pathways after cortical spreading depolarization, the neurophysiological correlate of migraine aura. Owing to their extensive interface with the cerebrospinal fluid, astrocytes are uniquely positioned to release inflammatory mediators to activate meningeal nociceptors and immune cells. Insights from pain research suggest that neuroimmune interactions may be responsible for the widespread parenchymal increases in 18 kDa translocator protein (TSPO) PET signals observed in migraine with aura patients. This discovery also identifies TSPO as a potential player in migraine pathophysiology and novel drug target. In this review, by integrating cellular and molecular findings from peripheral pain and inflammation research, we examine the dynamic interactions between neurons and glia, as well as between meningeal nociceptors and immune cells in the context of migraine headache. This perspective provides a conceptual framework for understanding how nociceptors and glial cells coordinate to signal non-homeostatic brain states-initiating protective, tightly regulated responses without progressing to overt neuroinflammatory disease and provides novel insight into the findings of PET studies involving TSPO.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "POOL"
-      ],
-      "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
-      "priority": "浏览",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
       "index": 4,
-      "pmid": "43057232",
-      "title": "The neural mechanisms of fast versus slow decision-making.",
+      "pmid": "43098138",
+      "title": "Frontal ripples cooperate with mixed-selectivity neurons for compositional sequence control.",
       "title_zh": "",
       "journal": "Neuron",
       "iso_journal": "Neuron",
       "authors": [
-        "Nashaat M",
-        "Oraby H",
-        "Krasniqi F",
-        "Goh-Sauerbier ST",
-        "Bosc M",
-        "Koerner S",
-        "Lobova A",
-        "Karayel S",
-        "Kepecs A",
-        "Larkum ME"
+        "Jiang X",
+        "Xiong Y",
+        "Fang W",
+        "Wang L"
       ],
-      "pubdate": "2026 11 19",
-      "doi": "10.1016/j.neuron.2026.10.024",
+      "pubdate": "2026 11 26",
+      "doi": "10.1016/j.neuron.2026.10.031",
       "issns": [
         "0896-6273",
         "1097-4199"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43057232/",
-      "abstract": "One hallmark of intelligent behavior is the ability to optimize how much time is devoted to decisions. Yet the principles governing decision timing remain unclear. Here, we developed a novel paradigm for directly comparing decision-making between mice and humans. This approach allowed us to combine widefield and 2-photon imaging in the mouse frontal cortex with optogenetic inhibition to examine the underlying mechanisms. We found that history-dependent refinement of sequences in the medial frontal cortex (MFC), versus a thresholding mechanism in the lateral frontal cortex (LFC), provides a unified logic for decision strategy on a trial-by-trial basis. Notably, behavioral performance and strategy were profoundly disrupted by optogenetic inhibition of the MFC compared with that of the LFC, revealing a dominant cognitive role for MFC in decision selection and timing. These dynamics reflect reinforcement-learning updates that explain timing variability better than sensory evidence. Our findings provide a computational framework that unifies voluntary decision-making across species.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43098138/",
+      "abstract": "In mammals, bursts of high-frequency local field potential oscillations, or \"ripples,\" often accompany sequential spatiotemporal associations. However, whether and how ripples support the control of sequences remains largely unexplored. We trained two macaque monkeys to perform a visuospatial sequence working memory task that required flexible assembly and manipulation of sequence constituents. We found that frontal ripples preferentially cooccurred with mixed-selectivity neurons that encoded multiple sequence items and that ripple rates predicted the neurons' contributions to sequence representations. Crucially, co-ripples and phasic synchronization with local spiking activity delineated a potential time window for coordinating or binding sequence constituent information. Furthermore, this binding process could be generalized to longer sequences and even sequence reconstruction. Thus, coupling of frontal cortical ripples with mixed-selectivity neurons underlies sequence formation and reorganization in working memory.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
       ],
       "group_count": 1,
-      "relevance_score": 2,
+      "relevance_score": 1,
       "relevance_hits": [
-        "optogenetic"
+        "generalized"
       ],
       "priority": "浏览",
       "publication_types": [
@@ -221,43 +235,51 @@
     },
     {
       "index": 5,
-      "pmid": "43053524",
-      "title": "ERN EURO-NMD expert opinion on management of new biologic therapies in myasthenia gravis.",
+      "pmid": "43095792",
+      "title": "Basal forebrain atrophy links short-latency afferent inhibition to cognition in Parkinson's disease.",
       "title_zh": "",
       "journal": "Brain : a journal of neurology",
       "iso_journal": "Brain",
       "authors": [
-        "Cheli M",
-        "Vissing J",
-        "Ramdas S",
-        "Stanislav V",
-        "Uccheddu MB",
-        "Lutgarde A",
-        "Behin A",
-        "Cortés-Vicente E",
-        "Kostera-Pruszczyk A",
-        "Punga AR",
-        "Gilhus NE",
-        "Meisel A",
-        "Maggi L"
+        "Martín-Rodríguez JF",
+        "Franco-Rosado P",
+        "Perez-Calvo C",
+        "Iglesias-Camacho E",
+        "San-Eufrasio M",
+        "Castellano-Guerrero AM",
+        "Gómez-Campos FJ",
+        "Díaz-Galván P",
+        "Villarreal-Garza B",
+        "Labrador-Espinosa MÁ",
+        "Silva-Rodríguez J",
+        "Luque-Ambrosiani AC",
+        "Ojeda-Lepe E",
+        "Muñoz-Delgado L",
+        "Macías-García D",
+        "Adarmes-Gómez A",
+        "Jesús S",
+        "Carrillo F",
+        "Claudio-Fernandez E",
+        "Roldan Lora F",
+        "Grothe MJ",
+        "Mir P"
       ],
-      "pubdate": "2026 11 19",
-      "doi": "10.1093/brain/awag407",
+      "pubdate": "2026 11 26",
+      "doi": "10.1093/brain/awag281",
       "issns": [
         "0006-8950",
         "1460-2156"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43053524/",
-      "abstract": "Myasthenia Gravis is a potentially life-threatening autoimmune disease of the neuromuscular junction with fluctuating muscle weakness and fatigability. In recent years, the therapeutic landscape has been notably reshaped by the introduction of new therapies. These agents, primarily acting through complement inhibition or neonatal Fc-receptor blockade, have demonstrated significant efficacy and favorable safety profiles in randomized clinical trials and real-world settings. Their advent has refined clinical management, particularly in refractory patients, leading to meaningful improvements in patients' quality of life and future expectations. Meanwhile, in this evolving therapeutic landscape, new challenges and uncertainties in clinical decision-making have been raised, as new therapies are now part of the standard care in Myasthenia Gravis. Differences in regulatory agency approvals and reimbursement policies across Europe result in heterogeneous access to therapies, complicating treatment decisions and limiting shared real-world experiences. Consequently, clinicians face complex dilemmas regarding optimal patient selection, treatment choice, and long-term management strategies. To address these issues, a panel of experts, including adult and pediatric neurologists and patient representatives, within the framework of the European Reference Network for Neuromuscular Diseases convened to develop consensus-based positions. The aim of this work was to identify, explore, and discuss key challenges associated with the use of new therapies and to propose a practical approach to support clinicians in this rapidly evolving field. Given the variability in clinical approach, treatment availability and reimbursement policies across European healthcare systems, this position paper seeks to provide guidance that are adaptable across diverse settings. A literature review was conducted, focusing on pivotal clinical trials and real-world evidence. Eleven key topics were identified and discussed, and for each, consensus statements were developed and refined through a modified Delphi process: patient assessment from both clinician and patient perspectives; the role of autoantibodies and optimization of serological testing; selection of immunotherapies; definitions of treatment response and failure in the context of new therapies; strategies for switching between therapies; predictors of treatment response; management of concomitant therapies, including corticosteroids and conventional immunosuppressant; discontinuation strategies; their potential role as early-line therapies; their applicability in ocular MG; and future therapeutic perspectives, including ongoing clinical trials. In conclusion, new therapies represent a major advance in Myasthenia Gravis care but also introduce significant complexity. This expert position paper provides a framework to support clinicians in decision-making and highlights the need for harmonized guidelines and further research to optimize their use in routine practice.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095792/",
+      "abstract": "Cognitive impairment in Parkinson's disease is closely associated with degeneration of the cholinergic system, yet the precise structure-function relationships underlying this link remain incompletely characterized. Short-latency afferent inhibition (SAI) is a widely used neurophysiological marker of cholinergic circuit integrity, but its specific anatomical substrate and relationship to domain-specific cognitive decline are not fully elucidated. This study integrated neurophysiology, structural MRI and cognitive data to characterize the association between cholinergic basal forebrain (cBF) atrophy, SAI and cognitive performance in Parkinson's disease. In this cross-sectional study, we enrolled 119 patients with Parkinson's disease spanning the cognitive continuum from normal cognition to dementia (mean age 63.9 ± 9 years) and 32 healthy controls. All participants underwent assessment of SAI and multimodal MRI for automated volumetry of anterior and posterior basal forebrain subregions and substantia nigra free-water mapping. Cognitive status was classified using the Parkinson's Disease Cognitive Rating Scale (PD-CRS), yielding scores for global cognition and fronto-subcortical and posterior-cortical functions. Regression models and bootstrap mediation analysis were used to examine the SAI-cognition association and decompose it into components shared with and independent of the cBF volume. SAI was reduced in patients compared with controls. Within the PD group, after adjustment for clinically relevant covariates, SAI was significantly associated with PD-CRS total (β = -0.19, P = 0.013) and posterior-cortical scores (β = -0.44, P < 0.001), but not with the fronto-subcortical score (β = -0.13, P = 0.103). A mediation analysis identified a significant indirect path from SAI to global cognition through the posterior cBF volume [indirect β = -0.071, 95% confidence interval (CI) (-0.158, -0.013); 42% of the total association], with the residual direct path no longer statistically significant after inclusion of the mediator (β = -0.083, P = 0.260). A significant indirect path through the posterior cBF was additionally observed for the posterior-cortical score [indirect β = -0.061, 95% CI (-0.127, -0.006); 15% of the total association], alongside a substantial residual direct effect (β = -0.36, P < 0.001), consistent with SAI capturing aspects of the cholinergic system relevant to posterior-cortical performance beyond macroscopic cBF atrophy alone. These findings are consistent with SAI reflecting cholinergic circuit integrity linked to cBF structural status. The observed pattern of association, in which the posterior cBF volume captures a substantial proportion of the SAI-cognition covariance, positions SAI as a candidate functional marker for tracking cholinergic contributions to cognitive decline in Parkinson's disease, pending longitudinal validation.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
       ],
       "group_count": 1,
-      "relevance_score": 1,
-      "relevance_hits": [
-        "refractory"
-      ],
+      "relevance_score": 0,
+      "relevance_hits": [],
       "priority": "浏览",
       "publication_types": [
         "Journal Article"
@@ -271,142 +293,38 @@
     },
     {
       "index": 6,
-      "pmid": "43052404",
-      "title": "Author Correction: An aging-sensitive secreted phospholipase confers neuroprotection and cognitive resilience.",
-      "title_zh": "",
-      "journal": "Nature neuroscience",
-      "iso_journal": "Nat Neurosci",
-      "authors": [
-        "Vicidomini C",
-        "Goode TD",
-        "Yu R",
-        "Mehta I",
-        "McAvoy KM",
-        "Beveridge CH",
-        "Randolph CE",
-        "Iyer SN",
-        "Victor MB",
-        "Leary N",
-        "Evans L",
-        "Steinbaugh MJ",
-        "Lai ZW",
-        "Lyon MC",
-        "San Silvestre MRF",
-        "Tosoni G",
-        "Ayyildiz D",
-        "Ho Sui S",
-        "Yamamoto K",
-        "Murakami M",
-        "Salta E",
-        "Tsai LH",
-        "Chopra G",
-        "Sahay A"
-      ],
-      "pubdate": "2026 11 18",
-      "doi": "10.1038/s41593-026-02554-z",
-      "issns": [
-        "1097-6256",
-        "1546-1726"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43052404/",
-      "abstract": "",
-      "abstract_zh": "",
-      "hit_groups": [
-        "POOL"
-      ],
-      "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
-      "priority": "浏览",
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "not_provided",
-      "related_articles": [
-        {
-          "relation": "ErratumFor",
-          "pmid": "42881225",
-          "source": "Nat Neurosci. 2026 Oct 15. doi: 10.1038/s41593-026-02465-z."
-        }
-      ],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 7,
-      "pmid": "43052403",
-      "title": "Neotenic expansion of adult-born dentate granule cells reconfigures GABAergic inhibition to enhance social memory consolidation.",
-      "title_zh": "",
-      "journal": "Nature neuroscience",
-      "iso_journal": "Nat Neurosci",
-      "authors": [
-        "Chung A",
-        "Alipio JB",
-        "Ghosh M",
-        "Evans L",
-        "Miller SM",
-        "Goode TD",
-        "Mehta I",
-        "Ahmed OJ",
-        "Sahay A"
-      ],
-      "pubdate": "2026 11 18",
-      "doi": "10.1038/s41593-026-02503-w",
-      "issns": [
-        "1097-6256",
-        "1546-1726"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43052403/",
-      "abstract": "Immature adult-born dentate granule cells (abDGCs) show heightened synaptic and structural plasticity and preferentially contribute to hippocampal-dependent memory. Protracted maturation (neoteny) of abDGCs in higher mammals is posited to offset the decline in adult hippocampal neurogenesis by supporting increased plasticity. Here we found that selective, synchronous expansion of 4-week-old immature, but not 8-week-old mature, mouse abDGCs promotes recruitment of fast-spiking parvalbumin-expressing inhibitory interneurons (INs) in hippocampal CA3 and CA2, increases feed-forward inhibition, decreases social memory interference and enhances social memory consolidation. In vivo local field potential recordings in dorsal CA1 and CA2 revealed increased baseline power, amplitude and duration of sharp-wave ripples, as well as enhanced rate modulation by social experience. Inhibitory neuron-targeted chemogenetic manipulations implicate dorsal CA3 and CA2 INs, including parvalbumin-expressing INs, as necessary and sufficient for social memory consolidation following and sans neotenic expansion of abDGCs, respectively. Our findings suggest that neoteny of abDGCs supports cognition by increasing feed-forward inhibition in DG-CA3 and DG-CA2 and promoting network oscillations that underlie memory consolidation.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "POOL"
-      ],
-      "group_count": 1,
-      "relevance_score": 3,
-      "relevance_hits": [
-        "hippocampal"
-      ],
-      "priority": "推荐",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 8,
-      "pmid": "43049192",
-      "title": "The hippocampus as a latent diffusion engine for memory, perception and cognitive dysfunction.",
+      "pmid": "43094361",
+      "title": "Longitudinal trajectories of plasma biomarkers, amyloid-β burden and cognitive decline in Alzheimer's disease.",
       "title_zh": "",
       "journal": "Brain : a journal of neurology",
       "iso_journal": "Brain",
       "authors": [
-        "Jones DT",
-        "Breakspear M"
+        "Yakoub Y",
+        "Qiu T",
+        "Peyrot C",
+        "Fajardo Valdez A",
+        "Salvadó G",
+        "Villeneuve S",
+        "Pichet Binette A",
+        "for Alzheimer’s Disease Neuroimaging Initiative (ADNI), Foundation for the National Institutes of Health (FNIH) Biomarkers Consortium Plasma Aβ and Phosphorylated Tau as Predictors of Amyloid and Tau Positivity in Alzheimer's Disease Project Team\n"
       ],
-      "pubdate": "2026 11 18",
-      "doi": "10.1093/brain/awag325",
+      "pubdate": "2026 11 26",
+      "doi": "10.1093/brain/awag418",
       "issns": [
         "0006-8950",
         "1460-2156"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43049192/",
-      "abstract": "The hippocampus is a central cognitive hub whose dysfunction contributes to most neurodegenerative dementias. Despite extensive knowledge of its anatomy, physiology and circuitry, a unifying account that links hippocampal dynamics to cognition and clinical syndromes remains lacking. Drawing on systems neuroscience and recent advances in generative artificial intelligence, we conceptualize the hippocampus as a latent diffusion engine that compresses sensory, interoceptive and cognitive inputs into low-dimensional representations and regenerates percepts, episodic memories and imagined scenes for cortical integration. Travelling waves of cortico-hippocampal oscillations, aligned with large-scale functional gradients, schedule and structure this generative process and organize distributed neural activity into coherent, semantically grounded constructs. We formalize this proposal as stochastic latent oscillatory diffusion (SLOD), a biologically grounded framework that maps hippocampal-cortical computations onto specific anatomical substrates and dynamical processes. While we do not suggest that the hippocampus implements diffusion algorithms per se, we show that its computations can be decomposed into homologous operations including compression, stochastic exploration, conditioning and reconstruction, whose formal structure closely parallels that of latent diffusion models. Finally, we demonstrate how major neurodegenerative dementias, including the Alzheimer's disease spectrum, dementia with Lewy bodies and frontotemporal dementia, can be understood as selective breakdowns of distinct components of this generative architecture.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094361/",
+      "abstract": "Plasma p-tau217 biomarkers support Alzheimer's diagnosis but most evidence remains cross-sectional. Understanding how these biomarkers change over time, whether assays perform similarly, and how such changes relate to Aβ plaque accumulation and cognitive decline is needed to guide patient care. We analyzed 393 cognitively unimpaired and impaired participants from the ADNI-FNIH consortium (mean age 72.7 years; 49% female; 37% Aβ-PET positive) with longitudinal plasma biomarkers across 14 assays, Aβ-PET and cognitive assessments over a mean follow-up of 5.4 years. Plasma p-tau217 was measured across five assays, and Aβ42/40, p-tau181, GFAP and NfL were examined in secondary analyses. Linear mixed-effects models estimated individual rates of change for plasma biomarkers, Aβ-PET Centiloids, and cognitive performance. Linear regressions related concurrent rates of change in plasma biomarkers, Centiloids and cognition in the whole group, by Aβ-PET status, and by Aβ and tau (AT) PET status in a subsample of 272 participants. For comparison, analogous cross-sectional analyses examined associations between plasma biomarker levels and baseline Centiloids or cognitive performance. Finally, semipartial R² values were calculated across all models to quantify the relative variance explained by plasma biomarker and other covariates. Plasma p-tau217 levels increased across all five assays (standardized β = 0.06-0.08, P < 0.001), whereas Aβ42/40 was largely stable. Among Aβ-PET negative individuals, greater p-tau217 increases were consistently associated with concurrent Aβ accumulation (standardized β = 0.40-0.52, P < 0.001), but not in Aβ-PET positive individuals. Conversely, greater p-tau217 increases were most strongly associated with cognitive decline in Aβ-PET positive individuals (standardized β = 0.41-0.56, P < 0.001). In the tau-PET subsample, p-tau217 change was associated with Aβ accumulation in A-T- and, to a lesser extent, A+T- individuals, but not in A+T+ individuals. P-tau217 was the largest contributor to Aβ-PET variance in longitudinal (20.9-28.8%) and cross-sectional (31.8-47.9%) models. For cognition, however, p-tau217 change was the largest contributor in longitudinal models (22.2-30.6%), whereas cognitive status contributed more than p-tau217 cross-sectionally. Although of lower magnitude than for p-tau217, rates of change in p-tau181 and GFAP showed similar stage-dependent associations. In earlier stages, longitudinal changes in p-tau217 paralleled ongoing Aβ accumulation, whereas once Aβ pathology was established, p-tau217 change was more closely associated with cognitive decline than with further Aβ accumulation. These findings indicate that p-tau217 reflects an early Aβ-associated tau response before aggregated tau pathology, supporting the value of longitudinal p-tau217 for stage-dependent disease monitoring.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
       ],
       "group_count": 1,
-      "relevance_score": 3,
+      "relevance_score": 8,
       "relevance_hits": [
-        "hippocampal"
+        "biomarker"
       ],
       "priority": "推荐",
       "publication_types": [
@@ -420,73 +338,23 @@
       "ranking_status": "matched"
     },
     {
-      "index": 9,
-      "pmid": "43045847",
-      "title": "Author Correction: Trans-ancestry genome-wide analyses of bipolar disorder in East Asian and European populations improve genetic discovery.",
+      "index": 7,
+      "pmid": "43094358",
+      "title": "Reward-based motor learning in post-stroke hemiparesis.",
       "title_zh": "",
-      "journal": "Nature neuroscience",
-      "iso_journal": "Nat Neurosci",
+      "journal": "Brain : a journal of neurology",
+      "iso_journal": "Brain",
       "authors": [
-        "Zhang CY",
-        "Li M",
-        "Sun P",
-        "Hui L",
-        "Gao Y",
-        "Yang JZ",
-        "Zhang N",
-        "Feng X",
-        "Wu Y",
-        "Guo L",
-        "Yuan J",
-        "Jiang HY",
-        "Cheng YQ",
-        "Ma S",
-        "Gong Q",
-        "Sun Y",
-        "Li Y",
-        "Qu N",
-        "Yin XY",
-        "Wang L",
-        "Yang Y",
-        "Wang C",
-        "Lv L",
-        "Zhou D",
-        "Li X",
-        "Chen X",
-        "Zhang C",
-        "Chen J",
-        "Song X",
-        "Tang J",
-        "Cai J",
-        "Fan W",
-        "Tang W",
-        "Tang W",
-        "Li W",
-        "Tang X",
-        "Zhang X",
-        "Lu Y",
-        "Yao YG",
-        "Wang C",
-        "So HC",
-        "Iwata N",
-        "Ikeda M",
-        "Saito T",
-        "Liu Z",
-        "Xu S",
-        "Yue W",
-        "GeseDNA Research Team",
-        "Fang Y",
-        "Zhu F",
-        "Xiao X",
-        "Li M"
+        "Hadjiosif AM"
       ],
-      "pubdate": "2026 11 17",
-      "doi": "10.1038/s41593-026-02547-y",
+      "pubdate": "2026 11 26",
+      "doi": "10.1093/brain/awag419",
       "issns": [
-        "1097-6256",
-        "1546-1726"
+        "0006-8950",
+        "1460-2156"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43045847/",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094358/",
       "abstract": "",
       "abstract_zh": "",
       "hit_groups": [
@@ -497,49 +365,132 @@
       "relevance_hits": [],
       "priority": "浏览",
       "publication_types": [
-        "Published Erratum"
+        "Editorial",
+        "Comment"
       ],
-      "publication_label": "期刊论文（研究设计待核对）",
+      "publication_label": "述评/社论",
       "abstract_status": "not_provided",
       "related_articles": [
         {
-          "relation": "ErratumFor",
-          "pmid": "41291230",
-          "source": "Nat Neurosci. 2026 Feb;29(2):293-305. doi: 10.1038/s41593-025-02147-2."
+          "relation": "CommentOn",
+          "pmid": "42081374",
+          "source": "Brain. 2026 May 04:awag162. doi: 10.1093/brain/awag162."
         }
       ],
       "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 8,
+      "pmid": "43094294",
+      "title": "From heterogeneous to identical burst suppression: a continuum of network simplification.",
+      "title_zh": "",
+      "journal": "Brain : a journal of neurology",
+      "iso_journal": "Brain",
+      "authors": [
+        "Schreier DR",
+        "Fecchio M"
+      ],
+      "pubdate": "2026 11 26",
+      "doi": "10.1093/brain/awag406",
+      "issns": [
+        "0006-8950",
+        "1460-2156"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43094294/",
+      "abstract": "",
+      "abstract_zh": "",
+      "hit_groups": [
+        "POOL"
+      ],
+      "group_count": 1,
+      "relevance_score": 0,
+      "relevance_hits": [],
+      "priority": "浏览",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "not_provided",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 9,
+      "pmid": "43079974",
+      "title": "Hypothalamic delivery of self-assembled Ampkα1 siRNA via host extracellular vesicles treats obesity.",
+      "title_zh": "",
+      "journal": "Brain : a journal of neurology",
+      "iso_journal": "Brain",
+      "authors": [
+        "Ur-Rehman U",
+        "Javed A",
+        "Yi Z",
+        "Zhao J",
+        "Wang Y",
+        "Iqbal H",
+        "Xin J",
+        "Yuan Z",
+        "Chen W",
+        "Zeng L",
+        "Waqas N",
+        "Wang B",
+        "Liao Y",
+        "Xiao R"
+      ],
+      "pubdate": "2026 11 25",
+      "doi": "10.1093/brain/awag416",
+      "issns": [
+        "0006-8950",
+        "1460-2156"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079974/",
+      "abstract": "Obesity remains a significant global health issue characterized by complex pathophysiology and severe metabolic complications. Genetic suppression of AMP-activated protein kinase alpha 1 (Ampkα1) in steroidogenic factor 1 (SF1) neurons of the ventromedial hypothalamus (VMH) promote feeding-independent obesity resistance by activating brown adipose tissue (BAT) thermogenesis via uncoupling protein 1 (UCP1). While RNA interference (RNAi) offers precision in modulating such targets, translating oligonucleotide therapies for neurological applications has been impeded by inefficient in vivo delivery, poor blood-brain barrier (BBB) penetration and off-target toxicity. Here, we report a non-viral RNA interference strategy combining small interfering RNA (siRNA) targeting hypothalamic Ampkα1 with a tissue-engineered platform that exploits host tissues as in vivo biogenerators. By leveraging small extracellular vesicles (sEVs) derived from host tissue, our approach achieves brain gene silencing while circumventing the limitations of conventional delivery systems. Notably, this strategy predominantly suppressed Ampkα1 in the SF1 neurons of the VMH of C57BL/6J mice, stimulating BAT thermogenesis and metabolic activation with minimal off-target effects and no detectable adverse effects-enabling a potent, feeding-independent anti-obesity intervention. Moreover, in order to avoid multiple administration of regular gene vector, we designed minicircle vectors that achieved sustained siRNA expression, resulting in significant weight loss for over a week from a single dose. Overall, our findings establish a safe, durable and effective siRNA delivery paradigm, positioning it as a next-generation RNAi therapeutic to address obesity and related metabolic disorders.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "POOL"
+      ],
+      "group_count": 1,
+      "relevance_score": 2,
+      "relevance_hits": [
+        "thalamic"
+      ],
+      "priority": "浏览",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
       "ranking_status": "matched"
     },
     {
       "index": 10,
-      "pmid": "43045846",
-      "title": "Microglia mediate motor memory decay through activity-dependent phagocytosis of myelin sheaths.",
+      "pmid": "43079064",
+      "title": "Highly selective visual circuits in mouse frontal cortex.",
       "title_zh": "",
       "journal": "Nature neuroscience",
       "iso_journal": "Nat Neurosci",
       "authors": [
-        "Hu Z",
-        "Luo Y",
-        "Zhou T",
-        "Wu X",
-        "Ma J",
-        "Wang C",
-        "Wang L",
-        "Wang XD",
-        "Shen Y",
-        "Gu Y",
-        "Wang L"
+        "Lien AD",
+        "Haider B"
       ],
-      "pubdate": "2026 11 17",
-      "doi": "10.1038/s41593-026-02505-8",
+      "pubdate": "2026 11 24",
+      "doi": "10.1038/s41593-026-02520-9",
       "issns": [
         "1097-6256",
         "1546-1726"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43045846/",
-      "abstract": "Experience-dependent changes in myelination are important for motor learning, with newly generated oligodendrocytes contributing to the formation of new myelin. However, motor memories decay over time and the underlying mechanisms remain largely unexplored. Here we show that motor memory decay is linked to changes in memory-associated myelin sheaths resulting from microglial phagocytosis in mouse brain. Mechanistically, reduced activity of motor memory engram cells lowers oligodendrocyte expression of the 'don't eat me' signal from Cluster of differentiation 47 (CD47), facilitating microglial phagocytosis and driving myelin loss. Knockout of CD47 from motor memory-associated oligodendrocytes increased microglial phagocytosis of myelin sheaths and accelerated the decay of motor memory, whereas overexpression of CD47 showed opposite results. Moreover, microglia phagocytose myelin sheaths and synapses independently. Our findings reveal that microglial phagocytosis of motor memory-associated myelin sheaths leads to the decay of motor memory. Since various types of memory require myelination in the brain, this mechanism may contribute to the decay of other memory types.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079064/",
+      "abstract": "It is thought that elementary stimulus encoding happens primarily in the sensory cortex. We found that frontal cortex neurons in awake mice show highly selective visual spatial receptive fields, akin to the visual cortex. These neurons were most sensitive to binocular visual space, required retinotopically aligned V1 input and sent functional axonal feedback throughout the visual cortex, particularly binocular V1. This reveals a cortex-wide circuit suitable for selective feedback control of spatial vision.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
@@ -560,45 +511,30 @@
     },
     {
       "index": 11,
-      "pmid": "43044584",
-      "title": "A cell-type-resolved proteomic atlas reveals intra- and intercellular signaling in Alzheimer's disease.",
+      "pmid": "43078095",
+      "title": "Repetitive levodopa treatment drives cell-type-specific striatal adaptations associated with progressive dyskinesia in parkinsonian mice.",
       "title_zh": "",
       "journal": "Neuron",
       "iso_journal": "Neuron",
       "authors": [
-        "Zhang X",
-        "Yang J",
-        "Yu K",
-        "Shrestha HK",
-        "Zhou Y",
-        "Jiao Y",
-        "Wang J",
-        "Chen PC",
-        "Wang Z",
-        "Ren X",
-        "Sun H",
-        "Liu D",
-        "Yarbro JM",
-        "Wu Z",
-        "Harper K",
-        "He L",
-        "Yuan ZF",
-        "Xu J",
-        "Wang X",
-        "High AA",
-        "Yu G",
-        "Yu J",
-        "Wen Z",
-        "Peng J"
+        "Paz RM",
+        "Ryan MB",
+        "Marcott PF",
+        "Girasole AE",
+        "Faryean J",
+        "Duong V",
+        "Sridhar S",
+        "Nelson AB"
       ],
-      "pubdate": "2026 11 17",
-      "doi": "10.1016/j.neuron.2026.10.019",
+      "pubdate": "2026 11 24",
+      "doi": "10.1016/j.neuron.2026.10.028",
       "issns": [
         "0896-6273",
         "1097-4199"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43044584/",
-      "abstract": "Alzheimer's disease (AD) arises from pathological interactions among diverse brain cell types, but cell-type-specific proteomic changes remain underexplored. Here, we present deep proteomic profiling of sorted or proximity-labeled brain cells from AD mouse models (5xFAD and AppNL-G-F) at multiple ages, quantifying 13,411 proteins in microglia, astrocytes, oligodendrocyte precursor cells, and neurons, with additional spatial information. We identified 3,028 differentially abundant proteins, most of which were absent in a bulk proteomic dataset, and constructed cell-type-specific networks to define functional modules and hub proteins. Comparison with transcriptomic data revealed that ∼30% of proteomic changes are RNA discordant. Further analyses uncovered cross-cell-type signaling proteins conserved in human AD brains, such as pleiotrophin (Ptn), which is transcriptionally enriched in astrocytes but accumulates in microglia. Importantly, recombinant PTN activates human induced microglia (iMG) cells. Thus, these findings provide a comprehensive cell-type-resolved proteomic atlas of AD models, highlighting novel intra- and intercellular signaling events.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43078095/",
+      "abstract": "The use of levodopa to manage Parkinson's disease (PD) symptoms leads to levodopa-induced dyskinesia (LID) and other motor fluctuations, which worsen with disease progression and repeated treatment. Aberrant activity of striatal D1- and D2-expressing medium spiny neurons (D1-/D2-MSNs) underlies LID, but the mechanisms driving its progression remain unclear. Using the 6-hydroxydopamine (6-OHDA) mouse model of PD/LID, we combined in vivo and ex vivo recordings to isolate the effect of repeated treatment in LID worsening and other changes in the motor response to levodopa. We found that LID worsening is linked to potentiation of levodopa-evoked responses in both D1-/D2-MSNs, independent of changes in dopamine release or MSN intrinsic excitability. Instead, strengthening of glutamatergic synapses onto D1-MSNs emerged as a key signature. Moreover, we found that changes in D2-MSN activity are associated with LID duration, which parallels a reduction in D2 receptor (D2R) sensitivity. These findings reveal striatal adaptations contributing to the worsening of levodopa-related complications.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
@@ -619,64 +555,84 @@
     },
     {
       "index": 12,
-      "pmid": "43043870",
-      "title": "TMEM106B analysis in diverse cohorts suggests no association with Parkinson's disease risk.",
+      "pmid": "43077319",
+      "title": "Correction to: Synaptic dysregulation in a mouse model of GRIN2D developmental and epileptic encephalopathy.",
       "title_zh": "",
       "journal": "Brain : a journal of neurology",
       "iso_journal": "Brain",
-      "authors": [
-        "Chaparro-Solano HM",
-        "Kanagasingam S",
-        "Gan-Or Z",
-        "Senkevich K",
-        "Global Parkinson’s Genetic Program (GP2)"
-      ],
-      "pubdate": "2026 11 17",
-      "doi": "10.1093/brain/awag411",
+      "authors": [],
+      "pubdate": "2026 11 24",
+      "doi": "10.1093/brain/awag398",
       "issns": [
         "0006-8950",
         "1460-2156"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43043870/",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43077319/",
       "abstract": "",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
       ],
       "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
-      "priority": "浏览",
+      "relevance_score": 6,
+      "relevance_hits": [
+        "epileptic"
+      ],
+      "priority": "推荐",
       "publication_types": [
-        "Journal Article"
+        "Published Erratum"
       ],
       "publication_label": "期刊论文（研究设计待核对）",
       "abstract_status": "not_provided",
-      "related_articles": [],
+      "related_articles": [
+        {
+          "relation": "ErratumFor",
+          "pmid": "40200555",
+          "source": "Brain. 2025 Nov 4;148(11):3973-3988. doi: 10.1093/brain/awaf125."
+        }
+      ],
       "cas_partition": "2025版｜医学｜1区",
       "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
       "ranking_status": "matched"
     },
     {
       "index": 13,
-      "pmid": "43043867",
-      "title": "Context matters: serum neurofilament light chain, a diagnostic aid in amyotrophic lateral sclerosis.",
+      "pmid": "43076871",
+      "title": "Motor neuron disease due to a novel PIK3R1 mutation.",
       "title_zh": "",
       "journal": "Brain : a journal of neurology",
       "iso_journal": "Brain",
       "authors": [
-        "Smith SE",
-        "Miller TM",
-        "Bucelli RC"
+        "Calco B",
+        "Sweeney CL",
+        "Steiner J",
+        "Wang T",
+        "Markowitz TE",
+        "Ghosh R",
+        "Paul S",
+        "Palicha B",
+        "Dinges SS",
+        "Yoo K",
+        "Henderson L",
+        "McDonald V",
+        "De Ravin SS",
+        "Greenberg B",
+        "Zerbe CS",
+        "Notarangelo LD",
+        "Holland SM",
+        "Nath A",
+        "Safavi F"
       ],
-      "pubdate": "2026 11 17",
-      "doi": "10.1093/brain/awag409",
+      "pubdate": "2026 11 24",
+      "doi": "10.1093/brain/awag403",
       "issns": [
         "0006-8950",
         "1460-2156"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43043867/",
-      "abstract": "",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076871/",
+      "abstract": "Mutations in PIK3R1, which encodes the regulatory subunit (p85α) of class I phosphoinositide 3-kinase (PI3K), are associated with immunologic and developmental disorders, but their effects on the nervous system have not been studied. We identified a novel heterozygous frameshift mutation (PIK3R1 c.1710dup) in a patient with common variable immunodeficiency who developed adult-onset, slowly progressive ALS-like motor-neuron disease. Studies of patient-derived induced pluripotent stem cells (iPSCs) demonstrated PIK3R1 haploinsufficiency with selective AKT activation. Investigation of patient's iPSC-derived motor neurons (iMNs) showed reduced neuronal electrical activity, and markedly increased apoptosis. Single-cell RNA sequencing revealed coordinated up-regulation of differentiation and apoptosis programs across neuronal and glial clusters. Engineering the PIK3R1 c.1710dup mutation into healthy-control iPSCs reproduced the impaired electrical activity, increased apoptosis, and transcriptional vulnerability, confirming the variant's cell-intrinsic pathogenicity. In contrast, introduction of canonical APDS2-associated PIK3R1 splice mutations into the same genetic background did not produce these abnormalities, establishing a variant-class-specific mechanism of PI3K dysfunction. Together, these findings define PIK3R1 c.1710dup as a distinct pathogenic variant that links PI3K-pathway dysregulation to human motor-neuron degeneration and expands the mechanistic spectrum of PIK3R1-associated disease.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
@@ -689,7 +645,7 @@
         "Journal Article"
       ],
       "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "not_provided",
+      "abstract_status": "available",
       "related_articles": [],
       "cas_partition": "2025版｜医学｜1区",
       "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
@@ -697,30 +653,65 @@
     },
     {
       "index": 14,
-      "pmid": "43040885",
-      "title": "Chronic and subacute phenylalanine effects on brain metabolism in adults with phenylketonuria.",
+      "pmid": "43073587",
+      "title": "Presynaptic functional organization by phase separation.",
       "title_zh": "",
-      "journal": "Brain : a journal of neurology",
-      "iso_journal": "Brain",
+      "journal": "Nature neuroscience",
+      "iso_journal": "Nat Neurosci",
       "authors": [
-        "Muri R",
-        "Hoefemann M",
-        "Vallesi V",
-        "Winiger L",
-        "Zwygart K",
-        "Hochuli M",
-        "Trepp R",
-        "Everts R",
-        "Kreis R"
+        "Ogunmowo TH",
+        "Watanabe S"
       ],
-      "pubdate": "2026 11 17",
-      "doi": "10.1093/brain/awag362",
+      "pubdate": "2026 11 23",
+      "doi": "10.1038/s41593-026-02517-4",
       "issns": [
-        "0006-8950",
-        "1460-2156"
+        "1097-6256",
+        "1546-1726"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43040885/",
-      "abstract": "Phenylketonuria (PKU) leads to chronic cerebral exposure to elevated phenylalanine (Phe) despite lifelong dietary treatment, yet the neurometabolic consequences in adulthood remain incompletely understood. We investigated whether adults with early-treated PKU exhibit persistent alterations in brain metabolism and whether these metabolites respond dynamically to subacute Phe fluctuations. Adults with early-treated PKU (n=30) and healthy controls (n=59) underwent proton magnetic resonance spectroscopy (1H-MRS), structural and functional brain MRI to evaluate white matter lesion load (T2-weighted images) and cerebral blood flow (arterial spin labeling), as well as cognitive assessments. Patients additionally participated in a randomized, placebo-controlled crossover intervention with four weeks of oral Phe loading to evaluate subacute metabolic responsiveness. Absolute metabolite concentrations were quantified in predominantly white matter tissue, and associations between blood and brain Phe, white matter lesion load, cerebral blood flow, and cognitive performance were examined. At baseline, patients exhibited higher brain Phe and N-acetylaspartate (NAA) levels, alongside reduced myo-inositol, N-acetylaspartylglutamate (NAAG), and total creatine/phosphocreatine compared with controls. Patients with white matter lesions did not differ in blood and brain metabolites from those without. Four weeks of oral Phe loading increased brain Phe and produced a reversible decrease in myo-inositol, whereas NAA, NAAG, and creatine compounds remained unchanged. Blood and brain Phe concentrations were strongly correlated (r=0.83, p<0.001), and their ratio was subject-dependent. No significant associations were observed between metabolite concentrations and regional cerebral blood flow or cognitive performance after correction for multiple comparisons. Adults with early-treated PKU exhibit persistent neurometabolic alterations involving neuronal-glial metabolism, energy buffering, and astrocytic osmolyte regulation. The findings support a trait-state framework, with stable alterations in NAA, NAAG, and creatine compounds reflecting long-standing metabolic changes, superimposed on a dynamically Phe-sensitive astrocytic response indexed by myo-inositol. The absence of strong associations with cerebral perfusion or cognition suggests that these alterations represent upstream biological processes not captured by macroscopic imaging or behavioral measures.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073587/",
+      "abstract": "Neurons and their synaptic connections harbor numerous and diverse activities through functional organization, thereby enabling nervous system complexity. Within densely packed presynaptic terminals, there exists a mix of molecules, organelles and synaptic vesicles arranged as a set of distinct domains, each with a specific composition that enables discrete functional programs. For example, a subset of synaptic vesicles is made available at the active zone for immediate use, while the vast majority of vesicles are located away from this region and reserved. Likewise, synaptic vesicle recycling and proteolytic processes take place in domains away from the synaptic vesicle cluster. An emerging body of work has established that these functional domains are maintained and regulated by phase separation of molecules, that is, the formation of non-membrane-bound macromolecular condensates. Thus, characterizing the phase separation of molecules and organelles within the presynapse and its role in facilitating robust functional output, diversity and coordination within the presynaptic terminal is crucial for elucidating the vesicle trafficking mechanisms that underlie synaptic transmission.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "POOL"
+      ],
+      "group_count": 1,
+      "relevance_score": 0,
+      "relevance_hits": [],
+      "priority": "浏览",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "publication_label": "综述",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 15,
+      "pmid": "43073586",
+      "title": "A shared meaning component across languages in the human brain.",
+      "title_zh": "",
+      "journal": "Nature neuroscience",
+      "iso_journal": "Nat Neurosci",
+      "authors": [
+        "de Varda AG",
+        "Malik-Moraleda S",
+        "Tuckute G",
+        "Fedorenko E"
+      ],
+      "pubdate": "2026 11 23",
+      "doi": "10.1038/s41593-026-02523-6",
+      "issns": [
+        "1097-6256",
+        "1546-1726"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073586/",
+      "abstract": "Human languages differ profoundly in their sounds, words and grammatical systems, yet all support the communication of complex meanings. How the brain handles this diversity remains a fundamental question in language neuroscience. Multilingual neural network models offer a way to answer this question by representing linguistic content across languages in a shared space. Leveraging these advances, we evaluated the similarity of linguistic representations in speakers of 21 languages. Here we combined existing (12 languages across 4 language families) and newly collected functional magnetic resonance imaging data (9 languages across 4 families) to test encoding models predicting brain activity in the language network using representations from multilingual models. Model representations predicted brain responses reliably within each language. Critically, encoding models trained on one set of languages generalized zero-shot to previously unseen languages, accurately predicting neural responses without exposure to the target language. This cross-lingual generalization extended across variation in language family, stimulus type and presentation modality. These findings point to a shared cross-lingual component for meaning across human languages.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
@@ -728,8 +719,8 @@
       "group_count": 1,
       "relevance_score": 2,
       "relevance_hits": [
-        "absence",
-        "responsive"
+        "generalized",
+        "neural network"
       ],
       "priority": "浏览",
       "publication_types": [
@@ -739,86 +730,44 @@
       "abstract_status": "available",
       "related_articles": [],
       "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 15,
-      "pmid": "43040875",
-      "title": "Motor system inefficiency as an activity-dependent amplifier of fatigue in multiple sclerosis.",
-      "title_zh": "",
-      "journal": "Brain : a journal of neurology",
-      "iso_journal": "Brain",
-      "authors": [
-        "Kavanagh JJ",
-        "Goodlich BI",
-        "Trajano GS",
-        "Thorstensen JR",
-        "Broadley SA"
-      ],
-      "pubdate": "2026 11 17",
-      "doi": "10.1093/brain/awag408",
-      "issns": [
-        "0006-8950",
-        "1460-2156"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43040875/",
-      "abstract": "Multiple sclerosis (MS) fatigue is clinically obvious but mechanistically elusive. It can dominate daily life despite modest disability, stable structural MRI findings, or preserved strength on examination. This Update reviews evidence that an important component of MS fatigue may arise from increased motor-control cost and incomplete recovery after activity. Voluntary muscle activation studies show that some people with MS have incomplete central access to available force, particularly after exertion. Functional imaging studies indicate that apparently preserved movement often depends on expanded recruitment of premotor, cerebellar, striatal, prefrontal, and cingulo-insular systems involved in motor compensation, effort allocation, and body-state monitoring. Metabolic and pathological studies further indicate energetic vulnerability in demyelinated and chronically injured networks, providing biological plausibility for impaired restoration after repeated signalling demands. These findings support a systems framework in which expanded motor-control recruitment may be compensatory when it preserves performance and remains flexible and recoverable, but may amplify MS fatigue when ordinary activity begins from incompletely restored physiological reserve. We outline testable predictions for identifying a motor-cost fatigue phenotype and for designing repeated-measures studies of activity-related fatigue in MS.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "POOL"
-      ],
-      "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
-      "priority": "浏览",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
+      "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
       "ranking_status": "matched"
     },
     {
       "index": 16,
-      "pmid": "43040038",
-      "title": "Distinct prelimbic microcircuits control sensory and affective dimensions of neuropathic pain.",
+      "pmid": "43072373",
+      "title": "A three-axis structural framework for state-dependent spectral gradients in macaque cortex.",
       "title_zh": "",
-      "journal": "Nature neuroscience",
-      "iso_journal": "Nat Neurosci",
+      "journal": "Neuron",
+      "iso_journal": "Neuron",
       "authors": [
-        "Gan Z",
-        "Oswald MJ",
-        "Dou Y",
-        "Naser PV",
-        "Wang L",
-        "Tan LL",
-        "Beretta CA",
-        "Chen Y",
-        "Kaushalya S",
-        "Sonntag I",
-        "Zheng H",
-        "Kuner T",
-        "Kuner R"
+        "Ma A",
+        "Ren Z",
+        "Li Y",
+        "Yu S",
+        "Zhou C",
+        "Hilgetag CC",
+        "Chen Y"
       ],
-      "pubdate": "2026 11 16",
-      "doi": "10.1038/s41593-026-02498-4",
+      "pubdate": "2026 11 23",
+      "doi": "10.1016/j.neuron.2026.10.018",
       "issns": [
-        "1097-6256",
-        "1546-1726"
+        "0896-6273",
+        "1097-4199"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43040038/",
-      "abstract": "The microcircuit mechanisms underlying deactivation and altered output of the medial prefrontal cortex (mPFC), a common feature of several chronic pain conditions, are poorly understood. Here, using unbiased in vivo longitudinal multiphoton imaging in the mouse prelimbic cortex (PrL), we show that nerve injury induces sensitization of all classes of GABAergic interneurons and a phenotypic switch from unimodal to polymodal responses. Through circuit interrogation, we identified functions for caudal geminal eminence-derived Prox1+ interneurons and revealed that distinct classes of inhibitory and excitatory neurons in the PrL have different functions in promoting neuropathic pain. In addition, we show that the sensory and affective dimensions of neuropathic pain engaged two distinct microcircuits, PV+-Rbp4+ neurons and Prox1+-Cux2+/Ntsr1+ neurons, respectively, to control distinct projection outputs. These findings provide a mechanistic basis for how mPFC guides actions to avoid or overcome pain and how prefrontal deactivation exacerbates neuropathic pain.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43072373/",
+      "abstract": "Wakefulness and anesthesia are associated with distinct patterns of large-scale brain activity. However, it remains unclear how state-dependent broadband electrophysiological activity corresponds to spectral gradients and the principles underlying cortical structural gradients. Using cortex-wide macaque electrocorticography (ECoG), we identified a dominant cross-frequency spectral gradient that reorganized between wakefulness and anesthesia. We distilled 29 anatomical, molecular, and connectivity maps into three structural categories, from which we derived natural cortical axes of laminar architecture, local microstructure, and afferent wiring range using biologically motivated models. The awake spectral gradient required the joint contribution of all three axes, whereas anesthesia disrupted this balance, reordering spectral-gradient ranks and reducing functional differentiation. Specifically, ketamine anesthesia reduced the long-range afferent contribution of the third axis, whereas supplementary analyses of propofol anesthesia implicated stronger inhibitory control within the local microstructure of the second axis. Together, altered interplay among the three axes may reshape cortical spectral gradients across brain states.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
       ],
       "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
+      "relevance_score": 2,
+      "relevance_hits": [
+        "ecog",
+        "electrocorticography"
+      ],
       "priority": "浏览",
       "publication_types": [
         "Journal Article"
@@ -832,88 +781,72 @@
     },
     {
       "index": 17,
-      "pmid": "43039018",
-      "title": "D4Z4 methylation and genetic modifiers influence severity in a facioscapulohumeral muscular dystrophy kindred.",
-      "title_zh": "",
-      "journal": "Brain : a journal of neurology",
-      "iso_journal": "Brain",
-      "authors": [
-        "Butterfield RJ",
-        "Dunn DM",
-        "Duval B",
-        "Moldt S",
-        "Wong K",
-        "Flanigan KM",
-        "Leppert MF",
-        "Weiss RB"
-      ],
-      "pubdate": "2026 11 17",
-      "doi": "10.1093/brain/awag124",
-      "issns": [
-        "0006-8950",
-        "1460-2156"
-      ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43039018/",
-      "abstract": "One of the earliest systematic descriptions of facioscapulohumeral muscular dystrophy (FSHD) involved a six-generation kindred tracing back to a single ancestor born in 1775 in Lancashire, England, who later emigrated to Utah in the 1850s. First published in 1950, members of this kindred (K1462) have been followed clinically for decades, with DNA samples archived since the 1980s. Despite sharing the same 5-repeat unit (5RU) D4Z4 contraction on a permissive 4qA haplotype, affected individuals show marked variability in age at onset, clinical severity and disease progression, including within sibships. With long-term follow-up and a shared founder mutation, K1462 is a unique resource for identifying modifiers of disease expression in FSHD. We reintroduce K1462, with enrolment extending into the ninth generation, and perform genomic analysis using modern approaches. Inheritance of the 5RU founder allele was confirmed in 139 individuals, and nanopore Cas9-targeted sequencing determined CpG methylation across the contracted D4Z4 array at base-pair resolution. The 5RU allele showed complete penetrance; however, clinical severity and progression varied widely among affected individuals. Longitudinal analysis of blood-derived genomic DNA demonstrated high stability of D4Z4 CpG methylation within individuals, including samples collected up to 38 years apart, indicating long-term maintenance of the epigenetic state. In contrast, D4Z4 methylation levels differed substantially between individuals and showed a strong inverse correlation with clinical severity. Differences in D4Z4 methylation were observed both within and between families, with a modest but consistent parent-of-origin effect. Whole-genome sequencing analysis found no evidence that rare variants in known FSHD2 genes explained this variability. To assess the contribution of common genetic variation, we performed a pedigree-based genome-wide association analysis of D4Z4 methylation levels, identifying a single genome-wide significant locus on chromosome 15. Variants spanning the promoter and 5' region of HDGFL3, which encodes a PWWP domain chromatin-interacting protein, were associated with increased D4Z4 methylation after accounting for parental transmission, supporting a role for common-variant modulation of methylation in FSHD. These results support a model in which D4Z4 methylation is established through transmission-associated epigenetic resetting, stably maintained within individuals, and quantitatively modified by inherited genetic variation. Together, these findings demonstrate that D4Z4 methylation is a stable, individual-level epigenetic feature that varies across a multigenerational pedigree in a manner that correlates with clinical severity, confirming D4Z4 methylation as a quantitative biomarker and genetically modifiable contributor to disease severity in FSHD.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "POOL"
-      ],
-      "group_count": 1,
-      "relevance_score": 1,
-      "relevance_hits": [
-        "biomarker"
-      ],
-      "priority": "浏览",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
-      "ranking_status": "matched"
-    },
-    {
-      "index": 18,
-      "pmid": "43038986",
-      "title": "Noncoding functions of FMR1 transcript in riboregulation of human neurodevelopment.",
+      "pmid": "43067349",
+      "title": "Disrupting a cargo receptor entrapment complex is a therapeutic node for distinct proteinopathies.",
       "title_zh": "",
       "journal": "Neuron",
       "iso_journal": "Neuron",
       "authors": [
-        "Sandoval SO",
-        "Méndez-Albelo NM",
-        "Chiang HY",
-        "Peters LA",
-        "Kaur H",
-        "Raveendran N",
-        "Knaack S",
-        "Gao Y",
-        "Sirois CL",
-        "Guo Y",
-        "Dayley EE",
-        "Trygstad DN",
-        "Widicus AB",
-        "Lee J",
-        "Yang P",
-        "Ajit R",
-        "Tan J",
-        "Smith RV",
-        "Eckholm MT",
-        "Li L",
-        "Skala MC",
-        "Zhao X"
+        "Riedl Khursigara M",
+        "Goss AC",
+        "Kost-Alimova M",
+        "Keller K",
+        "De Mata CD",
+        "Muraleedharan R",
+        "Collantes ER",
+        "Brown M",
+        "Grinkevich E",
+        "Arines FM",
+        "Lin J",
+        "Byrne P",
+        "Bazua-Valenti S",
+        "Morici E",
+        "Roignot J",
+        "Zavras J",
+        "Silverman BR",
+        "Ignacio JC",
+        "Myung Y",
+        "Kwon S",
+        "Nelson A",
+        "Yoo H",
+        "Melanson M",
+        "Racette M",
+        "Padovano V",
+        "Alper SL",
+        "Carey D",
+        "Udeshi ND",
+        "Carr SA",
+        "Dvela-Levitt M",
+        "Narimatsu T",
+        "Sakuno G",
+        "Correa VSMC",
+        "Efstathiou NE",
+        "Ntentakis DP",
+        "Cao T",
+        "Dong Z",
+        "Nguyen KT",
+        "Menezes CR",
+        "Kurumbail R",
+        "Kazmirski S",
+        "Xiao L",
+        "Wu H",
+        "Liu D",
+        "Iqbal S",
+        "Lander ES",
+        "Vavvas DG",
+        "Palczewski K",
+        "Pablo JLB",
+        "Greka A"
       ],
-      "pubdate": "2026 11 16",
-      "doi": "10.1016/j.neuron.2026.10.015",
+      "pubdate": "2026 11 19",
+      "doi": "10.1016/j.neuron.2026.10.023",
       "issns": [
         "0896-6273",
         "1097-4199"
       ],
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43038986/",
-      "abstract": "The noncoding functions of protein-coding messenger RNAs (mRNAs) are largely ignored. Here, we demonstrate an unexpected noncoding role of FMR1 mRNA in human neurodevelopment. A loss of FMR1 and its protein product, fragile X messenger ribonucleoprotein (FMRP), leads to the neurodevelopmental disorder fragile X syndrome (FXS). Neurons derived from FXS patients display hyperexcitability and immature morphology, whereas FMRP knockout (FMRP-KO) neurons that retain FMR1 transcript expression do not. Multi-omics analyses reveal key metabolic differences between FXS and FMRP-KO neurons. Although both FXS and FMRP-KO neurons exhibit reduced mitochondrial respiration, only FXS neurons exhibit elevated glycolysis. We further discover that the FMR1 transcript riboregulates the levels of the glycolytic enzyme lactate dehydrogenase A (LDHA) by inhibiting the binding of LDHA mRNA to insulin-like growth factor 2 mRNA-binding protein 2 (IGF2BP2). Finally, the FMR1 transcript, independent of FMRP, rescues glycolytic and cellular deficits of FXS neurons. Together, these results suggest that FMR1 is a dual-function RNA in human neurodevelopment.",
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43067349/",
+      "abstract": "Toxic accumulation of mutant proteins within the secretory pathway contributes to genetically and clinically distinct proteinopathies, including inherited retinal disease. We identify a cargo receptor entrapment complex whose disruption clears accumulated mutant proteins and ameliorates disease phenotypes in the kidney and eye. The complex comprises transmembrane emp24 domain (TMED)7, TMED2, TMED9, and TMED10, and it retains structurally and functionally diverse mutant proteins in the early secretory pathway through TMED7 binding to the Golgi protein GRASP55. Disrupting this interaction-dependent entrapment mechanism promotes the clearance of accumulated cargoes. In vivo inducible genetic deletion of TMED7 or treatment with the small-molecule BRD7635 reverses histopathological hallmarks and rescues functional deficits across distinct proteinopathies, including mitigation of vision loss in a mouse model of retinitis pigmentosa. Together, these findings reveal a shared mechanism of mutant protein entrapment that can be therapeutically targeted across distinct diseases.",
       "abstract_zh": "",
       "hit_groups": [
         "POOL"
@@ -930,6 +863,54 @@
       "related_articles": [],
       "cas_partition": "2025版｜医学｜1区",
       "jcr_quartile": "2026发布版（2025数据）｜NEUROSCIENCES：Q1",
+      "ranking_status": "matched"
+    },
+    {
+      "index": 18,
+      "pmid": "43066526",
+      "title": "Cerebellar optogenetic stimulation restores motor cortex activity and behaviour after stroke.",
+      "title_zh": "",
+      "journal": "Brain : a journal of neurology",
+      "iso_journal": "Brain",
+      "authors": [
+        "Kopchock Iii RJ",
+        "Chiang T",
+        "Chen H",
+        "Ko JH",
+        "Demirag Z",
+        "Radit NT",
+        "Cheng MY",
+        "Steinberg GK"
+      ],
+      "pubdate": "2026 11 21",
+      "doi": "10.1093/brain/awag396",
+      "issns": [
+        "0006-8950",
+        "1460-2156"
+      ],
+      "first_seen": "2026-11-29",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43066526/",
+      "abstract": "Stroke causes severe motor deficits, but functional recovery can occur through neural circuit reorganization in areas adjacent to and remote from the infarct. Optogenetic stimulation can modulate neuronal activity and improve recovery in experimental models, yet the population-level cortical dynamics underlying these effects remain poorly understood. The lateral cerebellar nucleus projects to the cortex via the dentatothalamocortical pathway and represents a promising target for remote neuromodulation after stroke. We performed longitudinal one-photon calcium imaging of ipsilesional primary motor cortex layer V neurons in awake, behaving mice (n = 13) following transient middle cerebral artery occlusion. Mice received optogenetic stimulation of the contralesional lateral cerebellar nucleus using CaMKII-driven Channelrhodopsin-2 on post-stroke days 5 through 14. Stimulation-treated and non-stimulated stroke mice were compared across behavioral and neural activity measures for up to 28 days post-stroke. Stroke significantly reduced ipsilesional motor cortex population activity during the subacute phase, with decreased calcium peak frequency (p < 0.001) and amplitude (p = 0.004). Reduced frequency was strongly associated with lesion size at post-stroke day 6 (r² = 0.88, p < 0.001), and reduced amplitude was similarly associated with lesion size at post-stroke day 9 (r² = 0.39, p = 0.022). Cerebellar stimulation counteracted these deficits, significantly increasing both frequency (p = 0.017) and amplitude (p < 0.001) and improving behavioral recovery on the rotating beam task (p = 0.027). Critically, in stimulated animals, motor cortex activity was no longer coupled to lesion size, indicating that stimulation decoupled cortical dynamics from injury severity. Early post-stroke functional connection density among motor cortex neurons predicted long-term behavioral outcome in non-stimulated animals (r² = 0.50, p = 0.033), but this relationship was abolished by stimulation, suggesting that cerebellar stimulation reshaped the recovery trajectory independently of initial network disruption. Stroke also shifted neuronal populations toward minimally active states, and stimulation preserved a higher proportion of moderately active neurons (p = 0.029). These findings define population-level changes in peri-lesional motor cortex after stroke at cellular resolution and demonstrate that cerebellar optogenetic stimulation counteracts stroke-induced cortical dysfunction, decouples recovery from lesion burden, and promotes functional recovery.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "POOL"
+      ],
+      "group_count": 1,
+      "relevance_score": 15,
+      "relevance_hits": [
+        "neuromodulation",
+        "stimulation",
+        "optogenetic"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
       "ranking_status": "matched"
     }
   ]
