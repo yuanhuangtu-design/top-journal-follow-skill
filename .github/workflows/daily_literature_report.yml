@@ -24,9 +24,14 @@ on:
         required: false
         default: ""
       review_pmids:
-        description: "指定补录的一区癫痫综述 PMID，逗号分隔；仅 import_review 使用"
+        description: "指定补录的 PMID，逗号分隔；仅 import_review 使用"
         required: false
         default: ""
+      import_group:
+        description: "定点补录范围：ER=一区癫痫综述；A=主线期刊的癫痫相关论文"
+        type: choice
+        options: [ER, A]
+        default: ER
       edat_start:
         description: "补抓的 PubMed 入库起始日期 YYYY-MM-DD"
         required: false
@@ -133,11 +138,12 @@ jobs:
         if: steps.daily_guard.outputs.should_run == 'true' && (env.RUN_MODE == 'daily' || env.RUN_MODE == 'backfill' || env.RUN_MODE == 'import_review')
         run: pip install --quiet requests deep-translator
 
-      - name: Import selected CAS-1 epilepsy reviews
+      - name: Import selected qualifying papers
         if: env.RUN_MODE == 'import_review'
         env:
           REVIEW_PMIDS: ${{ inputs.review_pmids }}
-        run: python scripts/import_review.py --pmids "$REVIEW_PMIDS"
+          IMPORT_GROUP: ${{ inputs.import_group || 'ER' }}
+        run: python scripts/import_review.py --pmids "$REVIEW_PMIDS" --group "$IMPORT_GROUP"
 
       - name: Run daily literature pipeline
         if: steps.daily_guard.outputs.should_run == 'true' && (env.RUN_MODE == 'daily' || env.RUN_MODE == 'backfill')
@@ -186,6 +192,7 @@ jobs:
             reports/search_progress.json
             reports/review_candidates.json
             reports/selected_reviews_latest.json
+            reports/selected_papers_latest.json
             reports/weekly_candidates.*
             reports/weekly_neuroscience.*
           retention-days: 30

@@ -35,6 +35,8 @@
 
 对已超过正常日期窗口的指定文章，可在工作流选择 `import_review` 并填写 `review_pmids`。该方式仍核验癫痫综述条件和中科院一区，只处理指定PMID；不拉长正常日报窗口、不推进日期进度、不覆盖完整日报。结果保存在 `reports/selected_reviews_latest.json`。
 
+`import_group` 默认 ER，保留上述综述规则。明确选择 A 时，按主线主题和期刊名单核验，并要求中科院2025大类一区；可补入原始研究，不要求其类型为Review。A组定点补录结果另存于 `reports/selected_papers_latest.json`，同样不推进正常日期进度或覆盖完整日报。
+
 ## 来源与版本
 
 - [中科院2025分区资料来源](https://cce.ncepu.edu.cn/xzzx/yjsjx1/7632005045644e61a0d12c7bbeff6204.htm)
