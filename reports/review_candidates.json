@@ -1711,6 +1711,45 @@
       "first_seen": "2026-11-29",
       "last_checked": "2026-11-29",
       "status": "cas_unverified"
+    },
+    "43077262": {
+      "group": "A",
+      "paper": {
+        "pmid": "43077262",
+        "title": "Oxidative stress and glutamine availability shape glial glutamine synthetase remodeling and metabolic adaptation following seizures.",
+        "authors": [
+          "Qi G",
+          "Zhou Y",
+          "Song X",
+          "Gong P",
+          "Gui R",
+          "Wang Z",
+          "Tian C",
+          "Zhou N",
+          "Qin S"
+        ],
+        "journal": "The Journal of clinical investigation",
+        "iso_journal": "J Clin Invest",
+        "issns": [
+          "0021-9738",
+          "1558-8238"
+        ],
+        "pubdate": "2026 11 24",
+        "doi": "10.1172/JCI210342",
+        "abstract": "Reduced expression of astrocytic glutamine synthetase (GS), encoded by the human GLUL gene and its mouse ortholog Glul, is a hallmark of temporal lobe epilepsy (TLE). However, how glial glutamine metabolism changes in response to astrocytic GS loss remains unclear. We combined human TLE specimens, genetic lineage tracing, single-nucleus transcriptomics, and experimental seizure models to investigate GS dynamics following seizure injury. Kainate-induced seizures reduced GS expression in astrocytes in vulnerable CA1, while progressively increasing GS expression in oligodendrocyte-lineage cells. Lineage-tracing demonstrated that NG2-positive oligodendrocyte precursor cells contributed to the emergence of GS-expressing oligodendrocytes after injury. Human TLE tissue showed a reciprocal pattern of reduced astrocytic and increased oligodendroglial GS expression, while single-nucleus transcriptomics revealed an increased proportion of GLUL-expressing oligodendrocytes. Astrocyte-specific Glul deletion induced oligodendroglial GS expression, whereas glutamine supplementation attenuated this response, implicating reduced glutamine availability in oligodendroglial GS induction. Seizures also triggered robust oxidative stress throughout the injured hippocampus. Antioxidant treatment partially restored GS expression and improved behavioral abnormalities, supporting a contribution of oxidative stress to seizure-associated GS dysfunction. Together, these findings reveal seizure-associated GS remodeling across astrocytes and oligodendrocyte-lineage cells and suggest that glutamine availability and oxidative stress contribute to distinct but potentially interacting aspects of this response.",
+        "abstract_status": "available",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_label": "期刊论文（研究设计待核对）",
+        "related_articles": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43077262/",
+        "first_seen": "2026-11-30"
+      },
+      "first_seen": "2026-11-30",
+      "last_checked": "2026-11-30",
+      "status": "admitted",
+      "admitted_on": "2026-11-30"
     }
   }
 }

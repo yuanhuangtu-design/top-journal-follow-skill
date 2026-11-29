@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "report_date": "2026-11-30",
+    "target_edat": "2026-11-29",
+    "pipeline": "PubMed E-utilities",
+    "source": "PubMed 指定 PMID 补录（不限入库日期）",
+    "generated_at": "2026-11-29 16:18:14",
+    "strategy_version": "2026-11-30-jci-coverage-v1",
+    "priority_note": "自动相关度仅作推荐；必读由读者判断",
+    "search_complete": true,
+    "journal_rankings": {
+      "cas_version": "2025大类",
+      "jcr_release": "2026",
+      "jcr_data_year": "2025",
+      "unverified_pmids": []
+    },
+    "selected_pmids": [
+      "43077262"
+    ],
+    "selected_only": true,
+    "selected_group": "A",
+    "title_translation_diag": {
+      "status": "ok",
+      "missing_title_pmids": [],
+      "pending_titles": 0,
+      "cached_titles": 402
+    },
+    "feishu_diag": {
+      "status": "ok",
+      "stage": "complete",
+      "searched": 1,
+      "created": 1,
+      "expected": 1,
+      "verified": true,
+      "candidates": 1,
+      "dedup_skipped": 0,
+      "rankings_updated": 0,
+      "titles_updated": 0,
+      "missing_titles": 0,
+      "closed_loop_papers": 108,
+      "closed_loop_missing_titles": 0,
+      "pending": 0
+    }
+  },
+  "group_records": [
+    {
+      "group": "A",
+      "label": "高影响力期刊 × Epilepsy",
+      "count": 1,
+      "total": 1,
+      "pmids": [
+        "43077262"
+      ],
+      "status": "ok",
+      "query": "(((epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])) AND (43077262[PMID])) AND (\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Med\"[Journal] OR \"Nat Neurosci\"[Journal] OR \"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Lancet Neurol\"[Journal] OR \"JAMA Neurol\"[Journal] OR \"Ann Neurol\"[Journal] OR \"Neurology\"[Journal] OR \"J Neurol Neurosurg Psychiatry\"[Journal] OR \"Stroke\"[Journal] OR \"Mol Neurodegener\"[Journal] OR \"Acta Neuropathol\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Cell Rep Med\"[Journal] OR \"Transl Neurodegener\"[Journal] OR \"eLife\"[Journal] OR \"N Engl J Med\"[Journal] OR \"Lancet\"[Journal] OR \"JAMA\"[Journal] OR \"BMJ\"[Journal] OR \"J Clin Invest\"[Journal])",
+      "ranking_selection": {
+        "policy": {
+          "cas_version": "2025",
+          "cas_major_partition": 1
+        },
+        "source_retrieved": 1,
+        "source_total": 1,
+        "qualified_current": 1,
+        "promoted_candidates": 0,
+        "cas_not_1": 0,
+        "cas_unverified": 0
+      }
+    }
+  ],
+  "dedup_total": 1,
+  "papers": [
+    {
+      "index": 1,
+      "pmid": "43077262",
+      "title": "Oxidative stress and glutamine availability shape glial glutamine synthetase remodeling and metabolic adaptation following seizures.",
+      "title_zh": "氧化应激和谷氨酰胺的供应情况决定了癫痫发作后神经胶质谷氨酰胺合成酶的重塑和代谢适应。",
+      "journal": "The Journal of clinical investigation",
+      "iso_journal": "J Clin Invest",
+      "authors": [
+        "Qi G",
+        "Zhou Y",
+        "Song X",
+        "Gong P",
+        "Gui R",
+        "Wang Z",
+        "Tian C",
+        "Zhou N",
+        "Qin S"
+      ],
+      "pubdate": "2026 11 24",
+      "doi": "10.1172/JCI210342",
+      "issns": [
+        "0021-9738",
+        "1558-8238"
+      ],
+      "first_seen": "2026-11-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43077262/",
+      "abstract": "Reduced expression of astrocytic glutamine synthetase (GS), encoded by the human GLUL gene and its mouse ortholog Glul, is a hallmark of temporal lobe epilepsy (TLE). However, how glial glutamine metabolism changes in response to astrocytic GS loss remains unclear. We combined human TLE specimens, genetic lineage tracing, single-nucleus transcriptomics, and experimental seizure models to investigate GS dynamics following seizure injury. Kainate-induced seizures reduced GS expression in astrocytes in vulnerable CA1, while progressively increasing GS expression in oligodendrocyte-lineage cells. Lineage-tracing demonstrated that NG2-positive oligodendrocyte precursor cells contributed to the emergence of GS-expressing oligodendrocytes after injury. Human TLE tissue showed a reciprocal pattern of reduced astrocytic and increased oligodendroglial GS expression, while single-nucleus transcriptomics revealed an increased proportion of GLUL-expressing oligodendrocytes. Astrocyte-specific Glul deletion induced oligodendroglial GS expression, whereas glutamine supplementation attenuated this response, implicating reduced glutamine availability in oligodendroglial GS induction. Seizures also triggered robust oxidative stress throughout the injured hippocampus. Antioxidant treatment partially restored GS expression and improved behavioral abnormalities, supporting a contribution of oxidative stress to seizure-associated GS dysfunction. Together, these findings reveal seizure-associated GS remodeling across astrocytes and oligodendrocyte-lineage cells and suggest that glutamine availability and oxidative stress contribute to distinct but potentially interacting aspects of this response.",
+      "abstract_zh": "由人GLUL基因及其小鼠同源基因Glul编码的星形胶质细胞谷氨酰胺合成酶（GS）表达降低是颞叶癫痫（TLE）的标志。然而，在星形胶质细胞GS缺失的情况下，神经胶质细胞谷氨酰胺代谢如何发生变化仍不清楚。我们结合了人类TLE样本、遗传谱系示踪、单核转录组学和癫痫发作实验模型，以研究癫痫发作损伤后的GS动态。海人酸-i\n诱发的癫痫发作降低了易受损CA1中星形胶质细胞的GS表达，同时逐渐增加了少突胶质细胞谱系细胞的GS表达。谱系示踪表明，NG2阳性少突胶质细胞前体细胞在损伤后促进了表达GS的少突胶质细胞的出现。人TLE组织显示出星形胶质细胞GS表达降低和少突胶质细胞GS表达升高的相互作用模式，而单核转录组分析显示，\n组学分析显示，表达GLUL的少突胶质细胞比例增加。星形胶质细胞特异性Glul缺失诱导少突胶质细胞GS表达，而谷氨酰胺补充剂则削弱了这种反应，这表明少突胶质细胞GS诱导中谷氨酰胺的可用性降低。癫痫发作还会在整个受损的海马中引发强烈的氧化应激。抗氧化剂治疗部分恢复了GS表达，并改善了行为a\n异常，支持氧化应激对癫痫发作相关GS功能障碍的贡献。这些发现共同揭示了星形胶质细胞和少突胶质细胞谱系细胞中与癫痫发作相关的GS重塑，并表明谷氨酰胺的可用性和氧化应激对这种反应的不同但可能相互作用的方面有影响。",
+      "hit_groups": [
+        "A"
+      ],
+      "group_count": 1,
+      "relevance_score": 22,
+      "relevance_hits": [
+        "epilepsy",
+        "seizure",
+        "seizures",
+        "temporal lobe"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜MEDICINE, RESEARCH & EXPERIMENTAL：Q1",
+      "ranking_status": "matched"
+    }
+  ]
+}
