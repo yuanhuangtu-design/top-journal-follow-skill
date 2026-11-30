@@ -1,36 +1,36 @@
 {
   "groups": {
     "A": {
-      "through": "2026-11-28",
-      "fingerprint": "5941c6036341f0407802d74d824bebbfd9e0ba82e88a0e9d7dc5ac9f27e19dbc"
+      "through": "2026-11-29",
+      "fingerprint": "cc056c291564357efde943667ed47936eba23716aaef775554ddf3e8016f34d3"
     },
     "B1": {
-      "through": "2026-11-28",
-      "fingerprint": "9f1a1a2ce3026f5ceae6c045e5ad7f9ab8bb45c878e90a43eea5d415f78b437d"
+      "through": "2026-11-29",
+      "fingerprint": "0045e13804441321c9c2c18713b39da62846820d25abf04bf239e9b8a8911cfd"
     },
     "B2": {
-      "through": "2026-11-28",
-      "fingerprint": "8a288ea41dc81190038cbb860f414b0f4852a02b95ba2586f6555426ea88e8ce"
+      "through": "2026-11-29",
+      "fingerprint": "70f6103351a64a29465fec2a15d3ea5481acc9057370750979677312fe5851d2"
     },
     "C": {
-      "through": "2026-11-28",
-      "fingerprint": "d01f121e6d4214d83793ccc94b84a8933f4e1a6b0a0498aa9fef12f762dfa3f0"
+      "through": "2026-11-29",
+      "fingerprint": "6a534869ac9df86fcf119718cb564f3ecd93efa2e8a1d1eb40d65d76db2f80d5"
     },
     "D": {
-      "through": "2026-11-28",
-      "fingerprint": "be0b2a6eb8eb10e476f6c3dcbef482e40e0daf31c402fd4362c9a394313baefe"
+      "through": "2026-11-29",
+      "fingerprint": "f88b875e79ed028753d9a168cdaa66b4962e753430e7a29b2661646d2b9bda38"
     },
     "E": {
-      "through": "2026-11-28",
-      "fingerprint": "6da826a54b91a2be276987310c2150a37ed8afa3608da8bc1499b903f0305f63"
+      "through": "2026-11-29",
+      "fingerprint": "0744f256b02aba699fe433e9290ee765014e46e3c1738bf75bb261f35b1cf3fd"
     },
     "R": {
-      "through": "2026-11-28",
-      "fingerprint": "b7a3bfcd4e8cab27c4d04b4de39d6d07a9763c735fb737b22737069ee0e0dd0e"
+      "through": "2026-11-29",
+      "fingerprint": "cb26e02b402cf163c5d098599ba3e61e66fae0ad457a4e984fbb721e0565ffe0"
     },
     "ER": {
-      "through": "2026-11-28",
-      "fingerprint": "61648fae4f47236179f4b9bfccc5cebac467a5a8890ed3613babb101cacf7012"
+      "through": "2026-11-29",
+      "fingerprint": "c64d30ecaf069b56651c089568642b2d1180ecd197e6677f67db70ef46623e76"
     }
   }
 }
