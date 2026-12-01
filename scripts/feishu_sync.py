@@ -11,6 +11,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from title_translations import is_chinese, load_state
 from journal_rankings import paper_rankings, CAS_PREFIX, JCR_PREFIX
+from paper_classification import classification_fields, ORIENTATION_FIELD, TOPICS_FIELD
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_KEYS = ('FEISHU_APP_ID', 'FEISHU_APP_SECRET', 'FEISHU_APP_TOKEN', 'FEISHU_TABLE_ID')
@@ -142,6 +143,7 @@ def paper_fields(paper, fields):
         translated = paper.get(source, '')
         if translated and len(re.findall(r'[\u4e00-\u9fff]', translated)) / len(translated) >= .15:
             values[target] = translated
+    values.update(classification_fields(paper, fields))
     if paper.get('url'):
         values['PubMed链接'] = {'link': paper['url'], 'text': paper['url']} if fields.get('PubMed链接') == 15 else paper['url']
     return {key: value for key, value in values.items() if key in fields and value not in (None, '')}
@@ -246,6 +248,32 @@ def fill_blank_rankings(client, fields, records):
     return updated
 
 
+def fill_blank_classifications(client, fields, records, papers):
+    """Fill only new empty columns for this run's papers; never overwrite manual edits."""
+    updated = {}
+    for paper in papers:
+        pmid = paper['pmid']
+        record = records.get(pmid)
+        if not record:
+            continue
+        proposed = classification_fields(paper, fields)
+        if not any(not record['fields'].get(name) for name in proposed):
+            continue
+        fresh = client.request('GET', client.base+'/records/'+record['record_id'])['data']['record']
+        current = fresh['fields']
+        if text(current.get('PMID')).strip() != pmid or text(current.get('标题')) != paper.get('title', ''):
+            continue
+        changes = {name: value for name, value in proposed.items() if not current.get(name)}
+        if not changes:
+            continue
+        client.request('PUT', client.base+'/records/'+record['record_id'], {'fields': changes})
+        after = client.request('GET', client.base+'/records/'+record['record_id'])['data']['record']['fields']
+        if any(after.get(name) != value for name, value in changes.items()):
+            raise SyncError('classification_readback_mismatch')
+        updated[pmid] = changes
+    return updated
+
+
 def sync(report, pending_path=None, client_factory=Feishu):
     path = Path(pending_path or os.environ.get('FEISHU_PENDING_PATH', ROOT / 'reports' / 'feishu_pending.json'))
     diag = {'status': 'unknown', 'stage': 'queue', 'searched': len(report.get('papers', [])),
@@ -263,6 +291,9 @@ def sync(report, pending_path=None, client_factory=Feishu):
         client = client_factory()
         diag['stage'] = 'lookup'
         fields, existing = client.snapshot()
+        if os.environ.get('FEISHU_CLASSIFICATION_REQUIRED', '').lower() == 'true':
+            if fields.get(ORIENTATION_FIELD) != 3 or fields.get(TOPICS_FIELD) != 4:
+                raise SyncError('classification_fields_missing_or_wrong_type')
         if os.environ.get('JOURNAL_RANKINGS_REQUIRED', '').lower() == 'true':
             if fields.get('中科院分区') != 1 or fields.get('JCR分区') != 1:
                 raise SyncError('ranking_text_fields_missing')
@@ -277,6 +308,8 @@ def sync(report, pending_path=None, client_factory=Feishu):
                 {'records': [{'fields': paper_fields(paper, fields)} for paper in batch]})
         diag['stage'] = 'verify'
         _, after = client.snapshot() if needed else (fields, existing)
+        diag['stage'] = 'fill_classifications'
+        diag['classifications_updated'] = len(fill_blank_classifications(client, fields, after, list(pending.values())))
         if os.environ.get('FEISHU_FILL_MISSING_RANKINGS', '').lower() == 'true':
             diag['stage'] = 'fill_rankings'
             rank_updates = fill_blank_rankings(client, fields, after)

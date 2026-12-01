@@ -9,8 +9,11 @@
     "C": "Clin Neurophysiol,J Neurophysiol,J Neural Eng,NeuroImage,Brain Topogr,J Clin Neurophysiol,Neuromodulation,J Neurosci Methods,J Neuroeng Rehabil,IEEE Trans Neural Syst Rehabil Eng",
     "D": "",
     "E": "Nature,Science,Nat Neurosci,Neuron,Brain,Nat Commun,eLife,J Neurosci,J Neural Eng,PLoS Comput Biol,Neural Comput",
-    "R": "Nat Rev Neurosci",
-    "ER": ""
+    "R": "Nat Rev Neurosci,Nat Rev Neurol,Trends Neurosci",
+    "ER": "",
+    "V": "Nature,Science,Cell,Nat Neurosci,Neuron,Brain,Nat Commun,Sci Adv,Curr Biol,Trends Cogn Sci",
+    "M": "Nat Methods,Nat Biomed Eng",
+    "BCI": "Nature,Science,Nat Med,Nat Neurosci,Neuron,Brain,Nat Commun,Sci Adv,Cell Rep Med,Brain Stimul,J Neuroeng Rehabil,Nat Methods,Nat Biomed Eng,Trends Neurosci,Trends Cogn Sci"
   },
   "group_queries": {
     "C": "(electroencephalograph*[Title/Abstract] OR intracranial EEG[Title/Abstract] OR intracranial eeg[Title/Abstract] OR SEEG[Title/Abstract] OR \"local field potential\"[Title/Abstract] OR LFP[Title/Abstract] OR electrocorticograph*[Title/Abstract] OR ECoG[Title/Abstract] OR \"high-frequency oscillation\"[Title/Abstract] OR \"high frequency oscillation\"[Title/Abstract] OR HFO[Title/Abstract] OR \"multi-unit activity\"[Title/Abstract] OR MUA[Title/Abstract] OR \"neural signal\"[Title/Abstract] OR \"signal processing\"[Title/Abstract] OR (\"deep learning\"[Title/Abstract] AND EEG[Title/Abstract]))",
@@ -19,8 +22,11 @@
     "B1": "(epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])",
     "B2": "(epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms])",
     "E": "(hyperexcitab*[Title/Abstract] OR \"excitation-inhibition\"[Title/Abstract] OR \"excitation inhibition\"[Title/Abstract] OR \"excitatory-inhibitory\"[Title/Abstract]) AND (neuron*[Title/Abstract] OR \"spiking network\"[Title/Abstract]) AND (model*[Title/Abstract] OR simulat*[Title/Abstract] OR inferen*[Title/Abstract] OR compensat*[Title/Abstract] OR homeosta*[Title/Abstract])",
-    "R": "(\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type])",
-    "ER": "(epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms]) AND (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type])"
+    "R": "(\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type] OR \"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"Letter\"[Publication Type] OR \"News\"[Publication Type] OR opinion[Title] OR perspective[Title])",
+    "ER": "(epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms]) AND (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type])",
+    "V": "(visual*[Title/Abstract] OR vision[Title/Abstract] OR \"superior colliculus\"[Title/Abstract] OR \"optic tectum\"[Title/Abstract] OR saccad*[Title/Abstract] OR gaze[Title/Abstract] OR \"sensory integration\"[Title/Abstract] OR \"perceptual decision\"[Title/Abstract] OR \"visual attention\"[Title/Abstract])",
+    "M": "(\"neural recording\"[Title/Abstract] OR electrophysiolog*[Title/Abstract] OR \"calcium imaging\"[Title/Abstract] OR \"voltage imaging\"[Title/Abstract] OR neuroimaging[Title/Abstract] OR \"spike sorting\"[Title/Abstract] OR connectom*[Title/Abstract] OR EEG[Title/Abstract] OR \"neural decoding\"[Title/Abstract]) AND (method*[Title/Abstract] OR tool*[Title/Abstract] OR algorithm*[Title/Abstract] OR framework*[Title/Abstract] OR recording[Title/Abstract] OR imaging[Title/Abstract] OR decod*[Title/Abstract] OR benchmark*[Title/Abstract])",
+    "BCI": "(\"brain-computer interface\"[Title/Abstract] OR \"brain-computer interfaces\"[Title/Abstract] OR \"brain-machine interface\"[Title/Abstract] OR \"brain-machine interfaces\"[Title/Abstract] OR neuroprosthe*[Title/Abstract] OR ((\"neural decoding\"[Title/Abstract] OR \"cortical decoding\"[Title/Abstract] OR intracortical[Title/Abstract]) AND (speech[Title/Abstract] OR handwriting[Title/Abstract] OR cursor[Title/Abstract] OR assistive[Title/Abstract] OR prosthe*[Title/Abstract])) OR (neurofeedback[Title/Abstract] AND (EEG[Title/Abstract] OR fMRI[Title/Abstract] OR \"brain signal\"[Title/Abstract])))"
   },
   "group_labels": {
     "A": "高影响力期刊 × Epilepsy",
@@ -29,8 +35,11 @@
     "C": "脑电信号分析方法",
     "D": "闭环神经调控 · Closed-loop Neuromodulation",
     "E": "神经兴奋性机制与建模（拓展）",
-    "R": "神经科学综述（Nature Reviews Neuroscience）",
-    "ER": "癫痫综述（不限期刊 · 中科院2025大类一区）"
+    "R": "神经科学综述、观点与述评",
+    "ER": "癫痫综述（不限期刊 · 中科院2025大类一区）",
+    "V": "视觉、上丘与感觉认知",
+    "M": "神经记录、成像与分析方法",
+    "BCI": "脑机接口与相关解码方法"
   },
   "relevance_boost_words": [
     "epilepsy",
@@ -99,12 +108,19 @@
     "aDBS"
   ],
   "weekly_neuroscience": {
-    "journals": ["Neuron", "Brain", "Nat Neurosci"]
+    "journals": [
+      "Neuron",
+      "Brain",
+      "Nat Neurosci"
+    ]
   },
   "group_ranking_filters": {
-    "ER": {"cas_version": "2025", "cas_major_partition": 1}
+    "ER": {
+      "cas_version": "2025",
+      "cas_major_partition": 1
+    }
   },
-  "strategy_version": "2026-11-30-jci-coverage-v1",
+  "strategy_version": "2026-12-01-neuroscience-topics-v1",
   "overlap_days": 3,
   "max_catchup_days": 7
 }

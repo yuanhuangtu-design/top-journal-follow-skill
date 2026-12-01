@@ -38,6 +38,7 @@ import urllib.error
 from datetime import datetime, timedelta
 from title_translations import prepare_titles
 from journal_rankings import enrich_report, load_catalog
+from paper_classification import enrich_classifications
 from review_selection import select_group, mark_synced
 from retrieval_policy import load_progress, save_progress, coverage_window, group_query, advance_progress, remember_attempt
 
@@ -230,7 +231,7 @@ def build_report(groups, papers, config, report_date, edat_date, windows=None):
             "publication_types": p.get('publication_types', []), "publication_label": p.get('publication_label', '待核对'),
             "abstract_status": p.get('abstract_status', 'unknown'), "related_articles": p.get('related_articles', [])})
     meta['search_complete'] = all(g['status'] == 'ok' for g in group_records)
-    return enrich_report({"meta": meta, "group_records": group_records, "dedup_total": len(papers), "papers": paper_list})
+    return enrich_classifications(enrich_report({"meta": meta, "group_records": group_records, "dedup_total": len(papers), "papers": paper_list}))
 
 HTML_TEMPLATE = """<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -272,6 +273,8 @@ def render_html(report, groups):
             meta_html = f"PMID {p['pmid']} · {esc(p['journal'])} · {esc(p['pubdate'])}<br>作者：{esc(authors)}<br>链接：{links}<br>命中检索：{', '.join(report['group_records'][i]['label'] for i, g in enumerate(report['group_records']) if g['group'] in p['hit_groups'])}"
             abs_html = f'<div class="p-abs"><strong>摘要：</strong>{esc(p["abstract"])}</div>' if p["abstract"] else ""
             meta_html += '<br>发表形式：' + esc(p.get('publication_label', '待核对'))
+            meta_html += '<br>研究取向（自动）：' + esc(p.get('research_orientation', '待判定'))
+            meta_html += '<br>主题标签：' + esc('、'.join(p.get('topic_tags', [])))
             meta_html += '<br>中科院分区：' + esc(p.get('cas_partition', '待核验'))
             meta_html += '<br>JCR分区：' + esc(p.get('jcr_quartile', '待核验'))
             if p.get('journal_partition_note'):
@@ -350,6 +353,8 @@ def build_notion_children(report):
             for label, key in [('中科院分区', 'cas_partition'), ('JCR分区', 'jcr_quartile'), ('分区补充说明', 'journal_partition_note')]:
                 if p.get(key):
                     blocks.append(text_block('bulleted_list_item', label + '：' + p[key]))
+            blocks.append(text_block('bulleted_list_item', '研究取向（自动）：' + p.get('research_orientation', '待判定')))
+            blocks.append(text_block('bulleted_list_item', '主题标签：' + '、'.join(p.get('topic_tags', []))))
             if p.get("abstract"):
                 b = text_block("paragraph", "英文摘要：" + p["abstract"])
                 if b: blocks.append(b)
@@ -392,6 +397,8 @@ def candidate_markdown(report, heading='每周文献候选', scope='不限期刊
                   f"   JCR分区：{paper.get('jcr_quartile', '待核验')}"]
         if paper.get('journal_partition_note'):
             lines.append('   分区补充说明：'+paper['journal_partition_note'])
+        lines.append('   研究取向（自动）：'+paper.get('research_orientation', '待判定'))
+        lines.append('   主题标签：'+'、'.join(paper.get('topic_tags', [])))
         lines.append('')
     return '\n'.join(lines)
 
