@@ -20,6 +20,15 @@ def main():
         if policy and any(decision(paper,policy)!='eligible' for paper in fetch_summaries(found)):
             raise RuntimeError(f'Known-item ranking gate failed in {group}')
         print(f'[COVERAGE] {group}: {len(found)}/{len(pmids)} examples found')
+    excluded_path=root/'config/coverage_exclusions.json'
+    excluded=json.loads(excluded_path.read_text(encoding='utf-8')) if excluded_path.exists() else {}
+    for group,pmids in excluded.items():
+        query=build_query_from_parsed(parse_natural_query(group_query(config,group)),config['journals'][group])
+        query+=' AND ('+' OR '.join(pmid+'[PMID]' for pmid in pmids)+')'
+        found,_=search_pubmed(query,500)
+        if found:
+            raise RuntimeError(f'Known irrelevant records matched in {group}: {found}')
+        print(f'[COVERAGE] {group}: {len(pmids)} irrelevant examples excluded')
 
 
 if __name__=='__main__': main()
