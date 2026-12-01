@@ -4,7 +4,7 @@
     "target_edat": "2026-11-30",
     "pipeline": "PubMed E-utilities",
     "source": "NCBI PubMed（GitHub Actions 定时抓取）",
-    "generated_at": "2026-12-01 05:51:04",
+    "generated_at": "2026-12-01 10:01:14",
     "strategy_version": "2026-12-01-neuroscience-topics-v1",
     "priority_note": "自动相关度仅作推荐；必读由读者判断",
     "search_complete": true,
@@ -17,7 +17,7 @@
     "classification": {
       "version": "2026-12-01-v1",
       "source": "题名、摘要和PubMed发表类型；保守规则初筛",
-      "pending": 25
+      "pending": 23
     },
     "title_translation_diag": {
       "status": "ok",
@@ -26,15 +26,15 @@
       "cached_titles": 429
     },
     "feishu_diag": {
-      "status": "ok",
+      "status": "empty",
       "stage": "complete",
-      "searched": 36,
-      "created": 26,
-      "expected": 26,
+      "searched": 34,
+      "created": 0,
+      "expected": 0,
       "verified": true,
-      "candidates": 36,
-      "dedup_skipped": 10,
-      "classifications_updated": 10,
+      "candidates": 34,
+      "dedup_skipped": 34,
+      "classifications_updated": 0,
       "rankings_updated": 0,
       "titles_updated": 0,
       "missing_titles": 0,
@@ -190,16 +190,13 @@
     {
       "group": "V",
       "label": "视觉、上丘与感觉认知",
-      "count": 2,
-      "total": 2,
-      "pmids": [
-        "43112238",
-        "43108108"
-      ],
+      "count": 0,
+      "total": 0,
+      "pmids": [],
       "status": "ok",
       "edat_start": "2026-11-28",
       "edat_end": "2026-11-30",
-      "query": "(((visual*[Title/Abstract] OR vision[Title/Abstract] OR \"superior colliculus\"[Title/Abstract] OR \"optic tectum\"[Title/Abstract] OR saccad*[Title/Abstract] OR gaze[Title/Abstract] OR \"sensory integration\"[Title/Abstract] OR \"perceptual decision\"[Title/Abstract] OR \"visual attention\"[Title/Abstract])) AND (\"2026-11-28\"[EDAT] : \"2026-11-30\"[EDAT])) AND (\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Neurosci\"[Journal] OR \"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Curr Biol\"[Journal] OR \"Trends Cogn Sci\"[Journal])"
+      "query": "(((\"superior colliculus\"[Title/Abstract] OR \"optic tectum\"[Title/Abstract] OR saccad*[Title/Abstract] OR gaze[Title/Abstract] OR \"visual cortex\"[Title/Abstract] OR \"visual attention\"[Title/Abstract] OR \"visual perception\"[Title/Abstract] OR \"visual processing\"[Title/Abstract] OR \"visual detection\"[Title/Abstract] OR \"visual motion\"[Title/Abstract] OR \"sensory integration\"[Title/Abstract] OR \"perceptual decision\"[Title/Abstract] OR ((visual[Title] OR vision[Title]) AND (brain[Title/Abstract] OR neuron*[Title/Abstract] OR retina*[Title/Abstract] OR cortex[Title/Abstract] OR sensory[Title/Abstract] OR percept*[Title/Abstract] OR oculomotor[Title/Abstract])))) AND (\"2026-11-28\"[EDAT] : \"2026-11-30\"[EDAT])) AND (\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Cell\"[Journal] OR \"Nat Neurosci\"[Journal] OR \"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Curr Biol\"[Journal] OR \"Trends Cogn Sci\"[Journal])"
     },
     {
       "group": "M",
@@ -224,7 +221,7 @@
       "query": "(((\"brain-computer interface\"[Title/Abstract] OR \"brain-computer interfaces\"[Title/Abstract] OR \"brain-machine interface\"[Title/Abstract] OR \"brain-machine interfaces\"[Title/Abstract] OR neuroprosthe*[Title/Abstract] OR ((\"neural decoding\"[Title/Abstract] OR \"cortical decoding\"[Title/Abstract] OR intracortical[Title/Abstract]) AND (speech[Title/Abstract] OR handwriting[Title/Abstract] OR cursor[Title/Abstract] OR assistive[Title/Abstract] OR prosthe*[Title/Abstract])) OR (neurofeedback[Title/Abstract] AND (EEG[Title/Abstract] OR fMRI[Title/Abstract] OR \"brain signal\"[Title/Abstract])))) AND (\"2026-11-28\"[EDAT] : \"2026-11-30\"[EDAT])) AND (\"Nature\"[Journal] OR \"Science\"[Journal] OR \"Nat Med\"[Journal] OR \"Nat Neurosci\"[Journal] OR \"Neuron\"[Journal] OR \"Brain\"[Journal] OR \"Nat Commun\"[Journal] OR \"Sci Adv\"[Journal] OR \"Cell Rep Med\"[Journal] OR \"Brain Stimul\"[Journal] OR \"J Neuroeng Rehabil\"[Journal] OR \"Nat Methods\"[Journal] OR \"Nat Biomed Eng\"[Journal] OR \"Trends Neurosci\"[Journal] OR \"Trends Cogn Sci\"[Journal])"
     }
   ],
-  "dedup_total": 36,
+  "dedup_total": 34,
   "papers": [
     {
       "index": 1,
@@ -249,7 +246,7 @@
       "first_seen": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43109568/",
       "abstract": "Sudden unexpected death in epilepsy (SUDEP) is the leading cause of death in epilepsy. Although SUDEP results from cardiorespiratory arrest, its underlying mechanisms are poorly understood. Considering the association between stress-related disorders and epilepsy, we hypothesized that stress exaggerates autonomic reflexes critical in cardiorespiratory function to increase SUDEP susceptibility. Experiments were performed using a novel mouse model of SUDEP where hyperreactivity of central corticotropin-releasing hormone (CRH) neurons, produced by conditional deletion of Kcc2 in CRH neurons (Kcc2 conditional knockout [cKO]), predisposes mice to SUDEP following seizure induction using the ventral intrahippocampal kainate (vIHKA) model of chronic epilepsy. In our study, both wild-type (WT) and Kcc2 cKO mice underwent vIHKA while monitored with EEG and ECG using in vivo telemetry and subsequently underwent terminal autonomic reflex testing. A resting tachycardia developed following vIHKA but subsided within a month in both WT and Kcc2 cKO mice. During spontaneous seizures, Kcc2 cKO mice had more pronounced reflex-like ictal bradycardias compared to WTs that notably occurred prior to seizure termination. vIHKA injection promoted time-dependent exaggeration of autonomic reflexes, with Kcc2 cKO mice exhibiting a pronounced serotonin-mediated Bezold-Jarisch reflex. Taken together, our findings indicate that increased autonomic disturbance burden parallels SUDEP susceptibility in mice with hyperreactive stress circuits.",
-      "abstract_zh": "癫痫猝死（SUDEP）是癫痫患者的主要死因。虽然SUDEP是由心肺骤停引起的，但其潜在机制尚不清楚。考虑到应激相关性疾病与癫痫之间的关联，我们假设应激会加剧对心肺功能至关重要的自主神经反射，从而增加SUDEP的易感性。实验使用了一种新型小鼠模型进行。\nsUDEP ，其中通过CRH神经元中Kcc2的条件性缺失（ Kcc2条件性敲除[cKO] ）产生的中枢促肾上腺皮质激素释放激素（ CRH ）神经元的高反应性，使用慢性癫痫的腹侧海马内卡因酸盐（ vIHKA ）模型诱导癫痫发作后使小鼠易患SUDEP。在我们的研究中，野生型（WT）小鼠和Kcc2 cKO小鼠均接受了vIHKA处理，同时使用体内遥测技术进行脑电图和心电图监测，随后\n接受了终末自主神经反射测试。vIHKA后出现静息性心动过速，但在野生型小鼠和Kcc2 cKO小鼠中均在一个月内消退。在自发性癫痫发作期间，与野生型小鼠相比，Kcc2 cKO小鼠的反射样发作性心动过缓更为明显，这在癫痫发作终止前尤为明显。vIHKA注射促进了自主神经反射的时间依赖性增强，Kcc2 cKO小鼠表现出明显的5-羟色胺介导的\n贝佐尔德-雅里施反射。综上所述，我们的研究结果表明，在具有高反应性应激环路的小鼠中，自主神经功能紊乱负担的增加与SUDEP易感性呈平行关系。",
+      "abstract_zh": "癫痫猝死（SUDEP）是癫痫患者的主要死因。虽然SUDEP是由心肺骤停引起的，但其潜在机制尚不清楚。考虑到应激相关性疾病与癫痫之间的关联，我们假设应激会加剧对心肺功能至关重要的自主神经反射，从而增加SUDEP的易感性。实验使用了一种新型小鼠模型进行。\nsUDEP ，其中通过CRH神经元中Kcc2的条件性缺失（ Kcc2条件性敲除[cKO] ）产生的中枢促肾上腺皮质激素释放激素（ CRH ）神经元的高反应性，使用慢性癫痫的腹侧海马内卡因酸盐（ vIHKA ）模型诱导癫痫发作后使小鼠易患SUDEP。在我们的研究中，野生型（WT）小鼠和Kcc2 cKO小鼠均接受了vIHKA处理，同时使用体内遥测技术进行脑电图和心电图监测，随后\n接受了终末自主神经反射测试。vIHKA后出现静息性心动过速，但在野生型小鼠和Kcc2 cKO小鼠中均在1个月内消退。在自发性癫痫发作期间，与野生型小鼠相比，Kcc2 cKO小鼠的反射样发作性心动过缓更为明显，这主要发生在癫痫发作终止之前。vIHKA注射促进了自主神经反射的时间依赖性增强，Kcc2 cKO小鼠表现出明显的5-羟色胺介导的\n贝佐尔德-雅里施反射。综上所述，我们的研究结果表明，在具有过度反应性应激环路的小鼠中，自主神经功能紊乱负担的增加与SUDEP易感性呈平行关系。",
       "hit_groups": [
         "A"
       ],
@@ -307,7 +304,7 @@
       "first_seen": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43112681/",
       "abstract": "OBJECTIVE: SCN2A-related disorders span a considerable clinical spectrum, from early-onset epilepsy associated with gain-of-function (GoF) variants to autism and intellectual disability associated with loss-of-function (LoF) variants. Yet their natural progression, and the relationship between channel biophysics, clinical features, and developmental milestones, has been characterized largely through caregiver registries and cross-sectional assessment. We used longitudinal electronic medical records (EMRs) to define the childhood course of SCN2A-related disorders.\nMETHODS: Seventy individuals from the Citizen Health database were assigned to phenotypic subgroups on clinical grounds following established SCN2A frameworks, with variant function classified independently. Seizures, antiseizure-medication use, comorbidities, hospitalizations, growth, and CDC-benchmarked developmental milestones were quantified longitudinally, and age-resolved unsupervised clustering characterized how the phenotype reorganized across childhood.\nRESULTS: Clinical classification resolved seven phenotypic subgroups spanning early-onset epilepsy (SeLNE, early-onset encephalopathy) through later-onset epilepsy to epilepsy-free neurodevelopmental disability; patients with infantile spasms formed the most developmentally impaired subgroup. While GoF features predominated within early-onset phenotypes and LoF features characterized the later-onset neurodevelopmental spectrum, variant function constrained rather than determined subgroup assignment. Across childhood, the basis of clustering shifted from seizures and electrographic features in infancy to developmental attainment by early childhood. Developmental impairment was global and occurred at every level of seizure burden, including its complete absence, whereas sodium-channel blockers sustained seizure remission almost exclusively in variants with GoF features.\nSIGNIFICANCE: By leveraging longitudinal EMR data to track the natural progression of SCN2A-related disorders, we show that diversification of patient clusters occurs early in childhood. While the biophysical properties of genetic variants establish baseline phenotypic constraints, they do not act as absolute determinants. The developmental decoupling of severe cognitive impairment from active seizure burden indicates that neurodevelopmental deficits are a primary, direct consequence of SCN2A dysfunction rather than a secondary epileptic encephalopathy. Consequently, future therapeutic interventions must urgently target deep-seated neurodevelopmental pathways independently of seizure suppression.",
-      "abstract_zh": "目的： SCN2A相关性疾病的临床谱系相当广泛，从与功能获得性（GoF）变异相关的早发性癫痫到与功能丧失性（LoF）变异相关的自闭症和智力障碍。然而，其自然进展以及通道生物物理学、临床特征和发育里程碑之间的关系，主要通过照护者登记册和横断面评估来表征。\n我们使用纵向电子病历（EMR）来确定SCN2A相关疾病的儿童期病程。\n方法：根据既定的SCN2A框架，基于临床原因将Citizen Health数据库中的70名个体分配到表型亚组，并独立对变异功能进行分类。癫痫发作、抗癫痫药物使用、合并症、住院、生长发育以及以美国疾控中心为基准的发育里程碑\n对s进行了纵向定量，并使用按年龄区分的无监督聚类来表征表型在整个儿童期是如何重组的。\n结果：临床分类确定了七个表型亚组，涵盖从早发性癫痫（SeLNE、早发性脑病）到晚发性癫痫，再到无癫痫的神经发育障碍；患有婴儿痉挛的患者构成了发育障碍最严重的亚组。虽然功能增益（GoF）特征\n在早发型表型中占主导地位，而LoF特征则为晚发型神经发育谱系所特有，变异功能对亚组的归属起到了限制作用，而非决定作用。在整个儿童期，聚类的基础从婴儿期的癫痫发作和脑电图特征转向幼儿期的发育水平。发育障碍是全面的，并且在每个级别的癫痫发作负担下都会发生，包括完全没有癫痫发作的情况。\n而钠通道阻滞剂几乎只在具有功能获得（GoF）特征的变异中持续缓解癫痫发作。\n意义：通过利用纵向EMR数据来跟踪SCN2A相关疾病的自然进展，我们表明患者群体的多样化发生在幼儿期。虽然遗传变异的生物物理特性确定了基线表型限制，但它们并不是绝对的决定因素。\n严重认知障碍与活动性癫痫发作负担的发育性脱钩表明，神经发育缺陷是SCN2A功能障碍的主要、直接后果，而不是继发性癫痫性脑病。因此，未来的治疗干预措施必须迫切地针对深层的神经发育通路，而与抑制癫痫发作无关。",
+      "abstract_zh": "目的： SCN2A相关性疾病的临床谱系相当广泛，从与功能获得性（GoF）变异相关的早发性癫痫，到与功能丧失性（LoF）变异相关的自闭症和智力障碍。然而，其自然进展以及通道生物物理学、临床特征和发育里程碑之间的关系，主要通过照护者登记册和横断面评估来表征。\n我们使用纵向电子病历（EMR）来确定SCN2A相关疾病的儿童期病程。\n方法：根据既定的SCN2A框架，基于临床原因将Citizen Health数据库中的70名个体分配到表型亚组，并独立对变异功能进行分类。癫痫发作、抗癫痫药物使用、合并症、住院、生长发育以及以美国疾控中心为基准的发育里程碑\n对s进行了纵向定量，并使用按年龄区分的无监督聚类来表征表型在整个童年期的重组情况。\n结果：临床分类确定了七个表型亚组，涵盖从早发性癫痫（SeLNE、早发性脑病）到晚发性癫痫，再到无癫痫性神经发育障碍；婴儿痉挛症患者构成了发育障碍最严重的亚组。虽然GoF特征\n在早发型表型中占主导地位，而LoF特征则为晚发型神经发育谱系所特有，变异功能对亚组的归属具有约束作用，而非决定性作用。在整个儿童期，聚类的基础从婴儿期的癫痫发作和脑电图特征转变为幼儿期的发育水平。发育障碍是全面的，并且在癫痫发作负担的每个级别上都会发生，包括完全没有癫痫发作的情况。\n而钠通道阻滞剂几乎只在具有功能获得（GoF）特征的变异中持续缓解癫痫发作。\n意义：通过利用纵向EMR数据来跟踪SCN2A相关疾病的自然进展，我们表明患者群体的多样化发生在幼儿期。虽然遗传变异的生物物理特性确定了基线表型限制，但它们并不是绝对的决定因素。\n重度认知障碍与活动性癫痫发作负担的发育性脱钩表明，神经发育缺陷是SCN2A功能障碍的主要、直接后果，而不是继发性癫痫性脑病。因此，未来的治疗干预必须迫切地针对深层的神经发育通路，而与抑制癫痫发作无关。",
       "hit_groups": [
         "B1"
       ],
@@ -366,7 +363,7 @@
       "first_seen": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43111344/",
       "abstract": "OBJECTIVE: To evaluate the expression of efflux-pump proteins such as Permeable-glycoprotein (P-glycoprotein), multidrug resistance protein-1 (MRP-1), and histone deacetylase (HDAC-2, keeps chromatin in condensed form and impairs protein synthesis) on peripheral blood mononuclear cells (PBMC) in children with ketogenic diet and to compare the pre and post-diet expression of these biomarkers in ketogenic diet responder and non-responder children.\nMETHODS: This prospective observational study included children with drug-resistant epilepsy from April 2019 to July 2023. Baseline clinical data, seizure frequency, anti-seizure medication type, number and dose, P-glycoprotein, MRP-1, and HDAC-2 levels were measured before starting the ketogenic diet. Anti-seizure medications were not modified during the study period. After 3 months of diet, the percentage changes in pre- and post-diet biomarker levels were compared between responders and non-responders.\nRESULTS: Thirty participants (mean age 5.41 ± 4.89 years) completed the study. Eighteen patients [60%] (p < 0.01) experienced ≥50% reduction in seizure (responders). The median (IQR, range) percentage change in P-glycoprotein was 47.17 (42.84-51.78) among responders and 22.26 (8.7-43.32) among non-responders (p = 0.002). For MRP-1, the values were 51.01 (44.07-53.88) for responders and 28.01 (11.07-34.71) for non-responders (p < 0.001). HDAC-2 levels changed by 48.95 (42.47-51.73) in responders and 25.93 (14.13-43.04) in non-responders (p = 0.001). The most frequent adverse effects were constipation (36.66%) followed by excessive thirst (20%).\nSIGNIFICANCE: The ketogenic diet was associated with reduced expression of efflux proteins and HDAC-2, with greater reductions in responders than in non-responders. Reduced efflux-transporter expression could increase brain exposure to anti-seizure medications and may be one of several mechanisms of the ketogenic diet in drug-resistant epilepsy. These associations are hypothesis-generating and require confirmation in controlled studies.",
-      "abstract_zh": "目的：评估生酮饮食儿童外周血单核细胞（PBMC）中外排泵蛋白（如P-糖蛋白、多药耐药蛋白-1（MRP-1）和组蛋白脱乙酰酶（HDAC-2，使染色质保持凝聚状态并抑制蛋白质合成））的表达，并比较生酮饮食有效和无效儿童中这些生物标志物在饮食前后的表达。\n方法：这项前瞻性观察性研究纳入了2019年4月至2023年7月期间的难治性癫痫患儿。在开始生酮饮食之前，测量了基线临床数据、癫痫发作频率、抗癫痫药物类型、数量和剂量、P-糖蛋白、MRP-1和HDAC-2水平。在研究期间，未对抗癫痫药物进行调整。经过3个月的饮食干预后，测量了饮食前后的生物标志物变化百分比。\n对缓解者和非缓解者的水平进行了比较。\n结果：30名参与者（平均年龄5.41 ± 4.89岁）完成了研究。18名患者[60%]（p < 0.01）的癫痫发作减少≥50%（有应答者）。在缓解者中，P-糖蛋白的百分比变化中位数（IQR，范围）为47.17（42.84-51.78），在非缓解者中为22.26（8.7-43.32）（p = 0.002）。对于MRP-1，缓解者的值为51.01（44.07-53.88），\n无应答者为28.01 (11.07-34.71)（p < 0.001）。在缓解者中，HDAC-2水平变化为48.95（42.47-51.73），在非缓解者中为25.93（14.13-43.04）（p = 0.001）。最常见的不良反应是便秘（36.66%），其次是口渴（20%）。\n意义：生酮饮食与流出蛋白和HDAC-2表达的降低相关，且缓解者中的降低幅度大于非缓解者。流出转运蛋白表达的降低\nrter表达可能会增加大脑对抗癫痫药物的暴露，这可能是生酮饮食在难治性癫痫中的几种机制之一。这些关联性是提出假设的依据，需要通过对照研究来确认。",
+      "abstract_zh": "目的：评估生酮饮食儿童外周血单核细胞（PBMC）中外排泵蛋白（如P-糖蛋白）、多药耐药蛋白-1（MRP-1）和组蛋白脱乙酰酶（HDAC-2，使染色质保持凝聚状态并抑制蛋白质合成）的表达，并比较生酮饮食有效和无效儿童中这些生物标志物在饮食前后的表达。\n方法：这项前瞻性观察性研究纳入了2019年4月至2023年7月期间的难治性癫痫患儿。在开始生酮饮食之前，测量了基线临床数据、癫痫发作频率、抗癫痫药物类型、数量和剂量、P-糖蛋白、MRP-1和HDAC-2水平。在研究期间，抗癫痫药物未作调整。经过3个月的饮食干预后，饮食前后的生物标志物变化百分比\n对缓解者和非缓解者的水平进行了比较。\n结果：30名参与者（平均年龄5.41 ± 4.89岁）完成了研究。18名患者[60%]（p < 0.01）的癫痫发作减少≥50%（有效者）。在缓解者中，P-糖蛋白的百分比变化中位数（IQR，范围）为47.17（42.84-51.78），在非缓解者中为22.26（8.7-43.32）（p = 0.002）。对于MRP-1，缓解者的值为51.01（44.07-53.88），\n无应答者为28.01 (11.07-34.71)（p < 0.001）。在缓解者中，HDAC-2水平变化为48.95（42.47-51.73），在非缓解者中为25.93（14.13-43.04）（p = 0.001）。最常见的不良反应是便秘（36.66%），其次是口渴（20%）。\n意义：生酮饮食与流出蛋白和HDAC-2表达的降低相关，且缓解者中的降低幅度大于非缓解者。流出转运蛋白表达的降低\nrter表达可能会增加大脑对抗癫痫药物的暴露，这可能是生酮饮食在难治性癫痫中发挥作用的几种机制之一。这些关联性是提出假设的依据，需要通过对照研究来确认。",
       "hit_groups": [
         "B1"
       ],
@@ -424,7 +421,7 @@
       "first_seen": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43111306/",
       "abstract": "OBJECTIVE: Dravet syndrome (DS) is a severe developmental and epileptic encephalopathy caused primarily by loss-of-function mutations in SCN1A. Despite multiple antiseizure medications, DS remains associated with an increased risk of sudden unexpected death in epilepsy, highlighting the urgent need for novel therapeutic strategies. Here, we evaluated the therapeutic potential of davunetide (NAP), an investigational neuroprotective peptide derived from activity-dependent neuroprotective protein (ADNP), in a mouse model of DS.\nMETHODS: DS mice carrying the Scn1aA1783V mutation on a pure C57BL/6J background were treated daily with davunetide (NAP, 2-4 μg s.c.) on postnatal days (P) 10-P35. Survival, heat-induced seizures, growth, and behavioral phenotypes were assessed. Hippocampal proteomic analysis was performed to explore the molecular correlates of the therapeutic effect.\nRESULTS: Chronic NAP treatment improved survival in DS mice and reduced their susceptibility to heat-induced seizures. Treated mice also showed improved growth, reflected by increased body weight and length. Behavioral effects were partial, with modest improvement in social behavior. Proteomic analysis identified a shift toward wild-type expression of proteins involved in microtubule dynamics, intracellular transport, mitochondrial function, autophagy, vesicle trafficking, and synaptic organization. Pathway enrichment analyses revealed convergence on cytoskeleton-dependent transport and neuronal proteostasis pathways; Mammalian Phenotype Ontology analysis linked the NAP-responsive proteins to abnormal survival and nervous system dysfunction.\nSIGNIFICANCE: These findings support a therapeutic effect for NAP in DS mice. Beyond improving the epileptic phenotype, NAP altered protein abundance across multiple interconnected pathways involved in neuronal structural homeostasis, suggesting microtubule-dependent proteostasis as a therapeutic target in DS. Given its favorable safety profile, davunetide (NAP) presents a promising add-on therapy in DS.",
-      "abstract_zh": "目的：Dravet综合征（DS）是一种严重的发育性和癫痫性脑病，主要由SCN1A的功能丧失性突变引起。尽管有多种抗癫痫药物，但DS仍与癫痫患者猝死风险增加相关，这凸显了对新型治疗策略的迫切需求。在此，我们评估了达乌奈肽（NAP）的治疗潜力，这是一种源自……的研究性神经保护肽。\n在DS小鼠模型中，来自活性依赖性神经保护蛋白（ADNP）。\n方法：在纯合C57BL/6J背景下携带Scn1aA1783V突变的DS小鼠在出生后第10天至第35天（P）每天接受达乌奈肽（NAP，2-4 μg，皮下注射）治疗。评估了存活率、热诱导性癫痫发作、生长和行为表型。进行了海马蛋白组学分析，以探索治疗效果的分子相关性。\n结果：\nic NAP治疗提高了DS小鼠的存活率，并降低了它们对热诱发癫痫的易感性。接受治疗的小鼠还表现出生长改善，体重要求和体长增加即为明证。行为效果是部分性的，社会行为有适度的改善。蛋白质组学分析发现，参与微管动力学、胞内运输、线粒体功能、自噬、囊泡转运和神经元突触功能的蛋白质的表达向野生型转变。\n转运和突触组织。通路富集分析显示，细胞骨架依赖性转运和神经元蛋白稳态通路存在趋同性；哺乳动物表型本体论分析将NAP反应性蛋白质与异常存活和神经系统功能障碍联系起来。\n意义：这些发现支持NAP对DS小鼠的治疗作用。除了改善癫痫表型外，NAP还改变了多种细胞类型中的蛋白质丰度，\n参与神经元结构稳态的多个相互关联的通路，表明微管依赖性蛋白稳态是DS的治疗靶点。鉴于其良好的安全性，达乌奈肽（NAP）是DS的一种有前景的附加疗法。",
+      "abstract_zh": "目的：Dravet综合征（DS）是一种严重的发育性和癫痫性脑病，主要由SCN1A的功能丧失性突变引起。尽管有多种抗癫痫药物，但DS仍与癫痫患者猝死风险增加相关，这凸显了对新型治疗策略的迫切需求。在此，我们评估了达乌奈肽（NAP）的治疗潜力，这是一种源自……的研究性神经保护肽。\n在DS小鼠模型中，来自活性依赖性神经保护蛋白（ADNP）。\n方法：在纯合C57BL/6J背景下携带Scn1aA1783V突变的DS小鼠在出生后第10天至第35天（P）每天接受达乌奈肽（NAP，2-4 μg，皮下注射）治疗。评估了存活率、热诱发性癫痫发作、生长和行为表型。进行了海马蛋白组学分析，以探索治疗效果的分子相关性。\n结果：\nic NAP治疗提高了DS小鼠的存活率，并降低了它们对热诱导癫痫发作的易感性。接受治疗的小鼠还表现出生长改善，体重要求和体长增加即为明证。行为效果是部分性的，社会行为有适度改善。蛋白质组学分析发现，参与微管动力学、胞内运输、线粒体功能、自噬、囊泡转运、细胞骨架组织和细胞周期调控的蛋白质的表达向野生型转变。\n转运和突触组织。通路富集分析显示，细胞骨架依赖性转运和神经元蛋白稳态通路存在趋同性；哺乳动物表型本体论分析将NAP反应性蛋白质与异常存活和神经系统功能障碍联系起来。\n意义：这些发现支持NAP在DS小鼠中的治疗作用。除了改善癫痫表型外，NAP还改变了多个脑区的蛋白质丰度，\n参与神经元结构稳态的多个相互关联的通路，表明微管依赖性蛋白稳态是DS的治疗靶点。鉴于其良好的安全性，达乌奈肽（NAP）是一种有前景的DS辅助治疗药物。",
       "hit_groups": [
         "B1"
       ],
@@ -484,7 +481,7 @@
       "first_seen": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110772/",
       "abstract": "OBJECTIVE: Autoimmune epilepsy (AE) is an important cause of drug-resistant epilepsy, refractory status epilepticus (RSE), and super-refractory status epilepticus (SRSE). Although ketogenic diet (KD) therapy is an established metabolic therapy for drug-resistant epilepsy, its efficacy and safety in AE remain uncertain. This systematic review and meta-analysis evaluated seizure outcomes and safety of KD therapy for AE.\nMETHODS: Following PRISMA guidelines, we searched PubMed, Embase, Web of Science, Cochrane Library, and ClinicalTrials.gov from inception to March 2026. Comparative reports assessing KD outcomes in AE versus infectious encephalitis (IE) and non-comparative reports with extractable AE outcomes were included. The primary outcome was the study-reported favorable seizure-related outcome after KD initiation. Secondary outcomes included adverse events, KD discontinuation or ratio reduction due to side effects or intolerance. Pooled odds ratios (ORs) and proportions with 95 % confidence intervals (CIs) were calculated.\nRESULTS: Eighteen reports were included in the review. Four comparative reports and 13 non-comparative reports contributed to the quantitative syntheses. The exploratory comparative analysis yielded an OR of 2.87 (95 % CI 0.44-18.72; P = 0.27; I² = 0 %). The single-arm pooled favorable-outcome proportion was 0.72 (95 % CI 0.52-0.86). Safety reporting was inconsistent, precluding a reliable estimate of adverse-event frequency.\nCONCLUSIONS: Published reports describe favorable seizure-related outcomes after KD initiation in selected patients with AE. However, the evidence remains limited because the pooled estimates are derived from heterogeneous, predominantly uncontrolled case reports and small case series, yielding very-low-certainty, hypothesis-generating rather than definitive evidence.",
-      "abstract_zh": "目的：自身免疫性癫痫（AE）是难治性癫痫、难治性癫痫持续状态（RSE）和超难治性癫痫持续状态（SRSE）的重要病因。虽然生酮饮食（KD）疗法是公认的难治性癫痫代谢疗法，但其在AE中的疗效和安全性仍不确定。本系统综述和荟萃分析评估了KD疗法治疗AE的癫痫发作结局和安全性。\n方法：遵循PRISMA指南\n指南，我们检索了PubMed、Embase、Web of Science、Cochrane Library和ClinicalTrials.gov，检索范围为自成立至2026年3月。纳入了评估AE与感染性脑炎（IE）中KD结局的比较性报告，以及可提取AE结局的非比较性报告。主要结局是研究报告的KD启动后与癫痫发作相关的良好结局。次要结局包括不良事件、KD停用或\n因副作用或不耐受而减量。计算了具有95%置信区间（CI）的汇总比值比（OR）和比例。\n结果：纳入综述的报告共有18篇。4篇比较性报告和13篇非比较性报告为定量综合提供了数据。探索性比较分析得出的OR为2.87（95% CI 0.44-18.72；P = 0.27；I² = 0%）。单组汇总的良好结局比例为\ns 0.72（95% CI 0.52-0.86）。安全性报告不一致，无法对不良事件发生频率进行可靠的估算。\n结论：已发表的报告描述了部分AE患者在开始KD治疗后取得的良好癫痫相关结局。然而，证据仍然有限，因为汇总估计值来自异质性、主要为非对照的病例报告和小规模病例系列，因此得出的证据确定性非常低，仅能提出假设。\n生成证据而非确凿证据。",
+      "abstract_zh": "目的：自身免疫性癫痫（AE）是难治性癫痫、难治性癫痫持续状态（RSE）和超难治性癫痫持续状态（SRSE）的重要病因。虽然生酮饮食（KD）疗法是公认的难治性癫痫代谢疗法，但其在AE中的疗效和安全性仍不确定。本系统综述和荟萃分析评估了KD疗法治疗AE的癫痫发作结局和安全性。\n方法：遵循PRISMA指南\n指南，我们检索了PubMed、Embase、Web of Science、Cochrane Library和ClinicalTrials.gov，检索范围为自成立至2026年3月。纳入了评估AE与感染性脑炎（IE）中KD结局的比较性报告，以及具有可提取AE结局的非比较性报告。主要结局是研究报告的KD起始后与癫痫发作相关的良好结局。次要结局包括不良事件、KD停用或\n因副作用或不耐受而减量。计算了具有95%置信区间（CI）的汇总优势比（OR）和比例。\n结果：纳入综述的报告有18篇。4篇比较性报告和13篇非比较性报告为定量综合提供了数据。探索性比较分析得出的OR为2.87（95% CI 0.44-18.72；P = 0.27；I² = 0%）。单组汇总的良好结局比例为\ns 0.72（95% CI 0.52-0.86）。安全性报告不一致，无法对不良事件发生频率进行可靠的估算。\n结论：已发表的报告描述了部分患有AE的患者在开始KD治疗后取得的与癫痫发作相关的良好结局。然而，证据仍然有限，因为汇总估计值来自异质性、主要为非对照的病例报告和小规模病例系列，得出的证据确定性极低，仅能提出假设。\n生成证据而非确凿证据。",
       "hit_groups": [
         "B1"
       ],
@@ -546,7 +543,7 @@
       "first_seen": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110455/",
       "abstract": "INTRODUCTION: Over 80% of patients with Tuberous Sclerosis Complex (TSC) develop epilepsy, with two-thirds refractory to anti-seizure medications. Resective epilepsy surgery may result in long-term seizure freedom in between 50-70% of patients. However not all patients are candidates for surgery. Neuromodulation describes an emerging set of techniques that can be considered in refractory cases of TSC-associated epilepsy that are not amenable for resective surgery. Each modality carries distinct benefits, risks and limitations.\nMETHODS: A critical literature review of PubMed, Google Scholar, Embase, Scopus and Ovid Medline were searched for studies examining all forms of neuromodulation in TSC.\nRESULTS: Neuromodulation offers a promising adjunctive therapy for Tuberous Sclerosis Complex (TSC)-associated refractory epilepsy when surgery or medications are insufficient. Vagus nerve stimulation (VNS) has been the most studied, with most patients achieving ≥50% seizure reduction but few attaining seizure freedom. Reported benefits also include behavioral and cognitive improvements. Responsive neurostimulation (RNS), requiring identification of epileptogenic zones, has shown seizure reductions of 50-90% in small pediatric and adult cohorts, with some patients experiencing prolonged seizure freedom. Deep brain stimulation (DBS) targeting the anterior or centromedian thalamic nuclei has only case report evidence in TSC but demonstrates substantial seizure reduction consistent with broader etiologically diverse epilepsy trials. Adverse events for all modalities are generally surgical or hardware-related, however, most of this data comes from the general literature on neuromodulation and are not TSC specific. Some evidence suggests that neuromodulation in refractory epilepsy could have the potential to reduce sudden unexpected death in epilepsy (SUDEP), a significant cause of TSC-related mortality.\nCONCLUSIONS: While evidence remains preliminary, neuromodulation appears safe and is associated with clinically meaningful reductions in seizure frequency in TSC. However, neuromodulation rarely results in seizure freedom when compared to resective epilepsy surgery. Future studies are needed to explore these modalities further, determine prognostic factors and delineate the ability of these modalities to ameliorate neurodevelopmental concerns in TSC as well as potential impacts on epilepsy-related mortality.",
-      "abstract_zh": "",
+      "abstract_zh": "导言：超过80%的结节性硬化症复合体（TSC）患者会发生癫痫，其中三分之二对抗癫痫药物有耐药性。癫痫切除术可使50-70%的患者长期无癫痫发作。然而，并非所有患者都适合接受手术。神经调节是一组新兴技术，可用于治疗不适合手术的难治性TSC相关癫痫病例。\n切除术。每种方式都有不同的益处、风险和局限性。\n方法：对PubMed、Google Scholar、Embase、Scopus和Ovid Medline进行关键文献综述，检索研究TSC中所有形式神经调制的文献。\n结果：当手术或药物治疗效果不佳时，神经调节为结节性硬化症复合体（TSC）相关难治性癫痫提供了一种有希望的辅助治疗方法。迷走神经刺激\n迷走神经刺激术（VNS）是研究最多的方法，大多数患者的癫痫发作减少≥50%，但很少有患者实现癫痫发作完全消失。据报道，益处还包括行为和认知方面的改善。反应性神经刺激（RNS）需要识别致痫区，在小规模的儿童和成人队列中，该疗法已显示出50-90%的癫痫发作减少率，部分患者实现了长期无癫痫发作。深部脑刺激（DBS）靶向\n刺激前核或丘脑中线核在TSC中仅有病例报告证据，但显示出癫痫发作显著减少，这与病因学更为广泛的癫痫试验结果一致。所有治疗方式的不良事件通常与手术或器械相关，但这些数据大多来自关于神经调节的一般文献，并非针对TSC。一些证据表明，难治性癫痫的神经调节可能\nd 有可能降低癫痫猝死（SUDEP）的发生率，而癫痫猝死是与TSC相关的死亡的重要原因。\n结论：虽然证据仍处于初步阶段，但神经调节似乎是安全的，并且与TSC癫痫发作频率的临床显著降低相关。然而，与癫痫切除术相比，神经调节很少能使患者完全摆脱癫痫发作。需要开展进一步的研究来深入探索这些治疗方法。\n，确定预后因素，并阐明这些治疗方法改善TSC神经发育问题的能力，以及对癫痫相关死亡率的潜在影响。",
       "hit_groups": [
         "B1",
         "D"
@@ -607,7 +604,7 @@
       "first_seen": "2026-12-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43110454/",
       "abstract": "INTRODUCTION: Seizure-related deaths are amongst the most difficult to identify postmortem, as they tend to leave only nonspecific, if any, findings. The fact that death during a seizure can occur not only to patients with epilepsy sensu stricto (such cases can often be classified as SUDEP - Sudden Unexpected Death in Epilepsy), but also to individuals suffering from seizures related to chronic alcohol use, only adds to the complexity of the problem. The primary aim of this study was to analyze the post-mortem presentation of seizure-related deaths at our center, comparing findings for cases with different seizure etiology: epilepsy sensu stricto and alcohol-related seizures.\nMATERIALS AND METHODS: We searched autopsy reports from the Department of Forensic Medicine (Jagiellonian University, Medical College in Cracow, Poland) from years 2009-2023 for cases of sudden death in the age group 2-40 years. Inclusion criteria involved: autopsy performed, a seizure named as the single most likely primary cause of death. We registered the subjects' medical history, circumstances of death, as well as macroscopic, microscopic and toxicological findings. We ran a subgroup comparison for cases with known seizure etiology (epilepsy sensu stricto vs alcohol-related seizures). The data was analyzed using TIBCO Statistica software.\nRESULTS: Amongst the 82 included cases, 78% had no history of antiepileptic treatment. 28% presented with tongue or lip biting. The subgroup comparison yielded a statistically significant difference for 2 of the variables compared: history of antiepileptic treatment (in favor of the epilepsy sensu stricto group), and presence of scar tissue in the brain cortex (in favor of the alcohol-related group). Other differences were not statistically significant.\nCONCLUSIONS: Our findings support the opinion that the only known markers of a seizure-related death at autopsy (such as tongue or lip biting) are of limited sensitivity. The post-mortem presentation of such cases appears to be rather similar regardless of the seizure etiology. However, the prevalence of untreated subjects and the presence of glial scar tissue in the alcohol-related subgroup suggests promoting antiepileptic treatment as a vital means of preventing seizure-related death, especially in patients with a history of alcohol-induced seizures and head injury.",
-      "abstract_zh": "",
+      "abstract_zh": "引言：癫痫发作相关死亡是尸检中最难鉴定的死亡原因之一，因为此类死亡往往仅留下非特异性（如有）的发现。癫痫发作期间的死亡不仅可能发生在严格意义上的癫痫患者身上（此类病例通常可归类为SUDEP——癫痫猝死），也可能发生在因长期酗酒而出现癫痫发作的个体身上，这一事实只会增加鉴定的复杂性。\n本研究的主要目的是分析我们中心与癫痫发作相关的死亡的尸检表现，比较不同癫痫发作病因（狭义癫痫和与酒精相关的癫痫发作）病例的发现。\n材料与方法：我们检索了法医系（波兰克拉科夫雅盖隆大学医学院）2009年至2023年的尸检报告，以寻找该年龄组的猝死病例。\np 2-40岁。纳入标准包括：已进行尸检，癫痫发作被确定为最有可能的单一主要死因。我们记录了受试者的病史、死亡情况以及肉眼、显微镜和毒理学检查结果。我们对癫痫病因已知的病例进行了亚组比较（狭义癫痫与酒精相关癫痫）。使用TIBCO Statistica软件对数据进行了分析。\n结果：\n在纳入的82例病例中，78%没有抗癫痫治疗史。28%有咬舌或咬唇的表现。亚组比较显示，在所比较的2个变量中存在统计学显著差异：抗癫痫治疗史（有利于狭义癫痫组）和大脑皮层存在瘢痕组织（有利于酒精相关组）。其他差异无统计学意义。\n结论\n结论：我们的研究结果支持以下观点，即尸检中唯一已知的癫痫相关死亡标志（如咬舌或咬唇）的敏感性有限。无论癫痫发作的病因如何，此类病例的尸检表现似乎都相当相似。然而，未接受治疗的受试者比例较高，以及酒精相关亚组中存在神经胶质瘢痕组织，这表明应推广抗癫痫治疗，作为一种至关重要的手段，\n预防癫痫发作相关死亡，尤其是在有酒精诱发癫痫发作和头部外伤史的患者中。",
       "hit_groups": [
         "B1"
       ],
@@ -2112,115 +2109,6 @@
       "classification_version": "2026-12-01-v1",
       "topic_tags": [
         "癫痫"
-      ]
-    },
-    {
-      "index": 35,
-      "pmid": "43112238",
-      "title": "Individualized multimodal deviations reveal a depression-dominant functional-structural axis.",
-      "title_zh": "个体化的多模态偏差揭示了以抑郁为主导的功能-结构轴。",
-      "journal": "Brain : a journal of neurology",
-      "iso_journal": "Brain",
-      "authors": [
-        "Xie Y",
-        "Wang R",
-        "Guan M",
-        "Ding J",
-        "Gong Z",
-        "Yang R",
-        "Wu D",
-        "Ma H",
-        "Wang HN",
-        "Hu Q"
-      ],
-      "pubdate": "2026 11 30",
-      "doi": "10.1093/brain/awag417",
-      "issns": [
-        "0006-8950",
-        "1460-2156"
-      ],
-      "first_seen": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43112238/",
-      "abstract": "Major depressive disorder (MDD) is characterised by profound clinical and neurobiological heterogeneity. Although previous neuroimaging studies have characterised individual differences in MDD, the joint organisation of functional and structural deviations remains incompletely understood. We therefore developed a symptom-informed multimodal normative-deviation framework to integrate individualized functional and structural abnormalities into continuous multimodal axes and characterise their clinical, network-level, biological, and treatment-related relevance. Across large-scale, multisite resting-state fMRI and T1-weighted MRI cohorts comprising 1,450 patients with MDD and 2,234 healthy controls (HC), individualized deviation profiles were estimated for functional connectivity (FC) and T1-derived grey-matter density (GMD) features relative to covariate-adjusted HC reference distributions. Structural deviation burden was consistently elevated in MDD, while FC burden showed greater variation across reference analyses and cohorts. Block-weighted multimodal decomposition identified a dominant functional-structural deviation axis associated with depressive symptom variation after adjustment for covariates and other symptom dimensions. Its network-centred profile showed higher relative loadings in frontoparietal, somatomotor and ventral-attention systems, and lower loadings in limbic and visual systems. In the independent cohort, the association with depressive symptoms was positive in unadjusted analyses and attenuated after covariate adjustment. Individual scores showed high concordance across parcellations. Transcriptomic enrichment highlighted mitochondrial and synaptic processes, while neurochemical and cellular reference maps suggested complementary spatial correspondences. In exploratory analyses, higher scores on a separate multimodal overlap-burden component were associated with less symptomatic improvement after ketamine treatment. These findings reveal a coordinated functional-structural organisation of individual differences in MDD and establish a framework for investigating their clinical and biological relevance.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "V"
-      ],
-      "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
-      "priority": "浏览",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜医学｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1",
-      "ranking_status": "matched",
-      "research_orientation": "待判定",
-      "orientation_evidence": [
-        "题名／摘要不足以可靠判断主要研究目的，待人工判定"
-      ],
-      "classification_version": "2026-12-01-v1",
-      "topic_tags": [
-        "视觉与上丘"
-      ]
-    },
-    {
-      "index": 36,
-      "pmid": "43108108",
-      "title": "Liquid-metal physical unclonable functions resistant to both physical and digital cloning.",
-      "title_zh": "液态金属物理不可克隆函数，可抵抗物理和数字克隆。",
-      "journal": "Nature communications",
-      "iso_journal": "Nat Commun",
-      "authors": [
-        "Lee S",
-        "Kim MS",
-        "Kim WJ",
-        "Heo SY",
-        "Ahn Y",
-        "Lee J",
-        "Kwon DA",
-        "Oh S",
-        "Yoon SE",
-        "Dickey MD",
-        "Song YM",
-        "Jeong JW"
-      ],
-      "pubdate": "2026 10 30",
-      "doi": "10.1038/s41467-026-78973-0",
-      "issns": [
-        "2041-1723"
-      ],
-      "first_seen": "2026-12-01",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43108108/",
-      "abstract": "Physical unclonable functions (PUFs) leverage device-specific randomness for hardware security, yet their static, persistently accessible responses allow attackers to collect sufficient data for digital cloning. We present a liquid-metal PUF (LM-PUF) that integrates physical unclonability with material-driven resistance to digital attacks. Randomly mixed, visually indistinguishable LM particles form thermally unique microstructures, ensuring physical unclonability. Digital protection arises from two concealment mechanisms: time-limited accessibility restricts meaningful data collection, while decoy obscuration prevents reliable key identification. At equilibrium, the device remains cryptographically silent, but heating through a transient non-equilibrium window reveals thermal patterns convertible to cryptographic keys. Outside the predefined temperature range, misleading thermal patterns conceal the authentic key among decoys. LM-PUF supports scalable patterning, demonstrated in secure labels and QR codes, highlighting its potential for secure supply chains and physical unclonable authentication.",
-      "abstract_zh": "",
-      "hit_groups": [
-        "V"
-      ],
-      "group_count": 1,
-      "relevance_score": 0,
-      "relevance_hits": [],
-      "priority": "浏览",
-      "publication_types": [
-        "Journal Article"
-      ],
-      "publication_label": "期刊论文（研究设计待核对）",
-      "abstract_status": "available",
-      "related_articles": [],
-      "cas_partition": "2025版｜综合性期刊｜1区",
-      "jcr_quartile": "2026发布版（2025数据）｜MULTIDISCIPLINARY SCIENCES：Q1",
-      "ranking_status": "matched",
-      "research_orientation": "待判定",
-      "orientation_evidence": [
-        "题名／摘要不足以可靠判断主要研究目的，待人工判定"
-      ],
-      "classification_version": "2026-12-01-v1",
-      "topic_tags": [
-        "视觉与上丘"
       ]
     }
   ]
