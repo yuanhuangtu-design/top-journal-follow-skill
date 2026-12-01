@@ -254,7 +254,7 @@ def search_pubmed(query, retmax=20):
 
 
 def publication_label(types):
-    for code, label in [('Editorial', '述评/社论'), ('Letter', '来信'),
+    for code, label in [('Editorial', '述评/社论'), ('Letter', '来信'), ('Comment', '评论'), ('News', '新闻/研究动态'),
                         ('Meta-Analysis', 'Meta分析'), ('Systematic Review', '系统综述'),
                         ('Review', '综述'), ('Case Reports', '病例报告')]:
         if code in types:
