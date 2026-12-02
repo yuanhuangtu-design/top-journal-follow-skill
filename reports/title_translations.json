@@ -1747,6 +1747,58 @@
     "43113691": {
       "title": "Author Correction: Sensory-guided human-machine joint learning accelerates the acquisition of motor imagery brain computer interface control.",
       "title_zh": "作者勘误：感觉引导的人机联合学习加速了运动想象脑机接口控制的学习。"
+    },
+    "43118622": {
+      "title": "Topiramate and valproate dispensing in England before and after the 2024 safety restrictions: an interrupted time series analysis.",
+      "title_zh": "2024年安全限制前后英格兰托吡酯和丙戊酸的配药情况：中断时间序列分析。"
+    },
+    "43118499": {
+      "title": "Patient-specific calibration of scalp EEG for intracranial band-power prediction during working memory.",
+      "title_zh": "针对特定患者的头皮脑电校准，用于工作记忆期间的颅内频带功率预测。"
+    },
+    "43117867": {
+      "title": "Exploring Neurofunctional Connectivity in Adolescent Idiopathic Scoliosis Using Corticomuscular Coupling Analysis.",
+      "title_zh": "使用皮肌耦合分析探索青少年特发性脊柱侧凸的神经功能连接。"
+    },
+    "43120820": {
+      "title": "Effects of two perceptual-motor intervention approaches on motor evoked potential in children with developmental coordination disorder.",
+      "title_zh": "两种感知-运动干预方法对发育性协调障碍儿童运动诱发电位的影响。"
+    },
+    "43118443": {
+      "title": "Surgical management of rolandic epilepsy: an update on modern electrocorticography-guided resections and neuromodulation.",
+      "title_zh": "中央额颞癫痫的手术治疗：现代脑电图引导下切除术和神经调节的最新进展。"
+    },
+    "43118437": {
+      "title": "Toward precision thalamic neuromodulation: imaging and electrophysiological advances for accurate targeting in epilepsy surgery.",
+      "title_zh": "迈向精准的丘脑神经调节：癫痫手术中实现精准靶向的影像学和电生理学进展。"
+    },
+    "43118434": {
+      "title": "Low-intensity focused ultrasound for epilepsy: a scoping review toward circuit-level neuromodulation and parameter discovery.",
+      "title_zh": "低强度聚焦超声治疗癫痫：针对环路水平神经调节和参数发现的范围综述。"
+    },
+    "43118433": {
+      "title": "Emerging and transformative epilepsy surgical therapies.",
+      "title_zh": "新兴的、具有变革性的癫痫外科治疗方法。"
+    },
+    "43118430": {
+      "title": "Responsive neurostimulation in pediatric Lennox-Gastaut syndrome: long-term outcomes in a single-center cohort.",
+      "title_zh": "儿童Lennox-Gastaut综合征的反应性神经刺激：单中心队列的长期结局。"
+    },
+    "43117866": {
+      "title": "Bidirectional modulation of neural activity by low-intensity focused ultrasound stimulation depends on neuronal firing state.",
+      "title_zh": "低强度聚焦超声刺激对神经活动的双向调制取决于神经元的放电状态。"
+    },
+    "43118924": {
+      "title": "Learning of visual sequences by neurons in the human hippocampus.",
+      "title_zh": "人类海马体神经元对视觉序列的学习。"
+    },
+    "43120044": {
+      "title": "Non-invasive AI biomarker for detecting antidepressant exposure and supporting remote adherence monitoring.",
+      "title_zh": "用于检测抗抑郁药暴露和支持远程依从性监测的非侵入式AI生物标志物。"
+    },
+    "43120020": {
+      "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting.",
+      "title_zh": "在高密度电生理尖峰分选中使用SLAy消除过度分割误差。"
     }
   },
   "pending": {}
