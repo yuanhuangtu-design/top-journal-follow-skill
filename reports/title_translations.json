@@ -1799,6 +1799,122 @@
     "43120020": {
       "title": "SLAy-ing oversplitting errors in high-density electrophysiology spike sorting.",
       "title_zh": "在高密度电生理尖峰分选中使用SLAy消除过度分割误差。"
+    },
+    "43130604": {
+      "title": "STXBP1 ENGAGE: Lived experiences of families with STXBP1-related disorders.",
+      "title_zh": "STXBP1 ENGAGE：STXBP1相关疾病患者家庭的生活经历。"
+    },
+    "43130494": {
+      "title": "Corpus callosotomy in a heterogeneous epilepsy spectrum: Seizure reduction, language preservation, persistent disconnection-related morbidity, and exploratory findings on near-complete disconnection.",
+      "title_zh": "异质性癫痫谱系中的胼胝体切开术：癫痫发作减少、语言功能保留、持续性断连相关发病率以及近乎完全断连的探索性发现。"
+    },
+    "43130412": {
+      "title": "Measuring the frequency, intensity, and burden of antiseizure medication side effects: Validation of the FIBSER-Ep Scales.",
+      "title_zh": "抗癫痫药物副作用的频率、强度和负担的测量：FIBSER-Ep量表的验证。"
+    },
+    "43126730": {
+      "title": "Corrigendum to \"Generalized and focal epilepsy and pregnancy, delivery and neonatal outcomes: a retrospective cohort study\" [Epilepsy Behav. 171 (2025) 110640].",
+      "title_zh": "“全身性和局灶性癫痫与妊娠、分娩和新生儿结局：一项回顾性队列研究”的勘误表[Epilepsy Behav. 171 (2025) 110640]。"
+    },
+    "43126070": {
+      "title": "Multimetric Electrographic Seizure Models and Neurologic Outcomes in Neonatal Hypoxic-Ischemic Encephalopathy.",
+      "title_zh": "新生儿缺氧缺血性脑病的多指标脑电图癫痫发作模型和神经学结局。"
+    },
+    "43125992": {
+      "title": "Social support of children and adolescents with epilepsy and their caregivers: A systematic review.",
+      "title_zh": "对癫痫患儿和青少年及其照护者的社会支持：系统综述。"
+    },
+    "43125991": {
+      "title": "Lost in transition? Experiences of transition from paediatric to adult ketogenic diet services: a mixed-methods service evaluation.",
+      "title_zh": "过渡期迷茫？从儿科到成人生酮饮食服务的过渡体验：一项混合方法的服务评估。"
+    },
+    "43125990": {
+      "title": "Development and validation of the Japanese versions of the Epilepsy Anxiety Survey Instrument (EASI) and brief EASI (brEASI).",
+      "title_zh": "癫痫焦虑调查工具（EASI）和简版EASI（brEASI）日文版的开发与验证。"
+    },
+    "43125989": {
+      "title": "Diagnostic reclassification after Long-Term Video-EEG Monitoring: Time to definitive diagnosis and antiseizure medication exposure in a 20-Year cohort.",
+      "title_zh": "长期视频脑电图监测后的诊断重新分类：20年队列研究中确诊时间和抗癫痫药物暴露情况。"
+    },
+    "43125988": {
+      "title": "Hemisphere-Dependent amygdala behavior in hippocampal sclerosis and dual Lesions: A quantitative MRI study.",
+      "title_zh": "海马硬化和双侧病灶中半球依赖性杏仁核行为：一项定量MRI研究。"
+    },
+    "43125987": {
+      "title": "Lower mortality in a French single-center large cohort of individuals with Dravet syndrome.",
+      "title_zh": "法国单中心德拉韦综合征患者大型队列的死亡率较低。"
+    },
+    "43125986": {
+      "title": "Therapeutic drug monitoring in pregnancy: oxcarbazepine.",
+      "title_zh": "妊娠期治疗药物监测：奥卡西平。"
+    },
+    "43125985": {
+      "title": "Suicidal ideation during cenobamate initiation and titration: a case series from a tertiary epilepsy center.",
+      "title_zh": "在开始使用和滴定地佐巴酯期间的自杀意念：来自三级癫痫中心的病例系列。"
+    },
+    "43125984": {
+      "title": "Demographic differences in the documentation of home rescue medication availability among children hospitalized for refractory convulsive status epilepticus.",
+      "title_zh": "因难治性癫痫持续状态而住院的儿童中，家庭急救药物供应情况记录的人口统计学差异。"
+    },
+    "43125983": {
+      "title": "The impact of a modified Atkins diet on fatigue, mood, sleep and cognition in adults with epilepsy.",
+      "title_zh": "改良阿特金斯饮食对癫痫成年患者疲劳、情绪、睡眠和认知的影响。"
+    },
+    "43125982": {
+      "title": "Workplace disclosure and employment experiences of people with epilepsy: a scoping review of stigma, accommodations, and psychosocial outcomes.",
+      "title_zh": "癫痫患者的工作场所披露和就业经历：对污名化、合理调整和心理社会结果的范围综述。"
+    },
+    "43125981": {
+      "title": "Menopause-linked acceleration of age-dependent mortality after status epilepticus: a multicenter cohort study.",
+      "title_zh": "绝经期与癫痫持续状态后年龄相关死亡率加速的关系：一项多中心队列研究。"
+    },
+    "43125980": {
+      "title": "Functional connectivity during reading comprehension correlates of reading fluency in children with self-limited epilepsy with centrotemporal spikes.",
+      "title_zh": "患有中颞尖波自限性癫痫的儿童在阅读理解过程中的功能性连接与阅读流畅性相关。"
+    },
+    "43125979": {
+      "title": "Beyond seizure control: Impact of cenobamate on psychiatric tolerability and treatment burden in drug-resistant focal epilepsy.",
+      "title_zh": "超越癫痫发作控制：西诺巴酯对耐药性局灶性癫痫患者精神科耐受性和治疗负担的影响。"
+    },
+    "43125978": {
+      "title": "Characterizing cognition in Juvenile Myoclonic Epilepsy using IC-CoDE.",
+      "title_zh": "使用IC-CoDE对青少年肌阵挛癫痫的认知进行表征。"
+    },
+    "43126337": {
+      "title": "Establishing Dose-dependent Cortical Responses for Accelerated Theta Burst Stimulation.",
+      "title_zh": "建立加速θ爆发刺激的剂量依赖性皮层反应。"
+    },
+    "43126280": {
+      "title": "Multimodal data pipeline for detection of cerebral ischemia using continuous physiological signals - A study in carotid endarterectomy.",
+      "title_zh": "使用连续生理信号检测脑缺血的多模态数据管道——一项颈动脉内膜切除术研究。"
+    },
+    "43126278": {
+      "title": "Comparative evaluation of relative entropy variants and event-based markers for seizure onset zone localization.",
+      "title_zh": "相对熵变体和基于事件的标记在癫痫发作起始区定位方面的比较评估。"
+    },
+    "43123716": {
+      "title": "Brain Network Organization and Community Dynamics in Action Observation and Motor Imagery.",
+      "title_zh": "动作观察和运动想象中的大脑网络组织和社群动态。"
+    },
+    "43123715": {
+      "title": "An Inpainting Framework for Restoring the Fidelity of Electrocorticography Signals for Invasive Brain Computer Interfaces.",
+      "title_zh": "一种用于恢复侵入式脑机接口脑电图信号保真度的填补框架。"
+    },
+    "43129556": {
+      "title": "Brain-computer interfaces and neuromodulation in neurodegenerative disorders: What constitutes clinical benefit?",
+      "title_zh": "神经退行性疾病中的脑机接口和神经调节：什么是临床获益？"
+    },
+    "43129452": {
+      "title": "A state-dependent framework for somatosensory neuromodulation by acupuncture in Parkinson's disease.",
+      "title_zh": "针刺治疗帕金森病躯体感觉神经调制的状态依赖性框架。"
+    },
+    "43128625": {
+      "title": "Precision neurostimulation in Parkinson's disease: a systematic review and meta-analysis of adaptive (aDBS) vs. conventional (cDBS) subthalamic stimulation on clinical efficacy and neural efficiency.",
+      "title_zh": "帕金森病中的精准神经刺激：一项关于自适应（aDBS）与传统（cDBS）丘脑底核刺激对临床疗效和神经效率的系统综述和荟萃分析。"
+    },
+    "43126667": {
+      "title": "A BDNF-dependent inhibitory feedback circuit in the ventromedial hypothalamus buffers neuronal activity and metabolic output.",
+      "title_zh": "下丘脑腹内侧区存在一种依赖于脑源性神经营养因子的抑制性反馈环路，该环路可缓冲神经元活动和代谢输出。"
     }
   },
   "pending": {}
