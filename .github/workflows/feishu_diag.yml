@@ -2,6 +2,7 @@ name: Feishu Diagnose
 
 on:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/feishu_diag.yml'
       - 'scripts/feishu_diagnose.py'
@@ -29,9 +30,11 @@ jobs:
           FEISHU_APP_SECRET: ${{ secrets.FEISHU_APP_SECRET }}
           FEISHU_APP_TOKEN: ${{ secrets.FEISHU_APP_TOKEN }}
           FEISHU_TABLE_ID: ${{ secrets.FEISHU_TABLE_ID }}
+          FEISHU_EXPECTED_APP_ID: cli_aa5219a0e079dbf6
         run: python scripts/feishu_diagnose.py
 
       - name: Commit diagnostic result
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions@users.noreply.github.com"
