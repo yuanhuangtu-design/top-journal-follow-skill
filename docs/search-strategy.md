@@ -1,14 +1,21 @@
 # 检索策略与运行说明
 
-当前版本：2026-11-07-coverage-v1。
+当前配置版本：`2026-12-01-neuroscience-topics-v1`；说明于2026-12-05核对。完整期刊名单与原始查询以 `config/daily_config.json` 为准。
 
 ## 收录范围
 
-- A：高影响力期刊，包括 NEJM、Lancet、JAMA、BMJ 四本主刊。
+- A：高影响力期刊，包括 NEJM、Lancet、JAMA、BMJ 四本主刊及JCI。
 - B1/B2：癫痫专科与神经科学期刊。
 - A/B1/B2 主题：`epilep* OR seizure*`（题名/摘要/作者关键词）并联 Epilepsy、Seizures、Status Epilepticus 的 MeSH。
 - C：脑电信号与分析方法；D：闭环神经调控，保持既有检索。
 - E：神经过度兴奋、兴奋抑制平衡与建模/推断/补偿机制。该组允许没有癫痫词的邻近研究，范围限于配置中的神经科学和计算期刊。
+- R：Nature Reviews Neuroscience、Nature Reviews Neurology、Trends in Neurosciences的综述、观点、述评等，不限癫痫。
+- ER：不限期刊的癫痫综述/系统综述，取得记录后核验中科院2025大类一区；JCR作参考。未核验候选保留，详见[入口说明](cas1-epilepsy-reviews.md)。
+- V：视觉、上丘、眼动、感觉整合与知觉决策，不限癫痫；采用明确神经科学短语或题名视觉主题加神经上下文，避免 `visual*` 泛匹配。
+- M：Nature Methods、Nature Biomedical Engineering的神经记录、成像与分析工具方法。
+- BCI：脑机接口、神经假体及相关解码/神经反馈，使用配置中的期刊白名单。与D并列、可重叠；不代表所有闭环治疗都是BCI，也不代表离线解码已经在线应用。
+
+主题和研究取向详见[维度说明](neuroscience-topics-and-orientation.md)。多组命中同一PMID只入库一次；期刊级分区不等于文章级价值。
 
 不按 Editorial、Letter 或没有摘要排除文献。PubMed 原始发表形式会保留在日报和新增飞书记录的“发表形式（自动）”；它不能直接代表研究设计。Journal Article 也不会自动被认定为原始实验研究。PubMed 有关联条目时保留关系及 PMID；没有关系时不猜测述评对应的原始研究。
 
@@ -21,6 +28,19 @@
 每周日北京时间05:30另行检索过去7天不限期刊的主题候选，生成可在GitHub直接阅读的 [候选清单](../reports/weekly_candidates.md)、HTML和JSON。包含近期更新的图书章节时单独标明章节和更新日期。该模式不翻译、不调用飞书/Notion写入、不推进每日进度；候选供进一步筛选。它仍是 PubMed 范围内的提醒，不能替代多数据库系统综述。
 
 同一任务另生成[神经科学周候选](../reports/weekly_neuroscience.md)。范围为 Neuron、Brain 和 Nature Neuroscience 的近七天 PubMed 题录，涵盖各主题，包括脑机接口研究。该清单可独立执行 `python scripts/run_daily.py --neuroscience-pool`，用于按期刊扫读和挑选精读文章。
+
+这两类自动候选均按EDAT生成，不等于原始发表日期就在该周。另有CNS正刊＋Nature Neuroscience的单期飞书草稿试验，尚未接入定时流水线；编辑标准及边界见[周报说明](weekly-reports.md)。
+
+## 单篇漏收定位
+
+先核实题名、DOI、PMID和原始期刊/发表形式，再按下列顺序定位：
+
+1. 期刊官网已发表，PubMed是否已有正式记录？来源未收录时，关键词扩展无助于召回；补充来源需另行验证，不能冒充已有自动入口。
+2. EDAT是否落在本次实际覆盖窗口？在线发表日、索引日、日报日期和补录日期分别记录。
+3. 期刊、主题、发表形式与分区是否满足所属组？先核对实际规则，不因一篇未命中便断言整个期刊或全部综述缺失。
+4. 是否已在候选、待写或待核验分区队列中？飞书已有时，再排查视图筛选和当前组织身份。
+
+修改检索时保留正例与负例。案例命中只证明该案例被覆盖，不能据此宣称全领域查全率。
 
 ## 完整性与恢复
 

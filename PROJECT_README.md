@@ -1,241 +1,64 @@
-# 顶刊文献日报系统 — 项目说明文档
+# 顶刊文献日报系统：交接与维护入口
 
-> 本文档供其他 AI / 协作者快速理解系统全貌、接手维护。
+现状核对日期：2026-12-05。本文说明已实现的能力和维护入口；运行时以配置、代码和Actions实际记录为准。
 
-## 1. 项目目标
+## 系统用途
 
-为癫痫（epilepsy）/ 神经科学 / 脑电信号分析方向的研究者搭建**每日文献自动化追踪系统**：
-- 每天定时检索 PubMed 最新文献
-- 按四组期刊范围筛选（高影响力刊 × epilepsy、癫痫专科刊 × epilepsy、神经科学刊 × epilepsy、脑电方法学刊 × EEG 关键词）
-- 去重、相关性打分、优先级分级
-- 中英双语标题和摘要
-- 自动写入飞书多维表格，辅助长期定量文献阅读
+持续追踪癫痫、脑电分析、神经兴奋性、视觉/上丘、脑机接口与相关神经科学文献。日报负责可靠采集和入库，候选清单用于扩大视野，周报由明确的贡献判断支持选读。主题相关度、期刊分区和论文价值不混为一项评分。
 
-## 2. 系统架构
+仓库为 [yuanhuangtu-design/top-journal-follow-skill](https://github.com/yuanhuangtu-design/top-journal-follow-skill)，默认分支 `main`。Skill入口为 [SKILL.md](SKILL.md)。
 
-```
-GitHub Actions (cron 每日 UTC 21:00 = 北京 05:00)
-    │
-    ├─ 运行 scripts/run_daily.py
-    │   ├─ 调用 scripts/literature_search.py 检索 PubMed E-utilities
-    │   ├─ 四组独立检索（A / B1 / B2 / C）
-    │   ├─ 检索口径：最近3天 EDAT（避免 PubMed 某天断更漏文献）
-    │   ├─ 按 PMID 全局去重
-    │   ├─ 相关性打分 + 优先级分级（必读/推荐/浏览）
-    │   ├─ 中文翻译（直接调用 MyMemory API，重试3次+二次补翻）
-    │   ├─ 生成 JSON + HTML 日报
-    │   └─ 写入飞书多维表格（写入前按 PMID 查重，避免重复）
-    │
-    └─ 产出物
-        ├─ output/daily_report_YYYY-MM-DD.json
-        ├─ output/daily_report_YYYY-MM-DD.html
-        └─ 飞书多维表格记录
-```
+## 已上线与试运行
 
-## 3. 仓库信息
+| 能力 | 当前状态 | 依据 |
+| --- | --- | --- |
+| PubMed固定主题日报、翻译、飞书同步 | 已实现 | `scripts/run_daily.py`、`scripts/feishu_sync.py` |
+| 分页、进度恢复、失败候选持久化、写后核验 | 已实现 | `scripts/retrieval_policy.py`、`reports/search_progress.json`、`reports/feishu_pending.json` |
+| 中文标题、分区定点修复 | 已实现 | Actions中的 `repair_titles`、`repair_rankings` |
+| 基础/临床/方法等保守初筛，独立多主题标签 | 已实现 | `scripts/paper_classification.py`、[维度说明](docs/neuroscience-topics-and-orientation.md) |
+| 癫痫不限期刊周候选、三本神经科学期刊周候选 | 已实现，仅输出候选 | `--candidate-pool`、`--neuroscience-pool` |
+| CNS正刊＋Nature Neuroscience候选视图、飞书研究简报 | 单期人工辅助试运行，2026-12-02核验 | 8篇候选复用主库记录，1份草稿；不是全四刊完整周度扫描 |
+| 按科学新意自动选编并定时写入周报/月报 | 未实现 | [编辑标准与试运行边界](docs/weekly-reports.md) |
+| Zotero双向联动 | 未实现 | 当前仅有元数据/标识符导入方法，不声称已同步笔记或阅读状态 |
 
-- **GitHub 账号**：`yuanhuangtu-design`
-- **仓库**：`yuanhuangtu-design/top-journal-follow-skill`
-- **默认分支**：`main`
-- **Workflow 文件**：`.github/workflows/daily_literature_report.yml`
-- **定时**：`cron: "0 21 * * *"`（UTC 21:00 = 北京 05:00）
-  - ⚠️ GitHub 免费账户 cron 实际延迟约 3 小时，通常在**北京时间上午 08:00 左右**执行完毕
+单期试运行的本机脚本、实际文档标识和个人阅读快照不属于可复用自动流水线，未作为成品功能提交。
 
-## 4. 四组期刊与检索配置
+## 事实来源与模式
 
-配置文件：`config/daily_config.json`
+- 检索组、期刊、查询、分区门槛、重叠与补抓天数：`config/daily_config.json`。
+- 工作流：`.github/workflows/daily_literature_report.yml`。
+- 日报：北京时间05:17，07:23、09:41检查完成状态；周日05:30生成候选。GitHub实际触发可能延迟，不能承诺准点。
+- 报告及候选：`reports/latest.json`、`reports/weekly_candidates.md`、`reports/weekly_neuroscience.md`。
+- 进度、待写、译文缓存：`reports/search_progress.json`、`reports/feishu_pending.json`、`reports/title_translations.json`。
 
-### 基础检索词
-`epilepsy`（A/B1/B2 组共用）
+| Actions模式 | 用途 |
+| --- | --- |
+| `daily` | 正常检索、翻译、同步；通常覆盖截至昨天的3天EDAT |
+| `backfill` | 明确组及EDAT起止日期的补抓；先核实是否需要重新检索 |
+| `check_connection` | 只读连接、表结构与记录完整读取检查，不验证写入能力 |
+| `sync_pending` | 处理已保存候选，不重新检索和翻译 |
+| `repair_titles` / `repair_rankings` | 补译文缓存中的空白标题 / 补空白或自动待核验分区 |
+| `import_review` | 指定PMID定点补录；按ER或明确选择的A组规则核验 |
+| `weekly_candidates` | 生成两类候选清单，不写飞书，不推进日报进度 |
 
-### A 组：高影响力期刊 × Epilepsy（20 本）
-```
-Nature, Science, Cell, Nat Med, Nat Neurosci, Neuron, Brain, Lancet Neurol,
-JAMA Neurol, Ann Neurol, Neurology, J Neurol Neurosurg Psychiatry, Stroke,
-Mol Neurodegener, Acta Neuropathol, Nat Commun, Sci Adv, Cell Rep Med,
-Transl Neurodegener, eLife
-```
+`--no-translate`仅跳过翻译，不能作为“不写飞书”的开关。本地只读检查使用 `python scripts/feishu_sync.py --check`；轻量诊断可用 `python scripts/feishu_diagnose.py`，后者不证明完整读取或业务写入成功。
 
-### B1 组：癫痫专科刊 × Epilepsy（6 本）
-```
-Epilepsia, Epilepsy Behav, Seizure, Epilepsy Res, Epileptic Disord, Epilepsia Open
-```
+## 必须保留的业务约束
 
-### B2 组：神经科学刊 × Epilepsy（5 本）
-```
-Brain Stimul, J Neurosci, Mol Psychiatry, Brain Behav Immun, J Neuroinflamm
-```
+全表分页查重后按PMID新增，多主题合并为一条文献；自动优先级仅给推荐/浏览，已有“必读”和人工选择保留。读回失败、检索截断或写入不确定不报告完成，候选保留以便续跑。自动分类和标题补全不能覆盖非空人工内容。
 
-> B 组原 11 本因检索式太长偶发 PubMed API 超时，已拆分为 B1/B2 降低单次检索复杂度。
+中科院2025大类与JCR2026发布版（2025数据）分开存储。ER只以中科院大类一区为新增入口门槛，不能据此清理重要旧文献。私有分区目录、凭据和阅读快照不公开提交。
 
-### C 组：脑电信号分析方法（10 本，独立检索词，不限制 epilepsy）
-```
-Clin Neurophysiol, J Neurophysiol, J Neural Eng, NeuroImage, Brain Topogr,
-J Clin Neurophysiol, Neuromodulation, J Neurosci Methods,
-J Neuroeng Rehabil, IEEE Trans Neural Syst Rehabil Eng
-```
+飞书应用、组织、base和文献table需配套，并明确指定文献表ID。只读、增记录、补空字段、建表和视图管理分别核验。表格角色及发布要求见[飞书说明](docs/feishu-migration.md)。
 
-独立检索式：
-```
-(electroencephalograph*[Title/Abstract] OR intracranial EEG[Title/Abstract]
- OR SEEG[Title/Abstract] OR "local field potential"[Title/Abstract] OR LFP[Title/Abstract]
- OR electrocorticograph*[Title/Abstract] OR ECoG[Title/Abstract]
- OR "high-frequency oscillation"[Title/Abstract] OR HFO[Title/Abstract]
- OR "multi-unit activity"[Title/Abstract] OR MUA[Title/Abstract]
- OR "neural signal"[Title/Abstract] OR "signal processing"[Title/Abstract]
- OR ("deep learning"[Title/Abstract] AND EEG[Title/Abstract]))
-AND ("<EDAT_start>"[EDAT] : "<EDAT_end>"[EDAT])
-AND (10本期刊名[Journal] OR ...)
-```
+## 按问题继续阅读
 
-### 检索口径：最近 3 天 EDAT
+- [日报运行与补跑](docs/daily-report-operations.md)
+- [检索策略与漏收定位](docs/search-strategy.md)
+- [飞书同步与迁移](docs/feishu-migration.md)
+- [期刊分区](docs/journal_rankings.md)与[一区癫痫综述入口](docs/cas1-epilepsy-reviews.md)
+- [研究取向与主题](docs/neuroscience-topics-and-orientation.md)
+- [周报编辑与试运行](docs/weekly-reports.md)
+- [近期使用经验与维护方式](docs/maintenance-lessons.md)
 
-- **日报日期** = 北京今天
-- **EDAT 范围** = 北京昨天往前推 3 天（即前天、昨天、今天凌晨）
-- 例：9/25 跑的时候，检索 EDAT 为 9/22-9/24
-- **为什么用 3 天**：PubMed 偶发整天不更新 EDAT（如 9/24、9/25 连续两天 0 篇），用单天会永久漏文献；用 3 天范围可自动补回
-- **去重保障**：写入飞书前查询表中已有 PMID，已存在的自动跳过
-
-### 相关性打分词（39 个）
-```
-epilepsy, epileptic, epileptiform, seizure, seizures, convulsion, convulsive,
-status epilepticus, drug-resistant, refractory, intractable, antiepileptic,
-anticonvulsant, ictal, interictal, electroencephalogr, eeg, sudep,
-temporal lobe, focal, generalized, tonic-clonic, absence, mesial,
-hippocampal, kindling, antiseizure, seeg, ecog, lfp, intracranial,
-electrocorticography, high-frequency oscillation, hfo, multi-unit activity,
-mua, deep learning, machine learning, neural network, signal processing
-```
-
-### 分级阈值
-- 得分 ≥ 8 → **必读**
-- 得分 ≥ 3 → **推荐**
-- 其余 → **浏览**
-
-## 5. 飞书多维表格配置
-
-- **应用名称**：文献日报助手
-- **App ID**：`cli_aa23f35593381be5`
-- **App Secret**：见 GitHub Secrets `FEISHU_APP_SECRET`（不在此文档明文存储）
-- **多维表格 app_token**：`DWh0bt8gyaNAcos9HNEcBQV9nqc`
-- **table_id**：`tblRegWvkknu1MnT`
-- **表格 URL**：https://my.feishu.cn/base/DWh0bt8gyaNAcos9HNEcBQV9nqc
-
-### 表格字段（14 个）
-| 字段名 | 类型 | 说明 |
-|---|---|---|
-| 标题 | 文本 | 英文标题 |
-| 中文标题 | 文本 | 翻译后的中文标题 |
-| PMID | 文本 | PubMed ID（去重依据） |
-| 期刊 | 文本 | 期刊全称 |
-| 作者 | 文本 | 前8位作者 |
-| DOI | 文本 | DOI |
-| PubMed链接 | 超链接 | PubMed 页面 |
-| 优先级 | 单选 | 必读/推荐/浏览 |
-| 命中检索 | 文本 | 命中的组（A/B1/B2/C） |
-| 英文摘要 | 多行文本 | 英文摘要 |
-| 中文摘要 | 多行文本 | 翻译后的中文摘要 |
-| 日报日期 | 日期 | 报告日期 |
-| 相关度得分 | 数字 | 打分 |
-| 已读 | 复选框 | 阅读状态 |
-
-### GitHub Secrets（已配置 4 个）
-- `FEISHU_APP_ID`
-- `FEISHU_APP_SECRET`
-- `FEISHU_APP_TOKEN`（即 app_token）
-- `FEISHU_TABLE_ID`
-
-Notion 相关 3 个 Secrets 未配置，代码自动跳过。
-
-## 6. 翻译机制
-
-### 翻译源
-- **MyMemory API**（直接 HTTP 调用，不经过 deep-translator 库）
-- Google 翻译直连被墙，已跳过
-
-### 质量保障（三层）
-1. **单篇重试 3 次**：每次失败后等待 3 秒重试
-2. **质量校验**：翻译结果中文字符占比 >15% 才算成功，否则重试
-3. **二次补翻**：第一轮全部翻译完后，对质量不达标的文献再翻一轮
-
-### 已知限制
-- MyMemory 免费 API 匿名用户每日有字符配额（约 2000-5000 字符/天）
-- 批量翻译超过配额时，后续文献会返回原文，日志会标记 `[WARN]`
-- 超时 60 秒自动降级为原文，避免拖垮整个每日任务
-
-## 7. 已知问题与解决方案
-
-### 问题 1：PubMed 偶发整天不更新 EDAT
-- **现象**：某些日期（如 9/24、9/25）EDAT 全天 0 篇（所有文献都 0 篇，不只是 epilepsy）
-- **根因**：PubMed 数据更新延迟或系统维护
-- **已修复**：检索口径从单天改为最近 3 天，断更后自动补回
-
-### 问题 2：GitHub Actions cron 延迟
-- **现象**：设定北京 05:00 运行，实际在 08:00 左右才执行完毕
-- **根因**：GitHub 免费账户的 cron 任务在高峰期排队延迟约 3 小时
-- **影响**：无实质影响，只是晚 3 小时出结果
-- **无法通过代码修复**
-
-### 问题 3：MyMemory 翻译限流
-- **现象**：批量翻译超过每日配额时，后几篇返回原文
-- **已做**：重试 3 次 + 二次补翻 + 质量校验 + 超时降级
-- **建议**：如需 100% 翻译成功率，可配置 DeepL API key 或其他付费翻译服务
-
-### 问题 4：多数日期 0 篇文献
-- **现象**：A 组经常 0 篇，整体某些天无新增
-- **根因**：目标为 41 本顶刊/专科刊/方法学刊，每天新增的 epilepsy/EEG 相关文献本身稀疏
-- **正常范围**：每周约 10-30 篇，不是系统问题
-
-## 8. 手动补跑方法
-
-当某天自动化 failed 或漏抓时，手动补跑步骤：
-
-```bash
-# 克隆仓库
-git clone https://github.com/yuanhuangtu-design/top-journal-follow-skill.git
-cd top-journal-follow-skill
-
-# 安装依赖
-pip install requests
-
-# 设置飞书环境变量（从 GitHub Secrets 获取，不在此明文）
-export FEISHU_APP_ID="cli_aa23f35593381be5"
-export FEISHU_APP_SECRET="<你的飞书App Secret>"
-export FEISHU_APP_TOKEN="DWh0bt8gyaNAcos9HNEcBQV9nqc"
-export FEISHU_TABLE_ID="tblRegWvkknu1MnT"
-
-# 补跑指定日期（日报日期，EDAT 自动为前3天范围）
-python3 scripts/run_daily.py --date 2026-09-20
-
-# 跳过翻译（批量补跑时推荐，避免限流）
-python3 scripts/run_daily.py --date 2026-09-20 --no-translate
-```
-
-✅ 飞书表格**已有自动去重**：写入前查询表中已有 PMID，已存在的自动跳过，重复运行不会产生重复记录。
-
-## 9. 代码文件说明
-
-| 文件 | 作用 |
-|---|---|
-| `scripts/run_daily.py` | 主流程：检索→去重→打分→翻译→输出→飞书写入（含查重） |
-| `scripts/literature_search.py` | PubMed 检索子脚本：解析检索式→esearch→esummary→efetch 摘要 |
-| `config/daily_config.json` | 四组期刊、检索词、打分词、标签配置 |
-| `.github/workflows/daily_literature_report.yml` | GitHub Actions 定时任务定义 |
-| `output/` | 每日 JSON + HTML 日报产出（git 跟踪） |
-| `PROJECT_README.md` | 本文档 |
-
-## 10. 运行历史摘要
-
-- 系统上线时间：2026-09-15 左右
-- Actions 运行：#1-#13+，#6 起均为 Scheduled 定时触发
-- 2026-09-23 补跑：一次性补入 9/16-9/22 漏掉的 29 篇文献
-- 2026-09-24 稳定性改进：B 组拆分 B1/B2、翻译改用直接 API、cron 改到北京 05:00
-- 2026-09-25 重大改进：检索口径改最近 3 天 EDAT、飞书写入前 PMID 查重、翻译修复长度检查 bug + 二次补翻
-- 截至 2026-09-25，飞书表格共 43+ 条记录
-
-## 11. 待办事项
-
-- [ ] 加飞书消息提醒（每天跑完推送结果卡片，0 篇也通知）
-- [ ] 飞书表格增加阅读量化字段（阅读状态、精读日期、可引用点、笔记链接）
-- [ ] 考虑配置 DeepL API 提升翻译稳定性
-- [ ] 加失败自动补跑机制（每天检查前 3 天 failed 的组并补跑）
+修改前检查当前分支和未提交改动，再读取最新远端默认分支。验证采用现有单元测试、相关命令帮助及必要的检索覆盖案例；不要为检查文档重复运行正式日报或反复全库翻译。

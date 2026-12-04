@@ -8,6 +8,22 @@
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 [![PubMed](https://img.shields.io/badge/PubMed-E--utilities-orange)](https://www.ncbi.nlm.nih.gov/home/develop/api/)
 
+## 持续日报与维护入口
+
+除下文的单次检索/Web UI外，仓库已包含固定主题日报、飞书同步、失败恢复、分区与文章取向初筛，以及每周候选清单。配置以 `config/daily_config.json` 和实际工作流为准。
+
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 让AI使用或维护 top-follow | [SKILL.md](SKILL.md) |
+| 接手系统、区分已上线与试运行 | [PROJECT_README.md](PROJECT_README.md) |
+| 排查今天没跑、积压与补录 | [日报运行说明](docs/daily-report-operations.md) |
+| 检查漏收与当前主题 | [检索策略](docs/search-strategy.md) |
+| 飞书连接、权限、标题和分区修复 | [飞书同步说明](docs/feishu-migration.md) |
+| 按科学贡献挑选周报文章 | [周报编辑与试运行](docs/weekly-reports.md) |
+| 了解最近使用中沉淀的经验 | [维护经验](docs/maintenance-lessons.md) |
+
+2026-12-02已验证一份飞书四刊候选/研究简报样稿；自动周报、自动月报和Zotero双向同步尚未实现。每周自动候选目录与人工编辑周报是不同产物。
+
 ---
 
 ## 目录
@@ -123,7 +139,7 @@ literature_dashboard.html  ← Web UI 指向的当前版本
 ### 克隆
 
 ```bash
-git clone https://github.com/your-username/top-journal-follow-skill.git
+git clone https://github.com/yuanhuangtu-design/top-journal-follow-skill.git
 cd top-journal-follow-skill
 ```
 
