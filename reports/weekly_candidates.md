@@ -1,1692 +1,1855 @@
 # 每周文献候选
 
-检索范围：2026-11-22 至 2026-11-28（PubMed入库日，不限期刊）。
+检索范围：2026-11-29 至 2026-12-05（PubMed入库日，不限期刊）。
 
-共 337 条；状态：完整
+共 264 条；状态：完整
 
 这些是待筛选候选，包含近期更新的章节；尚未自动加入飞书待读。
 
-1. [Decreased nucleus basalis cholinergic arousal in focal limbic seizures: Inhibitory pathways from the lateral septum.](https://pubmed.ncbi.nlm.nih.gov/43106154/)
-   Epilepsia · 2026 11 28 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+1. [Cryptococcal Meningitis in an Apparently Immunocompetent Patient With a Ventriculoatrial Shunt: Diagnostic Challenges of Negative Serum Cryptococcal Antigen.](https://pubmed.ncbi.nlm.nih.gov/43140268/)
+   The American journal of case reports · 2026 12 05 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-2. [Palliative reoperation with corpus callosotomy and vagus nerve stimulation in drug-resistant epilepsy: A Bayesian meta-analysis of efficacy, safety, and reoperation order.](https://pubmed.ncbi.nlm.nih.gov/43106153/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 28 · 综述
+2. [Why do Antiseizure Medications Differ in Clinical Efficacy in Patients with Focal Epilepsy?](https://pubmed.ncbi.nlm.nih.gov/43140012/)
+   CNS drugs · 2026 12 04 · 综述
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；PHARMACOLOGY & PHARMACY：Q1；PSYCHIATRY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+3. [A gene therapy strategy for deoxyhypusine synthase (DHPS) deficiency.](https://pubmed.ncbi.nlm.nih.gov/43139836/)
+   Gene therapy · 2026 12 04 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+4. [A multiscale perspective of CaV2.1 dysfunction.](https://pubmed.ncbi.nlm.nih.gov/43139714/)
+   Trends in neurosciences · 2026 12 04 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+5. [Clinical features and preliminary CSF metabolomic analysis in anti-NMDAR encephalitis initially presenting with mood symptoms.](https://pubmed.ncbi.nlm.nih.gov/43139240/)
+   Journal of affective disorders · 2026 12 04 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+6. [EEG-derived brain network metrics for cognitive outcomes in epilepsy: A scoping review.](https://pubmed.ncbi.nlm.nih.gov/43138799/)
+   Epilepsy research · 2026 12 01 · 综述
    中科院分区：2025版｜医学｜4区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-3. [Reducing public stigma toward people with epilepsy using a brief video-based intervention: Randomized controlled trial.](https://pubmed.ncbi.nlm.nih.gov/43106151/)
-   Epilepsia · 2026 11 28 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-4. [Magnetoencephalographic node degree in presurgical focus localization for epilepsy surgery: A phase 1 biomarker study.](https://pubmed.ncbi.nlm.nih.gov/43106127/)
-   Epilepsia · 2026 11 28 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-5. [Ictal semiology of insular and insulo-opercular seizures: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43106125/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 28 · 综述
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-6. [False-positive catamenial epilepsy classification: A simulation study.](https://pubmed.ncbi.nlm.nih.gov/43106108/)
-   Epilepsia · 2026 11 28 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-7. [A preclinical pilot study exploring E1R and fenfluramine as early interventions following an epileptogenic insult.](https://pubmed.ncbi.nlm.nih.gov/43106051/)
-   Epilepsia open · 2026 11 28 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-8. [Cognitive Dysfunction in Adult Patients With Neurocysticercosis: A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43106036/)
-   Tropical medicine & international health : TM & IH · 2026 11 28 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-9. [Scalp Swelling Caused by Extracranial Extension of Meningioma.](https://pubmed.ncbi.nlm.nih.gov/43105851/)
-   Cureus · 2026 10 28 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
-
-10. [A Case Report of Infantile Seizures Caused by Compound Heterozygous PPFIBP1 Variants.](https://pubmed.ncbi.nlm.nih.gov/43105691/)
-   Case reports in pediatrics · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-11. [Claustrum sign and hippocampal abnormalities in pediatric febrile infection-related epilepsy syndrome: A case report.](https://pubmed.ncbi.nlm.nih.gov/43105685/)
-   Radiology case reports · 2026 11 16 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-12. [Parvovirus B19-Associated Meningoencephalitis in an Adult: A Rare Cause of Central Nervous System Infection.](https://pubmed.ncbi.nlm.nih.gov/43105634/)
-   Cureus · 2026 10 28 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
-
-13. [Shedding Light on Vici Syndrome: A Rare Neurodevelopmental and Multisystem Disorder Characterized by Agenesis or Underdevelopment of the Corpus Callosum.](https://pubmed.ncbi.nlm.nih.gov/43105604/)
-   Cureus · 2026 10 28 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
-
-14. [Frequency and clinical profile of acute de novo movement disorder presentations to the emergency department: a case series.](https://pubmed.ncbi.nlm.nih.gov/43105526/)
-   BMJ neurology open · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-15. [Tuberous sclerosis complex: molecular pathogenesis, multidisciplinary management and future therapy.](https://pubmed.ncbi.nlm.nih.gov/43105519/)
-   Frontiers in neurology · 2026 11 12 · 综述
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-16. [Association between time to vagus nerve stimulation and seizure outcomes in adults with drug-resistant epilepsy: Running title: VNS timing and seizure outcomes in adults.](https://pubmed.ncbi.nlm.nih.gov/43105459/)
-   Epilepsy & behavior reports · 2026 11 09 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-17. [Natural-cause mortality among autistic individuals by age at autism diagnosis and sex: a population-based cohort study.](https://pubmed.ncbi.nlm.nih.gov/43105388/)
-   The Lancet regional health. Western Pacific · 2026 11 18 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜待核验（JCR资料未匹配）
-
-18. [Post-Cardiac Arrest Encephalopathy With Status Epilepticus Following Endoscopic Removal of a Retropharyngeal Fish Bone: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43105318/)
-   Clinical case reports · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-19. [Population Pharmacokinetic Modeling of Levetiracetam and Simulation-Based Remedial Dosing Strategies for Missed Doses in Chinese Adults with Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43105316/)
-   Drug design, development and therapy · 2026 11 22 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-20. [Reversible Bilateral Dentate Nuclei and Right Parieto-Occipital Subcortical Involvement in an Infant With Severe Dehydration: Expanding the Spectrum of Acute Leukoencephalopathy With Restricted Diffusion (ALERD).](https://pubmed.ncbi.nlm.nih.gov/43105155/)
-   Clinical case reports · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-21. [Design, synthesis, and antiseizure evaluation of benzhydryl 5-arylfuran-2-carboxylates: GABA-A/SV2A targeting, EEG, and ADMET profiling.](https://pubmed.ncbi.nlm.nih.gov/43105137/)
-   RSC advances · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-22. [Environmental neurotoxicity in early life: nodding syndrome as a model of neurodevelopmental priming and neurodegenerative vulnerability.](https://pubmed.ncbi.nlm.nih.gov/43104996/)
-   Frontiers in neurology · 2026 11 13 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-23. [Early detection of drug-resistant epilepsy via multi-domain EEG fusion with prefrontal candidate biomarkers.](https://pubmed.ncbi.nlm.nih.gov/43104972/)
-   Frontiers in neurology · 2026 11 13 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-24. [Case Report: High-grade diffuse leptomeningeal glioneuronal tumor-MC2 in a 6-year-old child with diagnostic delay and short-term complete radiological response after CEV-based chemotherapy.](https://pubmed.ncbi.nlm.nih.gov/43104896/)
-   Frontiers in oncology · 2026 11 13 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-25. [Cardiovascular toxicity of neuro-oncologic therapies: toward a cardio-neuro-oncology framework for risk stratification, surveillance, and management.](https://pubmed.ncbi.nlm.nih.gov/43104569/)
-   Cardio-oncology (London, England) · 2026 11 12 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-26. [Spinal dehydroepiandrosterone sulfate induces convulsion-like behavior via NMDA receptor-mediated Ca2+ influx and sigma-1 receptor-mediated intracellular Ca2+ release.](https://pubmed.ncbi.nlm.nih.gov/43104521/)
-   Molecular brain · 2026 09 11 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-27. [Status epilepticus revealing neurosarcoidosis in a patient with remote post-traumatic epilepsy: a case report.](https://pubmed.ncbi.nlm.nih.gov/43104356/)
-   BMC neurology · 2026 09 07 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-28. [Quality, guideline concordance, and dangerous misinformation in pediatric febrile seizure videos on Chinese short-video platforms: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43104345/)
-   BMC pediatrics · 2026 09 05 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-29. [Continuous Prenatal-To-Postnatal Phenotypic Spectrum and Genotype-Phenotype Correlations in 15q13.3 Microdeletion/Microduplication Syndrome.](https://pubmed.ncbi.nlm.nih.gov/43104284/)
-   American journal of medical genetics. Part A · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-30. [CASPR2 Antibody-Associated Neurological Disorders: Clinical Spectrum and Outcomes From a Pooled Analysis.](https://pubmed.ncbi.nlm.nih.gov/43104241/)
-   Annals of clinical and translational neurology · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-31. [Clinical features and diagnostic patterns in autoimmune encephalitis compared with first-episode psychosis: A single-centre retrospective study.](https://pubmed.ncbi.nlm.nih.gov/43103997/)
-   Australasian psychiatry : bulletin of Royal Australian and New Zealand College of Psychiatrists · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-32. [Pallister-Hall Syndrome among Pediatric Patients with Hypothalamic Hamartoma: Neuroimaging Features and Cochlear Manifestations.](https://pubmed.ncbi.nlm.nih.gov/43103842/)
-   AJNR. American journal of neuroradiology · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-33. [Nonconvulsive status epilepticus: Is coma the phenotype that matters?](https://pubmed.ncbi.nlm.nih.gov/43103802/)
-   Seizure · 2026 11 27 · 来信
+7. [Fenfluramine for the acute treatment of nonconvulsive status epilepticus in a young adult with Lennox-Gastaut syndrome.](https://pubmed.ncbi.nlm.nih.gov/43138685/)
+   Seizure · 2026 12 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜3区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-34. [BIS as a sentinel tool in refractory status epilepticus: Awakening or seizure?](https://pubmed.ncbi.nlm.nih.gov/43103705/)
-   Revista espanola de anestesiologia y reanimacion · 2026 11 27 · 期刊论文（研究设计待核对）
+8. [Submacular Abscess Heralding Disseminated Nocardiosis Diagnosed by Plasma Metagenomic Sequencing.](https://pubmed.ncbi.nlm.nih.gov/43138511/)
+   Retinal cases & brief reports · 2026 12 04 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫、视觉与上丘
 
-35. [What matters most in CDG? Proxy-reported patient preference information for future trial endpoint development.](https://pubmed.ncbi.nlm.nih.gov/43103231/)
-   Molecular genetics and metabolism · 2026 11 21 · 期刊论文（研究设计待核对）
+9. [Influenza B-Associated Tic-Like Movements Mimicking Seizures in Children.](https://pubmed.ncbi.nlm.nih.gov/43138479/)
+   Pediatric annals · 2026 12 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-36. [A lysosome-targeted NIR fluorescent probe with pKa regulation of the dye and a large stokes shift for visualizing ONOO- in living cells and zebrafish.](https://pubmed.ncbi.nlm.nih.gov/43103046/)
-   Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy · 2026 11 19 · 期刊论文（研究设计待核对）
+10. [Clinico-Aetiological Profile of Drug-Refractory Epilepsy in Children and Identification of Risk Factors for Genetic Aetiology.](https://pubmed.ncbi.nlm.nih.gov/43137911/)
+   Indian journal of pediatrics · 2026 12 04 · 来信
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-37. [Structural and functional modulation of GluA1 AMPA receptor by type I TARP γ4 and type II TARP γ7.](https://pubmed.ncbi.nlm.nih.gov/43102933/)
-   Science advances · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜综合性期刊｜1区
-   JCR分区：2026发布版（2025数据）｜MULTIDISCIPLINARY SCIENCES：Q1
-
-38. [Pharmacotherapeutic considerations in pediatric Dravet syndrome: from symptomatic treatment toward disease modification.](https://pubmed.ncbi.nlm.nih.gov/43102814/)
-   Expert opinion on pharmacotherapy · 2026 11 27 · 综述
+11. [Beyond the obvious: MRI pitfalls, tips, and technical tricks to unmask subtle epileptogenic lesions.](https://pubmed.ncbi.nlm.nih.gov/43137833/)
+   Insights into imaging · 2026 12 04 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-39. [p110α-Related PI3K-AKT1 Signaling Contributes to Ciprofol-Mediated Attenuation of KA-Induced Behavioral Seizure Severity in Male Mice.](https://pubmed.ncbi.nlm.nih.gov/43102737/)
-   Neurochemical research · 2026 11 27 · 期刊论文（研究设计待核对）
+12. [Cortical-component FLAIR suppression sign (CFSS): A reliable imaging biomarker for dysembryoplastic neuroepithelial tumors.](https://pubmed.ncbi.nlm.nih.gov/43137745/)
+   Neuroradiology · 2026 12 04 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-40. [Gas7 Knockdown Attenuates PTZ-Induced Epileptogenesis and Abnormal Dendritic Spine Remodeling in Hippocampal CA1 Neurons.](https://pubmed.ncbi.nlm.nih.gov/43102735/)
-   Neurochemical research · 2026 11 27 · 期刊论文（研究设计待核对）
+13. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43137678/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+14. [Mutant isocitrate dehydrogenase function along the disease trajectory of diffuse gliomas.](https://pubmed.ncbi.nlm.nih.gov/43137543/)
+   Neuro-oncology · 2026 12 04 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；ONCOLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+15. [Takotsubo Syndrome After Unwitnessed Loss of Consciousness: Beyond Syncope.](https://pubmed.ncbi.nlm.nih.gov/43137533/)
+   JACC. Case reports · 2026 12 03 · 病例报告
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-41. [Adverse Drug Reaction Requiring Transfer of Psychiatric Inpatients to a General Hospital: The IATROPSY Study.](https://pubmed.ncbi.nlm.nih.gov/43102539/)
-   Drug safety · 2026 11 27 · 期刊论文（研究设计待核对）
+16. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43137239/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+17. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43137184/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+18. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43137167/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+19. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43137123/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+20. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43137087/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+21. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43136953/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫、视觉与上丘
+
+22. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43136946/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+23. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43136898/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+24. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43136726/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫、视觉与上丘
+
+25. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43136337/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+26. [Abstract Supplement: Basic Science and Pathogenesis.](https://pubmed.ncbi.nlm.nih.gov/43136332/)
+   Alzheimer's & dementia : the journal of the Alzheimer's Association · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫、视觉与上丘
+
+27. [The cognitive profile of gabapentin: A GRADE-assessed systematic review with narrative synthesis.](https://pubmed.ncbi.nlm.nih.gov/43135982/)
+   Journal of psychopharmacology (Oxford, England) · 2026 12 04 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-42. [A Multi-Electrode Array and Immunofluorescence Workflow to Characterize Impacts of HHV-6 Infection in Differentiated Induced Pluripotent Stem Cells.](https://pubmed.ncbi.nlm.nih.gov/43102329/)
-   Journal of visualized experiments : JoVE · 2026 11 20 · 期刊论文（研究设计待核对）
+28. [Fatal neonatal-onset isolated sulfite oxidase deficiency associated with a homozygous SUOX frameshift variant: a case report.](https://pubmed.ncbi.nlm.nih.gov/43135923/)
+   Translational pediatrics · 2026 10 27 · 病例报告
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-43. [TRMT10A-Related Syndrome in Two Siblings Presenting with Diabetes, Microcephaly and Ovarian Insufficiency.](https://pubmed.ncbi.nlm.nih.gov/43102318/)
-   Journal of clinical research in pediatric endocrinology · 2026 11 27 · 期刊论文（研究设计待核对）
+29. [Short-term and long-term efficacy and safety of clobazam in pediatric refractory epilepsy: a real-world study.](https://pubmed.ncbi.nlm.nih.gov/43135918/)
+   Translational pediatrics · 2026 10 27 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-44. [Peri-Ictal Imaging Abnormalities in Status Epilepticus: A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43102261/)
-   European journal of neurology · 2026 Dec · Meta分析
+30. [Low serum cholesterol and core symptom severity in children with autism spectrum disorder: a cross-sectional study of statistical indirect associations involving brain-derived neurotrophic factor and oxytocin.](https://pubmed.ncbi.nlm.nih.gov/43135897/)
+   Translational pediatrics · 2026 10 28 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-45. [Urgent Pediatric Seizure Code: Results and limitations after its 1st year of implementation.](https://pubmed.ncbi.nlm.nih.gov/43102174/)
-   Emergencias : revista de la Sociedad Espanola de Medicina de Emergencias · 2026 Dec · 期刊论文（研究设计待核对）
+31. [Non-invasive prediction of conduction velocities in the human brain from MRI-derived microstructure features at 7 Tesla.](https://pubmed.ncbi.nlm.nih.gov/43135840/)
+   Imaging neuroscience (Cambridge, Mass.) · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-46. [High-Pathogenicity Avian Influenza H5N1 in a Patagonian Seabird Community: Clinical Signs, Pathology, Spatiotemporal Dynamics, and Population-Level Impacts.](https://pubmed.ncbi.nlm.nih.gov/43101952/)
-   Transboundary and emerging diseases · 2026 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-47. [Automated Interictal Epileptiform Discharge Detector Scores in Serial EEG: Record-Level Concordance Did Not Extend to Within-Participant Change.](https://pubmed.ncbi.nlm.nih.gov/43101949/)
-   Clinical EEG and neuroscience · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-48. [Predicting Seizure Recurrence After Withdrawal of Antiseizure Medications Through Electroencephalogram Connectivity Analysis: A Proof-of-Concept Study.](https://pubmed.ncbi.nlm.nih.gov/43101948/)
-   Clinical EEG and neuroscience · 2026 11 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-49. [Epilepsy Trends and Future Projections in the Gulf Cooperation Council Region, 1990-2023.](https://pubmed.ncbi.nlm.nih.gov/43101853/)
-   Avicenna journal of medicine · 2026 11 18 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-50. [Case Report: Clinical applications of extended-duration remote ambulatory EEG monitoring: lessons from real-world cases.](https://pubmed.ncbi.nlm.nih.gov/43101154/)
-   Frontiers in neuroscience · 2026 11 12 · 病例报告
+32. [Editorial: Self-limited focal childhood epilepsies.](https://pubmed.ncbi.nlm.nih.gov/43135762/)
+   Frontiers in neurology · 2026 11 19 · 述评/社论
    中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q2
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-51. [Pilomyxoid Astrocytoma Presenting as Fetal Ventriculomegaly and Obstructive Hydrocephalus in a Newborn: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43101060/)
-   Cureus · 2026 10 26 · 病例报告
+33. [Clinical and Genetic Insights of Developmental and Epileptic Encephalopathies With Intellectual Disability in Three Pakistani Families.](https://pubmed.ncbi.nlm.nih.gov/43135548/)
+   Human mutation · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+34. [Development and external validation of a clinical prediction model using routine clinical indicators for imaging-defined intracranial complications in term infants with bacterial meningitis.](https://pubmed.ncbi.nlm.nih.gov/43135488/)
+   Translational pediatrics · 2026 10 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫、视觉与上丘
+
+35. [Central nervous system involvement in pediatric immunoglobulin A vasculitis: a case report of seizure as an initial presentation and systematic literature review.](https://pubmed.ncbi.nlm.nih.gov/43135478/)
+   Translational pediatrics · 2026 10 29 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+36. [Seizure Control, Tolerability, and Direct Drug Cost of Lamotrigine Versus Carbamazepine in Adults With Focal Epilepsy in a Randomized Open-Label Trial in Bangladesh.](https://pubmed.ncbi.nlm.nih.gov/43135407/)
+   Cureus · 2026 11 03 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜4区
    JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-52. [Case Report: Pediatric B-cell acute lymphoblastic leukemia presenting with recurrent seizures and persistent peripheral blood blast negativity.](https://pubmed.ncbi.nlm.nih.gov/43100902/)
-   Frontiers in pediatrics · 2026 11 12 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-53. [Cask dysfunction in inhibitory neurons reveals distinct synaptic and epileptic phenotypes in mouse models of CASK -related disorder.](https://pubmed.ncbi.nlm.nih.gov/43100544/)
-   bioRxiv : the preprint server for biology · 2026 11 18 · 期刊论文（研究设计待核对）
-   中科院分区：不适用（预印本）
-   JCR分区：不适用（预印本）
-
-54. [Single-cell study of the FCG rat model and cross-species comparison reveal stronger gene regulation by sex chromosome complement in the medial septum.](https://pubmed.ncbi.nlm.nih.gov/43100467/)
-   bioRxiv : the preprint server for biology · 2026 11 20 · 期刊论文（研究设计待核对）
-   中科院分区：不适用（预印本）
-   JCR分区：不适用（预印本）
-
-55. [Chronic evoked seizures differentially worsen cognitive function and long-term neuropsychiatric comorbidities in Alzheimer's disease-related genotypes.](https://pubmed.ncbi.nlm.nih.gov/43100444/)
-   bioRxiv : the preprint server for biology · 2026 11 22 · 期刊论文（研究设计待核对）
-   中科院分区：不适用（预印本）
-   JCR分区：不适用（预印本）
-
-56. [Normative Modeling of Structural and Diffusion MRI for Epilepsy Diagnosis and Classification.](https://pubmed.ncbi.nlm.nih.gov/43100435/)
-   medRxiv : the preprint server for health sciences · 2026 11 17 · 期刊论文（研究设计待核对）
-   中科院分区：不适用（预印本）
-   JCR分区：不适用（预印本）
-
-57. [Elucidating the Sodium Channel-Targeting Anti-Seizure Medication Interactome: A Drug-Target Pathway Analysis.](https://pubmed.ncbi.nlm.nih.gov/43100397/)
-   bioRxiv : the preprint server for biology · 2026 11 17 · 期刊论文（研究设计待核对）
-   中科院分区：不适用（预印本）
-   JCR分区：不适用（预印本）
-
-58. [Endothelial VCAM1 links oncogenic KRAS signaling to myeloid inflammation and hemorrhagic instability in brain arteriovenous malformations.](https://pubmed.ncbi.nlm.nih.gov/43100364/)
-   bioRxiv : the preprint server for biology · 2026 11 17 · 期刊论文（研究设计待核对）
-   中科院分区：不适用（预印本）
-   JCR分区：不适用（预印本）
-
-59. [TEV Induced Cleavage of Nuclei Tagged in Specific Cell Types (TIC-TaC) reveals histone profiles of activated neurons.](https://pubmed.ncbi.nlm.nih.gov/43100338/)
-   bioRxiv : the preprint server for biology · 2026 11 16 · 期刊论文（研究设计待核对）
-   中科院分区：不适用（预印本）
-   JCR分区：不适用（预印本）
-
-60. [Integrating diagnosis, classification, and multimodal management in epilepsy care.](https://pubmed.ncbi.nlm.nih.gov/43100091/)
-   Folia neuropathologica · 2026 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-61. [Terminology in "epilepsy surgery".](https://pubmed.ncbi.nlm.nih.gov/43100068/)
-   Epilepsia · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-62. [Allosteric modulation of GluN2B-containing glutamate receptors reduces seizures in autoimmune encephalitis.](https://pubmed.ncbi.nlm.nih.gov/43099988/)
-   Epilepsia · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-63. [Neonatal jitteriness: Navigating the diagnostic challenge of paroxysmal motor events.](https://pubmed.ncbi.nlm.nih.gov/43099979/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 26 · 病例报告
+37. [Craniotomy for Hemorrhagic Cerebral Metastatic Choriocarcinoma: A Case Report and Literature Review.](https://pubmed.ncbi.nlm.nih.gov/43135362/)
+   Cureus · 2026 11 03 · 病例报告
    中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
+   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-64. [Response to Ipek on seizure freedom and mortality.](https://pubmed.ncbi.nlm.nih.gov/43099962/)
-   Epilepsia · 2026 11 26 · 期刊论文（研究设计待核对）
+38. [Prenatal-Onset Seizures, Multimodal Treatment Response, and Precision Therapy Considerations in KCNT1 p.Arg474His Epilepsy of Infancy With Migrating Focal Seizures: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43135334/)
+   Cureus · 2026 11 03 · 病例报告
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+39. [Percutaneous Coronary Intervention of an Anomalous Left Main Coronary Artery Arising From the Right Coronary Sinus: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43134973/)
+   Case reports in cardiology · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+40. [Tribological performance of geosilica nanofiller dental resin composites in natural saliva: the role of surface functionalization.](https://pubmed.ncbi.nlm.nih.gov/43134825/)
+   RSC advances · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+41. [Multimodal imaging links iron, microglial dysfunction and lipid peroxidation in ALSP white matter.](https://pubmed.ncbi.nlm.nih.gov/43134798/)
+   Research square · 2026 11 25 · 期刊论文（研究设计待核对）
+   中科院分区：不适用（预印本）
+   JCR分区：不适用（预印本）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+42. [Interrater agreement of seizure onset and spread in scalp EEG.](https://pubmed.ncbi.nlm.nih.gov/43134696/)
+   medRxiv : the preprint server for health sciences · 2026 11 23 · 期刊论文（研究设计待核对）
+   中科院分区：不适用（预印本）
+   JCR分区：不适用（预印本）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+43. [Decoding brain disorders: the evolution and application of multiphoton calcium imaging in systems neuroscience.](https://pubmed.ncbi.nlm.nih.gov/43134669/)
+   3 Biotech · 2026 12 02 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+44. [Hypothesis-Driven Thalamic Stereo-EEG Informs Surgical Therapy for Drug-Resistant Epilepsy: Outcomes in 117 Consecutive Patients.](https://pubmed.ncbi.nlm.nih.gov/43134662/)
+   medRxiv : the preprint server for health sciences · 2026 11 24 · 期刊论文（研究设计待核对）
+   中科院分区：不适用（预印本）
+   JCR分区：不适用（预印本）
+   研究取向（自动）：待判定
+   主题标签：癫痫、闭环神经调控
+
+45. [Developmental domain shifts in epileptiform discharges: multidomain EEG differences between neonates and adults.](https://pubmed.ncbi.nlm.nih.gov/43134579/)
+   Frontiers in neuroscience · 2026 11 19 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q2
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+46. [The clinical outcome of combined superficial temporal artery-anterior cerebral artery and superficial temporal artery-middle cerebral artery bypass in adult moyamoya disease: a 15-patient pilot cohort study.](https://pubmed.ncbi.nlm.nih.gov/43134459/)
+   Frontiers in neurology · 2026 11 19 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+47. [Evidence supporting resting-state power spectrum exponent as a non-invasive measure of neural-circuit excitation:inhibition balance in children with and without autism.](https://pubmed.ncbi.nlm.nih.gov/43134360/)
+   bioRxiv : the preprint server for biology · 2026 11 24 · 期刊论文（研究设计待核对）
+   中科院分区：不适用（预印本）
+   JCR分区：不适用（预印本）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+48. [From Hyperexcitability to Innate Immunity: cGAS-STING as a Candidate Checkpoint in Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43134132/)
+   Journal of neurochemistry · 2026 Dec · 述评/社论
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+49. [Genotypic and Phenotypic Spectrum of 39 Individuals With ASXL-Related Disorders From the Indian Subcontinent.](https://pubmed.ncbi.nlm.nih.gov/43133714/)
+   American journal of medical genetics. Part A · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+50. [Adverse drug reactions to medications used to treat attention-deficit/hyperactivity disorder in children and adolescents: a complementary analysis of three real-world data sources.](https://pubmed.ncbi.nlm.nih.gov/43133512/)
+   Child and adolescent psychiatry and mental health · 2026 11 17 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+51. [Phenylurea Analogs as AMPA Receptor Modulators: Design, Synthesis, Molecular Dynamics Simulations, and In Vivo Biological Evaluation.](https://pubmed.ncbi.nlm.nih.gov/43133111/)
+   Current organic synthesis · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+52. [Neuroprotection without hypothermia: a clinical framework for the late preterm infant with encephalopathy.](https://pubmed.ncbi.nlm.nih.gov/43132873/)
+   Pediatric research · 2026 12 03 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+53. [Correlation between plasma cytokine levels and therapeutic efficacy of adrenocorticotropic hormone (ACTH) in infantile epileptic spasms syndrome.](https://pubmed.ncbi.nlm.nih.gov/43132872/)
+   Pediatric research · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+54. [Clozapine management in a patient with concurrent schizoaffective disorder, bipolar type and Brugada pattern, type 1.](https://pubmed.ncbi.nlm.nih.gov/43132744/)
+   BJPsych open · 2026 12 04 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+55. [Nonketotic Hyperglycinemia in a Term Newborn.](https://pubmed.ncbi.nlm.nih.gov/43132441/)
+   Neonatal network : NN · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+56. [Exposure to Leachate From Cigarette Butts Alters the Behavior and Delays Regeneration of the Brown Planarian, Girardia tigrina (Girard, 1850).](https://pubmed.ncbi.nlm.nih.gov/43132432/)
+   Environmental toxicology · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+57. [Postpartum Magnesium Sulfate for Preeclampsia: Time to Reconsider.](https://pubmed.ncbi.nlm.nih.gov/43132392/)
+   American journal of obstetrics & gynecology MFM · 2026 12 03 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+58. [Altered GABAergic neurotransmission and GABA homeostasis, and 4-phenylbutyrate rescue in SLC6A1-related encephalopathy.](https://pubmed.ncbi.nlm.nih.gov/43132334/)
+   Experimental neurology · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+59. [Incidence and Characteristics of Early Postoperative Seizures After Supratentorial Meningioma Resection: A 3-Year Single-Center Experience From Iran.](https://pubmed.ncbi.nlm.nih.gov/43132235/)
+   World neurosurgery · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3；SURGERY：Q2
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+60. [GluN2B-containing NMDA receptor modulates epileptiform activity and synaptic plasticity in the neocortex.](https://pubmed.ncbi.nlm.nih.gov/43132228/)
+   Neuroscience · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+61. [Decoding the molecular mechanisms of temporal lobe epilepsy through cortical similarity networks and transcriptomics.](https://pubmed.ncbi.nlm.nih.gov/43132168/)
+   Progress in neuro-psychopharmacology & biological psychiatry · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫、视觉与上丘
+
+62. [Brain region-specific microstructural and axonal domain alterations in the Kv1.1 deficiency mouse model of sudden unexpected death in epilepsy (SUDEP).](https://pubmed.ncbi.nlm.nih.gov/43132138/)
+   Neurobiology of disease · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+63. [AI-Assisted HPO-Based Phenotyping for Molecular Diagnosis in Genetic Epilepsies: Current Evidence and Clinical Perspectives.](https://pubmed.ncbi.nlm.nih.gov/43132119/)
+   Clinical genetics · 2026 12 03 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+64. [Autism.](https://pubmed.ncbi.nlm.nih.gov/43132084/)
+   Lancet (London, England) · 2026 12 03 · 综述
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜MEDICINE, GENERAL & INTERNAL：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+65. [Genotype-phenotype correlations in GABRA3-related neurodevelopmental disorders: a novel TM2 domain variant and pooled analysis of 54 individuals.](https://pubmed.ncbi.nlm.nih.gov/43131849/)
+   Seizure · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+66. [Rational selection of preclinical models for drug-resistant epilepsy in the era of translational neuroscience.](https://pubmed.ncbi.nlm.nih.gov/43131602/)
+   Epilepsy & behavior : E&B · 2026 12 03 · 综述
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+67. [Corpus Callosum Atrophy in Patients with Calcified Neurocysticercosis: A Cross-Sectional Examination of Risk Factors.](https://pubmed.ncbi.nlm.nih.gov/43131570/)
+   The American journal of tropical medicine and hygiene · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+68. [Association of Multimarker Cerebral Small Vessel Disease Score With Antiseizure Medication Resistance in Patients With Late-Onset Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43131455/)
+   Neurology · 2026 12 03 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-65. [Seizure freedom and mortality: Accounting for a time-dependent exposure.](https://pubmed.ncbi.nlm.nih.gov/43099955/)
-   Epilepsia · 2026 11 26 · 期刊论文（研究设计待核对）
+69. [Protocol for in vitro extracellular recordings of vagal nodose ganglia activity using suction electrodes in neonatal rodents.](https://pubmed.ncbi.nlm.nih.gov/43131119/)
+   STAR protocols · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+70. [Burden of Epilepsy in China From 1990 to 2023: A Trend Analysis and Prediction Study Based on Data From the GBD 2023 Database.](https://pubmed.ncbi.nlm.nih.gov/43131109/)
+   Neuroepidemiology · 2026 11 29 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+71. [Thalamic stereoelectroencephalography versus deep brain stimulation: Safety, contact-to-target proximity, and thalamocortical connectivity.](https://pubmed.ncbi.nlm.nih.gov/43131026/)
+   Epilepsia · 2026 12 03 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-66. [Accepted at School and Work, but Rarely in Marriage: Public Attitudes Toward People With Epilepsy Among Adults in Oman.](https://pubmed.ncbi.nlm.nih.gov/43099912/)
+72. [Multimodal excitation-inhibition dynamics across whole-brain and local scales in drug-resistant epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43131023/)
+   Epilepsia · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+73. [The epilepsy treatment gap in Latin America: Anti-seizure medication access, health-system barriers, and opportunities for action.](https://pubmed.ncbi.nlm.nih.gov/43130992/)
+   Epilepsia · 2026 12 03 · 综述
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+74. [Evaluation of the Observer-Reported Communication Ability (ORCA) Measure for Males With MECP2 Duplication Syndrome.](https://pubmed.ncbi.nlm.nih.gov/43130939/)
+   Journal of autism and developmental disorders · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+75. [Angiotensin Signaling in Astrocytes: Mechanisms, Disease Relevance, and Therapeutic Potential.](https://pubmed.ncbi.nlm.nih.gov/43130918/)
+   Neurochemical research · 2026 12 03 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+76. [Scoping Review of Paediatric Population Pharmacokinetic Models of Midazolam.](https://pubmed.ncbi.nlm.nih.gov/43130889/)
+   Clinical pharmacokinetics · 2026 12 03 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+77. [Adjunctive middle meningeal artery embolization with surgical evacuation for chronic or nonacute subdural hematoma: a systematic review, meta-analysis, and trial sequential analysis.](https://pubmed.ncbi.nlm.nih.gov/43130876/)
+   Neurosurgical review · 2026 12 03 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+78. [Saracatinib Promotes Oligodendrocyte Precursor Cell Maturation and Attenuates Epileptic Seizures Through Cenpe Downregulation and Cell Cycle Exit.](https://pubmed.ncbi.nlm.nih.gov/43130847/)
+   Neurochemical research · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+79. [STXBP1 ENGAGE: Lived experiences of families with STXBP1-related disorders.](https://pubmed.ncbi.nlm.nih.gov/43130604/)
+   Epilepsia open · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+80. [Corpus callosotomy in a heterogeneous epilepsy spectrum: Seizure reduction, language preservation, persistent disconnection-related morbidity, and exploratory findings on near-complete disconnection.](https://pubmed.ncbi.nlm.nih.gov/43130494/)
+   Epilepsia · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+81. [Measuring the frequency, intensity, and burden of antiseizure medication side effects: Validation of the FIBSER-Ep Scales.](https://pubmed.ncbi.nlm.nih.gov/43130412/)
+   Epilepsia · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+82. [Tailored Surgical Approach for Moyamoya in Very Young Children: A Single-Center Retrospective Analysis and Algorithm Proposal.](https://pubmed.ncbi.nlm.nih.gov/43130391/)
+   Pediatric neurosurgery · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+83. [Drosophila glutathione S-transferase S1, a putative ortholog of vertebrate hematopoietic prostaglandin D synthase, exacerbates phenotypes of the gain-of-function voltage-gated sodium channel mutant paraShu through a hemocyte-mediated mechanism.](https://pubmed.ncbi.nlm.nih.gov/43130175/)
+   Journal of neurogenetics · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+84. [Dilemma of Misdiagnosis and Strategies for Accurate Diagnosis of Neurobrucellosis in Nonendemic Areas: A Case Series.](https://pubmed.ncbi.nlm.nih.gov/43129810/)
+   The Canadian journal of infectious diseases & medical microbiology = Journal canadien des maladies infectieuses et de la microbiologie medicale · 2026 11 29 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+85. [Eye tracking in epilepsy: neurobiological rationale, clinical applications, and a translational research agenda.](https://pubmed.ncbi.nlm.nih.gov/43129708/)
+   Frontiers in human neuroscience · 2026 11 18 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫、视觉与上丘
+
+86. [Pregnancy- and perinatal-related adverse-event reporting patterns of antiseizure medications: FAERS screening with JADER and clinical evidence.](https://pubmed.ncbi.nlm.nih.gov/43128781/)
+   Frontiers in pharmacology · 2026 11 18 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜PHARMACOLOGY & PHARMACY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+87. [Bridging genotype and clinical phenotype: a multi-evidence framework for KCNMA1 variant interpretation.](https://pubmed.ncbi.nlm.nih.gov/43128670/)
+   Frontiers in pharmacology · 2026 11 18 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜PHARMACOLOGY & PHARMACY：Q1
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+88. [Single-nuclei mapping of immune and glial diversity in pediatric neuroinflammatory diseases: primary central nervous system vasculitis and Rasmussen encephalitis.](https://pubmed.ncbi.nlm.nih.gov/43128649/)
+   Frontiers in neurology · 2026 11 18 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+89. [Neuro-ophthalmic manifestations of autoimmune encephalitis: a systematic review with phenotype-based clinical synthesis.](https://pubmed.ncbi.nlm.nih.gov/43128595/)
+   Frontiers in ophthalmology · 2026 11 18 · 系统综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫、视觉与上丘
+
+90. [Universal susceptibility-weighted imaging microhemorrhages in pathology-proven pediatric small-vessel primary CNS vasculitis: a Chinese cohort.](https://pubmed.ncbi.nlm.nih.gov/43128553/)
+   Frontiers in immunology · 2026 11 18 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+91. [Biallelic intragenic tandem duplication of PIGN in multiple congenital anomalies-hypotonia-seizures syndrome 1.](https://pubmed.ncbi.nlm.nih.gov/43128521/)
+   Frontiers in pediatrics · 2026 11 18 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+92. [First Antiseizure Medication Choice in Older Adults With Seizures: A Population-Based Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43127896/)
    Brain and behavior · 2026 Dec · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-67. [The utility of additional electrodes during stereo-electroencephalography for pediatric epilepsy surgery.](https://pubmed.ncbi.nlm.nih.gov/43099851/)
-   Epilepsia open · 2026 11 26 · 期刊论文（研究设计待核对）
+93. [Service capacity and regional equity of CAAE-accredited epilepsy care in China during 2019-2024: a national retrospective longitudinal study.](https://pubmed.ncbi.nlm.nih.gov/43127567/)
+   Acta epileptologica · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+94. [Neuropsychiatric complications of clinically mild lassa fever with low viraemia: a case report from a global hotspot in Owo, Ondo State, Nigeria.](https://pubmed.ncbi.nlm.nih.gov/43127345/)
+   BMC infectious diseases · 2026 09 12 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+95. [Extraventricular neurocytomas stratified by tumor location and histological subtype: clinical features, radiology, pathology, and prognosis.](https://pubmed.ncbi.nlm.nih.gov/43127331/)
+   BMC neurology · 2026 09 14 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫、视觉与上丘
+
+96. [\[Simulation of the Optimal Vial Standard for Fosphenytoin Preparations\].](https://pubmed.ncbi.nlm.nih.gov/43127225/)
+   Yakugaku zasshi : Journal of the Pharmaceutical Society of Japan · 2026 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：
+
+97. [\[Roles of Astrocytic Inward-Rectifying Potassium (Kir) 4.1 Channels in Neuropsychiatric Disease Development and Future Drug Discovery\].](https://pubmed.ncbi.nlm.nih.gov/43127220/)
+   Yakugaku zasshi : Journal of the Pharmaceutical Society of Japan · 2026 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+98. [Epilepsy in Elite Sport: Clinical Challenges, Risk Factors, and Safe Participation.](https://pubmed.ncbi.nlm.nih.gov/43127164/)
+   Sports medicine - open · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+99. [Corrigendum to "Generalized and focal epilepsy and pregnancy, delivery and neonatal outcomes: a retrospective cohort study" \[Epilepsy Behav. 171 (2025) 110640\].](https://pubmed.ncbi.nlm.nih.gov/43126730/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-68. [Reduced spike adaptation in RHEB/mTORC1-hyperactive excitatory neurons influences network hyperactivity.](https://pubmed.ncbi.nlm.nih.gov/43099775/)
-   The Journal of physiology · 2026 11 26 · 期刊论文（研究设计待核对）
+100. [\[A case of infantile spasms caused by SLC2A1 gene defect combined with 16p13.11 microdeletion\].](https://pubmed.ncbi.nlm.nih.gov/43126599/)
+   Zhonghua er ke za zhi = Chinese journal of pediatrics · 2026 Dec 02 · 病例报告
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：
 
-69. [Development, expert consensus, and pilot feasibility of a school-integrated telehealth model for childhood epilepsy care in India.](https://pubmed.ncbi.nlm.nih.gov/43099769/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 26 · 期刊论文（研究设计待核对）
+101. [Targeting HCN channels for antiepileptic therapy: From pathophysiology to selective pharmacological modulation.](https://pubmed.ncbi.nlm.nih.gov/43126412/)
+   Neuropharmacology · 2026 12 02 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+102. [Comparative evaluation of relative entropy variants and event-based markers for seizure onset zone localization.](https://pubmed.ncbi.nlm.nih.gov/43126278/)
+   Journal of neuroscience methods · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
+   JCR分区：2026发布版（2025数据）｜BIOCHEMICAL RESEARCH METHODS：Q3；NEUROSCIENCES：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-70. [Knowledge translation and evidence use in medicinal cannabis policy: An evidence brief on regulation, effectiveness, safety and stakeholder support in Colombia.](https://pubmed.ncbi.nlm.nih.gov/43099552/)
-   Health research policy and systems · 2026 09 07 · 期刊论文（研究设计待核对）
+103. ["Consultation-Liaison Case Conference: 'Temp'orarily Missed: Psychosis, Catatonia, and Epilepsy".](https://pubmed.ncbi.nlm.nih.gov/43126247/)
+   Journal of the Academy of Consultation-Liaison Psychiatry · 2026 12 02 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-71. [Police drug seizures without arrest before and during a decriminalization pilot in Vancouver, Canada: a longitudinal analysis.](https://pubmed.ncbi.nlm.nih.gov/43099481/)
-   BMC public health · 2026 09 05 · 期刊论文（研究设计待核对）
+104. [Recorded neurological comorbidities in older adults with schizophrenia: a cross-sectional analysis of German primary-care data.](https://pubmed.ncbi.nlm.nih.gov/43126083/)
+   Journal of psychiatric research · 2026 12 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-72. [Adjunctive transcranial direct current stimulation in super-refractory status epilepticus: a prospective case series.](https://pubmed.ncbi.nlm.nih.gov/43099454/)
-   BMC neurology · 2026 09 05 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-73. [Meteorological factors and daily afebrile seizure counts in children: a time-series analysis.](https://pubmed.ncbi.nlm.nih.gov/43099448/)
-   BMC pediatrics · 2026 09 05 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-74. [Six-month changes in immunological biomarkers during levetiracetam monotherapy in children with epilepsy: a prospective observational cohort study.](https://pubmed.ncbi.nlm.nih.gov/43099416/)
-   BMC neurology · 2026 09 05 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-75. [Out of hospital cardiac arrest following low voltage electrical injury with complete neurological recovery.](https://pubmed.ncbi.nlm.nih.gov/43099305/)
-   International journal of emergency medicine · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-76. [Distributed atrophy patterns link seizures, corticosteroids, and cognition in adults with primary brain tumors.](https://pubmed.ncbi.nlm.nih.gov/43099261/)
-   Journal of neuro-oncology · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-77. [Peripheral Neuroinflammatory MicroRNA Signatures and Altered Correlation Networks Associated with Pharmacoresistance in Temporal Lobe Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43099186/)
-   Cellular and molecular neurobiology · 2026 09 05 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-78. [Arginase deficiency and other inherited urea cycle disorders.](https://pubmed.ncbi.nlm.nih.gov/43098622/)
-   Methods in enzymology · 2026 10 14 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-79. [Cognition in 6-17-year-olds with Generalized and Focal Pharmaco-responsive Non-structural Epilepsies and its Correlates on Diffusion Tensor Imaging and Quantitative EEG: A Comparative Observational Study.](https://pubmed.ncbi.nlm.nih.gov/43098514/)
-   Neuropediatrics · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-80. [Salmonella enterica calvarial osteomyelitis with pachymeningeal involvement during everolimus therapy: A case report.](https://pubmed.ncbi.nlm.nih.gov/43098480/)
-   Journal of infection and chemotherapy : official journal of the Japan Society of Chemotherapy · 2026 11 26 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-81. [Loss of P2Y6 receptor signaling reduces hyperexcitable feature manifestation in a model of temporal lobe epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43098438/)
-   Neurobiology of disease · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-82. [Diverse biophysical defects converge on a gain-of-function mechanism in five SCN8A missense variants, including two de novo variants in early-onset epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43098341/)
-   Neuroscience · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-83. [Primary diffuse meningeal melanomatosis in a dog: Histopathological and immunohistochemical findings.](https://pubmed.ncbi.nlm.nih.gov/43098139/)
-   Australian veterinary journal · 2026 11 26 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-84. [Structural deficits, not surgical ones: organizational barriers and a five-stage implementation framework for multidisciplinary epilepsy committees in intermediate-resource centers.](https://pubmed.ncbi.nlm.nih.gov/43098097/)
-   Seizure · 2026 11 05 · 综述
+105. [Multimetric Electrographic Seizure Models and Neurologic Outcomes in Neonatal Hypoxic-Ischemic Encephalopathy.](https://pubmed.ncbi.nlm.nih.gov/43126070/)
+   Seizure · 2026 11 27 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜3区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-85. [Seizure-associated injuries in the United States, 2015 to 2025: a national electronic injury surveillance system analysis.](https://pubmed.ncbi.nlm.nih.gov/43098096/)
-   Seizure · 2026 11 09 · 期刊论文（研究设计待核对）
+106. [Social support of children and adolescents with epilepsy and their caregivers: A systematic review.](https://pubmed.ncbi.nlm.nih.gov/43125992/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 综述
    中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-86. [Somatic mosaicism in mTORopathies: recent advances.](https://pubmed.ncbi.nlm.nih.gov/43097799/)
-   Current opinion in genetics & development · 2026 11 26 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-87. [Clinical Characteristics of Pediatric Infection-Triggered Encephalopathy Syndrome With Bilateral Claustrum Lesions.](https://pubmed.ncbi.nlm.nih.gov/43097798/)
-   Pediatric neurology · 2026 11 06 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-88. [Design, synthesis and biological evaluation of novel indole-benzamide/sulfonamide hybrids as dual-acting agents for epilepsy-depression comorbidity.](https://pubmed.ncbi.nlm.nih.gov/43097770/)
-   European journal of medicinal chemistry · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-89. [The Relationship Between Epilepsy and Neurocysticercosis: Evidence and Myths.](https://pubmed.ncbi.nlm.nih.gov/43097425/)
-   Neuroepidemiology · 2026 09 29 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-90. [Seizure freedom after temporal resection in KRAS-associated nevus sebaceous syndrome.](https://pubmed.ncbi.nlm.nih.gov/43097403/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 26 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-91. [Artificial intelligence in epilepsy fellowship training: Aligning emerging technologies with ACGME competency-based education.](https://pubmed.ncbi.nlm.nih.gov/43097398/)
-   Epilepsia open · 2026 11 26 · 期刊论文（研究设计待核对）
+107. [Lost in transition? Experiences of transition from paediatric to adult ketogenic diet services: a mixed-methods service evaluation.](https://pubmed.ncbi.nlm.nih.gov/43125991/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-92. [Penetrance of pathogenic epilepsy variants: Lower, not low.](https://pubmed.ncbi.nlm.nih.gov/43097395/)
-   Epilepsia · 2026 11 26 · 期刊论文（研究设计待核对）
+108. [Development and validation of the Japanese versions of the Epilepsy Anxiety Survey Instrument (EASI) and brief EASI (brEASI).](https://pubmed.ncbi.nlm.nih.gov/43125990/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+109. [Diagnostic reclassification after Long-Term Video-EEG Monitoring: Time to definitive diagnosis and antiseizure medication exposure in a 20-Year cohort.](https://pubmed.ncbi.nlm.nih.gov/43125989/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+110. [Hemisphere-Dependent amygdala behavior in hippocampal sclerosis and dual Lesions: A quantitative MRI study.](https://pubmed.ncbi.nlm.nih.gov/43125988/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+111. [Lower mortality in a French single-center large cohort of individuals with Dravet syndrome.](https://pubmed.ncbi.nlm.nih.gov/43125987/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+112. [Therapeutic drug monitoring in pregnancy: oxcarbazepine.](https://pubmed.ncbi.nlm.nih.gov/43125986/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+113. [Suicidal ideation during cenobamate initiation and titration: a case series from a tertiary epilepsy center.](https://pubmed.ncbi.nlm.nih.gov/43125985/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+114. [Demographic differences in the documentation of home rescue medication availability among children hospitalized for refractory convulsive status epilepticus.](https://pubmed.ncbi.nlm.nih.gov/43125984/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+115. [The impact of a modified Atkins diet on fatigue, mood, sleep and cognition in adults with epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43125983/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+116. [Workplace disclosure and employment experiences of people with epilepsy: a scoping review of stigma, accommodations, and psychosocial outcomes.](https://pubmed.ncbi.nlm.nih.gov/43125982/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 综述
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+117. [Menopause-linked acceleration of age-dependent mortality after status epilepticus: a multicenter cohort study.](https://pubmed.ncbi.nlm.nih.gov/43125981/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+118. [Functional connectivity during reading comprehension correlates of reading fluency in children with self-limited epilepsy with centrotemporal spikes.](https://pubmed.ncbi.nlm.nih.gov/43125980/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫、视觉与上丘
+
+119. [Beyond seizure control: Impact of cenobamate on psychiatric tolerability and treatment burden in drug-resistant focal epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43125979/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+120. [Characterizing cognition in Juvenile Myoclonic Epilepsy using IC-CoDE.](https://pubmed.ncbi.nlm.nih.gov/43125978/)
+   Epilepsy & behavior : E&B · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+121. [Sodium channel blockers are associated with reduced dementia risk in late-onset unexplained epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43124246/)
+   Science translational medicine · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   JCR分区：2026发布版（2025数据）｜CELL BIOLOGY：Q1；MEDICINE, RESEARCH & EXPERIMENTAL：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-93. [Understanding psychosis in patients with epilepsy: Insights into demographic, clinical, and treatment-related factors.](https://pubmed.ncbi.nlm.nih.gov/43097103/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-94. [EEG morphology and peri-ictal MRI abnormalities in status epilepticus and ictal-interictal continuum.](https://pubmed.ncbi.nlm.nih.gov/43096994/)
-   Epilepsia · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-95. [Analysis of flurothyl-induced seizures and epileptogenesis in mice with targeted deletions of exons 3 and 4 in Dock7.](https://pubmed.ncbi.nlm.nih.gov/43096886/)
-   Epilepsia open · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-96. [Posterior Reversible Encephalopathy Syndrome Following Pediatric Posterior Spinal Fusion: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43096882/)
-   JBJS case connector · 2026 10 16 · 病例报告
+122. [Gut Microbiota and the Developing Brain: Neuroimmune Mechanisms in Pediatric Health and Disease.](https://pubmed.ncbi.nlm.nih.gov/43123828/)
+   Developmental neuroscience · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
 
-97. [Successful CAR-T Therapy for Early Post-Transplant Combined Medullary and Extensive Extramedullary Relapse in an Infant With KMT2A-Rearranged ALL Complicated by Drug-Resistant Epilepsy: Case Report.](https://pubmed.ncbi.nlm.nih.gov/43096706/)
-   Pediatric blood & cancer · 2026 11 26 · 来信
+123. [Dentate pattern separation and rate remapping are impaired early in kainic acid-induced epileptogenesis.](https://pubmed.ncbi.nlm.nih.gov/43123675/)
+   Cell reports · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜生物学｜1区
+   JCR分区：2026发布版（2025数据）｜CELL BIOLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+124. [Suicidality and self-injury in neurological vs. non-neurological high-acuity medical event survivors.](https://pubmed.ncbi.nlm.nih.gov/43123357/)
+   Journal of neurology · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：
 
-98. [Changes in Clinical Management Related to Continuous Versus Routine Electroencephalogram in Critically Ill Adults: Analysis of a Randomized Trial.](https://pubmed.ncbi.nlm.nih.gov/43096334/)
-   European neurology · 2026 10 13 · 期刊论文（研究设计待核对）
+125. [Symmetry-Breaking in Bimetallic Metal-Organic Frameworks Enables Piezoelectric Nose-to-Brain Epilepsy Therapy.](https://pubmed.ncbi.nlm.nih.gov/43123005/)
+   Nano letters · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫、闭环神经调控
 
-99. [Profile of Migrant People With Non-Medically Supervised Use of Pregabalin: A Scoping Review.](https://pubmed.ncbi.nlm.nih.gov/43096319/)
-   European addiction research · 2026 10 16 · 期刊论文（研究设计待核对）
+126. [Calcium Sensor-Based Pharmacological Profiling of Brain Activity in Zebrafish.](https://pubmed.ncbi.nlm.nih.gov/43122827/)
+   ACS chemical neuroscience · 2026 Dec 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-100. [Postpartum Mice Exposed to (Pre)eclampsia-like Conditions During Pregnancy Have Altered Electron Transport Chain Activity Linked to Mild Spatial Navigation and Prefrontal Cortex Hypoperfusion.](https://pubmed.ncbi.nlm.nih.gov/43096257/)
-   American journal of physiology. Heart and circulatory physiology · 2026 11 26 · 期刊论文（研究设计待核对）
+127. [Neurologic Tuberculosis.](https://pubmed.ncbi.nlm.nih.gov/43122815/)
+   Continuum (Minneapolis, Minn.) · 2026 12 02 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-101. [A complex containing the Na+/K+ ATPase regulates the development of bang sensitivity in Drosophila melanogaster.](https://pubmed.ncbi.nlm.nih.gov/43096100/)
-   Biology open · 2026 11 26 · 期刊论文（研究设计待核对）
+128. [Challenges of Complex Arteriovenous Malformation Resection in Regional and Community Hospitals: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43122614/)
+   Turkish neurosurgery · 2026 · 病例报告
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-102. [Seizure burden and continuity of care among children with epilepsy during Sudan's armed conflict: A multicenter cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43095916/)
-   Epilepsia open · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-103. [Changes of response inhibition in patients with epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43095865/)
-   Journal of neurophysiology · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q3；PHYSIOLOGY：Q3
-
-104. [Pharmacological treatment of attention-deficit/hyperactivity disorder in children with autism spectrum disorder and epilepsy: Current evidence and safety considerations.](https://pubmed.ncbi.nlm.nih.gov/43095748/)
-   Pakistan journal of pharmaceutical sciences · 2027 Feb 01 · 综述
+129. [Clinical effects of ranolazine overdose: a retrospective poison center case series.](https://pubmed.ncbi.nlm.nih.gov/43122581/)
+   Clinical toxicology (Philadelphia, Pa.) · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-105. [Navigating the Glucose Surge: Painful Trigeminal Neuropathy and Transient Speech Disturbance in a Patient With Severe Hyperglycemia and Rapid Glycemic Correction.](https://pubmed.ncbi.nlm.nih.gov/43095700/)
-   Cureus · 2026 10 25 · 病例报告
+130. [GABA Homeostasis Function of Drosophila Astrocytes Drives Perception-Habituation Equilibrium and Seizure-Paralysis Balance.](https://pubmed.ncbi.nlm.nih.gov/43122427/)
+   Glia · 2027 Feb · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+131. [Maternal Epilepsy and Offspring Birth Weight: A Mendelian Randomization Study.](https://pubmed.ncbi.nlm.nih.gov/43122362/)
+   Birth defects research · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+132. [Efficacy and Safety of Levetiracetam Versus Fosphenytoin in Adult Convulsive Status Epilepticus: An Open-Label Randomized Controlled Trial.](https://pubmed.ncbi.nlm.nih.gov/43122113/)
+   Cureus · 2026 10 31 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜4区
    JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-106. [A case of dissociative disorder with attenuation of EEG alpha power during a depersonalization episode.](https://pubmed.ncbi.nlm.nih.gov/43095666/)
-   PCN reports : psychiatry and clinical neurosciences · 2026 11 25 · 期刊论文（研究设计待核对）
+133. [Investigating aggression in epilepsy patients: behavioural and neuroimaging insights.](https://pubmed.ncbi.nlm.nih.gov/43122032/)
+   Brain communications · 2026 11 27 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-107. [Source-reconstructed EEG graph signal processing: Pitfalls and workarounds.](https://pubmed.ncbi.nlm.nih.gov/43095599/)
-   Network neuroscience (Cambridge, Mass.) · 2026 10 22 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-108. [Patterns of regional hippocampal diffusion abnormalities and surgical outcomes in mesial temporal lobe epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43095555/)
-   Brain communications · 2026 11 14 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-109. [Derivation and characterization of a patient-derived hiPSC line carrying the HCN2 p.G460D variant with neuronal and cardiac differentiation potential.](https://pubmed.ncbi.nlm.nih.gov/43095092/)
-   Frontiers in pharmacology · 2026 11 11 · 期刊论文（研究设计待核对）
+134. [Epilepsy and sarcopenia: shared neurometabolic mechanisms and emerging brain-muscle interactions.](https://pubmed.ncbi.nlm.nih.gov/43121883/)
+   Frontiers in aging neuroscience · 2026 11 17 · 综述
    中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜PHARMACOLOGY & PHARMACY：Q1
+   JCR分区：2026发布版（2025数据）｜GERIATRICS & GERONTOLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：基础机制
+   主题标签：癫痫
 
-110. [System-level challenges and unmet needs in profound autism: an exploratory caregiver survey of non-verbal individuals.](https://pubmed.ncbi.nlm.nih.gov/43094809/)
-   Frontiers in psychiatry · 2026 11 11 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-111. [Interleukin-6 receptor blockade with tocilizumab and long-term neurological outcomes in pediatric febrile infection-related epilepsy syndrome: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43094767/)
-   Frontiers in immunology · 2026 11 11 · Meta分析
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-112. [Association between selenium intake and epilepsy in NHANES and an independent Chinese clinical cohort.](https://pubmed.ncbi.nlm.nih.gov/43094647/)
-   Frontiers in nutrition · 2026 11 11 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-113. [The role of the right temporal lobe in neural network mechanisms during working memory encoding.](https://pubmed.ncbi.nlm.nih.gov/43094609/)
-   Frontiers in human neuroscience · 2026 11 11 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-114. [Chronically Implantable Low-Loss Soft Waveguides for Optogenetic Seizure Suppression in Rodents.](https://pubmed.ncbi.nlm.nih.gov/43094375/)
-   Advanced healthcare materials · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-115. [Genotype and Phenotype Correlations in PDCD10 (CCM3) Related Cerebral Cavernous Malformations: A Systematic Review of Clinical, Radiological, and Molecular Evidence.](https://pubmed.ncbi.nlm.nih.gov/43094339/)
-   American journal of medical genetics. Part A · 2026 11 26 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-116. [Current and emerging pharmacotherapy in infantile epileptic spasms syndrome.](https://pubmed.ncbi.nlm.nih.gov/43094278/)
-   Expert review of neurotherapeutics · 2026 11 25 · 综述
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；PHARMACOLOGY & PHARMACY：Q2
-
-117. [Non-Generalized Paroxysmal Motor Events Associated with Toceranib Phosphate in a Dog.](https://pubmed.ncbi.nlm.nih.gov/43093972/)
-   Veterinary sciences · 2026 11 02 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-118. [How Did the Clinical Presentation of COVID-19 in Children Change Across SARS-CoV-2 Variants? A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43093845/)
-   Viruses · 2026 11 04 · 系统综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-119. [Eugenol Inhibits Ictal- and Interictal-like Epileptiform Events in Prefrontal Cortex Pyramidal Neurons.](https://pubmed.ncbi.nlm.nih.gov/43093525/)
-   Molecules (Basel, Switzerland) · 2026 11 15 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-120. [Plant-Derived Compounds in Monogenic Epilepsies: Mechanistic Evidence, Genotype-Relevant Models, and Translational Considerations.](https://pubmed.ncbi.nlm.nih.gov/43093353/)
-   Pharmaceuticals (Basel, Switzerland) · 2026 11 07 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-121. [Brivaracetam in Off-Label Use and Special Populations: A Narrative Review of Current Evidence.](https://pubmed.ncbi.nlm.nih.gov/43093329/)
-   Pharmaceuticals (Basel, Switzerland) · 2026 11 03 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-122. [From Drug Levels to Precision Pharmacotherapy: Integrating Pharmacokinetics, Pharmacodynamics and Biomarkers for Individualized Antiseizure Medication Optimization.](https://pubmed.ncbi.nlm.nih.gov/43093314/)
-   Pharmaceuticals (Basel, Switzerland) · 2026 11 01 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-123. [Neuropsychiatric Adverse Events Associated with Acyclovir, Valacyclovir, and Famciclovir: A Pharmacovigilance Study Using the FDA Adverse Event Reporting System (FAERS).](https://pubmed.ncbi.nlm.nih.gov/43093253/)
-   Pharmaceuticals (Basel, Switzerland) · 2026 10 22 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-124. [Leucovorin for Seizures in Folate-Related and Folinic Acid-Responsive Epilepsies: A Patient-Level Systematic Review and Meta-Analysis by Etiology.](https://pubmed.ncbi.nlm.nih.gov/43092986/)
-   Nutrients · 2026 11 20 · Meta分析
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-125. [AI-Driven Non-Invasive Scalp EEG Biosensing for Real-Time Seizure Prediction Using Lightweight Gradient Boosting Ensembles.](https://pubmed.ncbi.nlm.nih.gov/43092674/)
-   Sensors (Basel, Switzerland) · 2026 11 14 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜综合性期刊｜3区
-   JCR分区：2026发布版（2025数据）｜CHEMISTRY, ANALYTICAL：Q2；ENGINEERING, ELECTRICAL & ELECTRONIC：Q2；INSTRUMENTS & INSTRUMENTATION：Q2
-
-126. [Cross-Patient Epileptic Seizure Labeling via an Unsupervised Hybrid Anomaly Detection Gate.](https://pubmed.ncbi.nlm.nih.gov/43092605/)
-   Sensors (Basel, Switzerland) · 2026 11 11 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜综合性期刊｜3区
-   JCR分区：2026发布版（2025数据）｜CHEMISTRY, ANALYTICAL：Q2；ENGINEERING, ELECTRICAL & ELECTRONIC：Q2；INSTRUMENTS & INSTRUMENTATION：Q2
-
-127. [LRRC8/VRAC Channels Beyond Volume Regulation: Molecular Mechanisms, Physiological Functions, and Therapeutic Perspectives.](https://pubmed.ncbi.nlm.nih.gov/43091707/)
-   International journal of molecular sciences · 2026 11 10 · 综述
-   中科院分区：2025版｜生物学｜3区
-   JCR分区：2026发布版（2025数据）｜BIOCHEMISTRY & MOLECULAR BIOLOGY：Q1；CHEMISTRY, MULTIDISCIPLINARY：Q2
-
-128. [Laser Treatment of Al Parts Used for Engines by Surface Alloying with Fe Powder.](https://pubmed.ncbi.nlm.nih.gov/43091167/)
-   Materials (Basel, Switzerland) · 2026 11 10 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-129. [Transcranial Magnetic Stimulation for Depression During Pregnancy: A Narrative Review of Efficacy, Safety, and Practical Considerations.](https://pubmed.ncbi.nlm.nih.gov/43091004/)
-   Journal of clinical medicine · 2026 11 16 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-130. [Chronic Alcohol Consumption and the Clinical, Biochemical, and Mortality Outcome Profile of Patients Undergoing Neurosurgery for Closed Traumatic Brain Injury: A Retrospective Comparative Study with Multivariable Analysis.](https://pubmed.ncbi.nlm.nih.gov/43090784/)
-   Life (Basel, Switzerland) · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-131. [Behavioral Changes and Absence Seizure Activity Following Low- and High-Glycemic Index Diet Exposure in WAG/Rij Rats.](https://pubmed.ncbi.nlm.nih.gov/43090781/)
-   Life (Basel, Switzerland) · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-132. [Real-World Phenobarbital Monitoring in Dogs: Serum Concentrations, Hepatic Biochemistry, Lipaemic Failure and Continuity of Care in a University Referral Hospital.](https://pubmed.ncbi.nlm.nih.gov/43090679/)
-   Life (Basel, Switzerland) · 2026 11 02 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-133. [Beyond Lipid-Lowering and Stroke Prevention: Unraveling the Role of Statins in Neurological Diseases.](https://pubmed.ncbi.nlm.nih.gov/43090395/)
-   Metabolites · 2026 11 05 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-134. [Glioma-on-a-Chip: Microengineering Platforms for Unraveling Tumor-Induced Epileptogenesis and Personalized Neuro-Oncology.](https://pubmed.ncbi.nlm.nih.gov/43090244/)
-   Micromachines · 2026 10 30 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-135. [HPLC Analyses of CBD Oral Formulation Content Recovery Under Simulated Biological Conditions.](https://pubmed.ncbi.nlm.nih.gov/43089954/)
-   Biomolecules · 2026 10 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-136. [Pediatric Epilepsy Characteristics and Long-Term Neurological and Mortality Outcomes: A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43089745/)
-   Children (Basel, Switzerland) · 2026 11 20 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-137. [Severe Rhabdomyolysis Uncovering a Noval Pathogenic Mutation Causing McArdle Disease.](https://pubmed.ncbi.nlm.nih.gov/43089728/)
-   Children (Basel, Switzerland) · 2026 11 16 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-138. [Chronic Polypharmacy Among Pediatric Outpatients: Prevalence, Medication Patterns, and Associated Factors.](https://pubmed.ncbi.nlm.nih.gov/43089669/)
-   Children (Basel, Switzerland) · 2026 11 06 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-139. [Neurological Presentations in Children with Inborn Errors of Immunity: Patient-Level Etiological Classification in a Retrospective Cohort.](https://pubmed.ncbi.nlm.nih.gov/43089625/)
-   Children (Basel, Switzerland) · 2026 10 28 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+135. [Neurotoxicity and Status Epilepticus After Inadvertent Intrathecal Tranexamic Acid: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43121861/)
+   Cureus · 2026 10 31 · 病例报告
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-140. [Quantitative EEG Differences Across Two Sedation Conditions in a Child with Epilepsy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43089582/)
-   Children (Basel, Switzerland) · 2026 10 22 · 病例报告
+136. [Gut dysbiosis, fecal metabolic alterations, and systemic inflammation co-occur in children with benign convulsions with mild gastroenteritis: a pilot multi-omics study.](https://pubmed.ncbi.nlm.nih.gov/43121696/)
+   Frontiers in pediatrics · 2026 11 17 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-141. [Autosomal Copy Number Variants in Neurodevelopmental Disorders Phenotypes: A 5-Year Retrospective Study.](https://pubmed.ncbi.nlm.nih.gov/43089462/)
-   Genes · 2026 11 19 · 期刊论文（研究设计待核对）
+137. [Nanotechnology for Blood-Brain Barrier Drug Delivery: A Review of Mechanisms, Therapeutic Platforms, and Emerging Precision Strategies.](https://pubmed.ncbi.nlm.nih.gov/43121684/)
+   International journal of nanomedicine · 2026 11 26 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
 
-142. [Craniosynostosis in Mowat-Wilson Syndrome: A Novel De Novo ZEB2 Frameshift Variant and Systematic Review of Individual-Level Case Data.](https://pubmed.ncbi.nlm.nih.gov/43089457/)
-   Genes · 2026 11 18 · 系统综述
+138. [Early prediction of clinically important progression in children with traumatic intracranial hemorrhage treated at a high-altitude tertiary hospital: a single-center retrospective study.](https://pubmed.ncbi.nlm.nih.gov/43121660/)
+   Frontiers in pediatrics · 2026 11 17 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-143. [Neurodevelopmental Disorders Associated with Biallelic EIF3F Variants: A Review.](https://pubmed.ncbi.nlm.nih.gov/43089445/)
-   Genes · 2026 11 17 · 综述
+139. [Hyperpyrexia and Seizure Following 800 µg Sublingual Misoprostol for Postpartum Hemorrhage: A Case Report of a Suspected Adverse Drug Reaction.](https://pubmed.ncbi.nlm.nih.gov/43121586/)
+   International medical case reports journal · 2026 11 26 · 病例报告
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-144. [Fenfluramine in SCN1A-Related Genetic Epilepsy with Febrile Seizures Plus (GEFS+): Toward a Precision Therapeutic Approach.](https://pubmed.ncbi.nlm.nih.gov/43089370/)
-   Genes · 2026 10 31 · 病例报告
+140. [Developmental concerns at 2 years in preterm children: the role of neonatal factors.](https://pubmed.ncbi.nlm.nih.gov/43121511/)
+   Frontiers in pediatrics · 2026 11 17 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-145. [A Previously Unreported POU3F3 p.(Lys409Ter) Variant in Snijders Blok-Fisher Syndrome: Mechanistic Context of Expressed Truncating Alleles.](https://pubmed.ncbi.nlm.nih.gov/43089357/)
-   Genes · 2026 10 30 · 病例报告
+141. [A Lesion Neuron-Targeting Piezoelectric Nanostimulator for Noninvasive Suppression of Epileptic Seizures.](https://pubmed.ncbi.nlm.nih.gov/43121232/)
+   Advanced healthcare materials · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-146. [Börjeson-Forssman-Lehmann Syndrome: A Case Series with Emphasis on Endocrine Manifestations.](https://pubmed.ncbi.nlm.nih.gov/43089349/)
-   Genes · 2026 10 29 · 病例报告
+142. [Serotonin syndrome presenting as unanticipated delayed emergence after general anaesthesia: A case report.](https://pubmed.ncbi.nlm.nih.gov/43120942/)
+   Anaesthesia and intensive care · 2026 12 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-147. [Diagnostic Yield, Diagnostic Delay, and Clinical Utility of Genetic Testing in 930 Children with Suspected Genetic Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43089322/)
-   Genes · 2026 10 23 · 期刊论文（研究设计待核对）
+143. [Recurrent homozygous GLRB p.Arg472Ter variant in Palestinian hereditary hyperekplexia: a retrospective genotype-phenotype case series of nine children.](https://pubmed.ncbi.nlm.nih.gov/43120564/)
+   BMC medical genomics · 2026 09 10 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-148. [Precision Gene Therapy for Monogenic Neurological Disorders: Emerging Technologies, Safety, and Mechanism-Modality Matching.](https://pubmed.ncbi.nlm.nih.gov/43089317/)
-   Genes · 2026 10 22 · 综述
+144. [Coping and support pathways among family caregivers of persons with epilepsy in rural South Africa: implications for disability-inclusive health systems in rural settings.](https://pubmed.ncbi.nlm.nih.gov/43120270/)
+   BMC health services research · 2026 09 10 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-149. [Epilepsy in Elementary Schools: Principals' Knowledge, Attitudes, Policies, and Emergency Preparedness in Riyadh, Saudi Arabia.](https://pubmed.ncbi.nlm.nih.gov/43089220/)
-   Healthcare (Basel, Switzerland) · 2026 11 14 · 期刊论文（研究设计待核对）
+145. [Clinical and diagnostic findings, in-hospital outcomes, and long-term survival across encephalitis etiologies: a tertiary center study.](https://pubmed.ncbi.nlm.nih.gov/43120119/)
+   Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-150. [Integrated Computational Discovery and Evaluation of Vigabatrin-Similar Compounds as Potential VGAT-Targeting Candidates.](https://pubmed.ncbi.nlm.nih.gov/43088478/)
-   Current issues in molecular biology · 2026 11 06 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-151. [Neurobiological Mechanisms of Mental Disorders in Relation to Epilepsy: A Narrative Review.](https://pubmed.ncbi.nlm.nih.gov/43088463/)
-   Current issues in molecular biology · 2026 11 04 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-152. [PCK2 Emerges as a Candidate Metabolic Node in Tuberous Sclerosis Complex: An Integrative Transcriptomic and Structural Study.](https://pubmed.ncbi.nlm.nih.gov/43088414/)
-   Current issues in molecular biology · 2026 10 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-153. [An Interpretable Machine Learning Approach for Predicting Depressive and Anxiety Symptoms After Treatment in Patients with Drug-Resistant Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43088391/)
-   Brain sciences · 2026 11 20 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-154. [Juvenile Myoclonic Epilepsy with a Suspected Catamenial Component: A Neuroendocrine Trajectory.](https://pubmed.ncbi.nlm.nih.gov/43088375/)
-   Brain sciences · 2026 11 18 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-155. [Postictal Brain Network Dynamics and Their Clinical Applications.](https://pubmed.ncbi.nlm.nih.gov/43088354/)
-   Brain sciences · 2026 11 12 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-156. [Deep Learning Method Using Temporal-Spectral-Spatial Feature Fusion for Epileptic Seizure Prediction.](https://pubmed.ncbi.nlm.nih.gov/43088353/)
-   Brain sciences · 2026 11 12 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-157. [Hypothalamic Orexin Neurons Modulate Sleep-Wake States and Seizure Burden in a Kainic Acid-Induced Mouse Model of Chronic Temporal Lobe Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43088336/)
-   Brain sciences · 2026 11 07 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-158. [Clinical Translation of Optically Pumped Magnetometer-Based Magnetoencephalography: Current Evidence, Implementation Challenges, and Future Pathways.](https://pubmed.ncbi.nlm.nih.gov/43088333/)
-   Brain sciences · 2026 11 05 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-159. [Brain Microstructural Alterations in Children with Tuberous Sclerosis Complex: A Neurite Orientation Dispersion and Density Imaging Study.](https://pubmed.ncbi.nlm.nih.gov/43088316/)
-   Brain sciences · 2026 11 01 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-160. [Source-Level Multiscale Granger Causality from Preictal Scalp EEG Identifies Candidate Seizure-Onset Zones in Drug-Resistant Focal Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43088292/)
-   Brain sciences · 2026 10 29 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-161. [Parent-Reported Sleep Disturbance Profiles in Children with Epilepsy: A Cross-Sectional Study Using the Sleep Disturbance Scale for Children (SDSC).](https://pubmed.ncbi.nlm.nih.gov/43088278/)
-   Brain sciences · 2026 10 27 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-162. [Diffusion-Prior Guided Channel Gating for Interpretable Patient-Specific Seizure Prediction.](https://pubmed.ncbi.nlm.nih.gov/43088271/)
-   Brain sciences · 2026 10 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-163. [From Presumed Post-Stroke Seizures to Probable Ventricular Tachycardia: Antiseizure Therapy, Diagnostic Misattribution and Human Oversight of Smartwatch ECGs-A Narrative Review.](https://pubmed.ncbi.nlm.nih.gov/43087916/)
-   Biomedicines · 2026 11 17 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-164. [Anticonvulsant Effects of Terpenes in Animal Models: A Systematic Review with Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43087868/)
-   Biomedicines · 2026 11 12 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-165. [Dexmedetomidine and the Developing Brain: Current Evidence on Neuroprotection and Neurodevelopmental Safety in Neonatal and Pediatric Patients: A Structured Literature Review.](https://pubmed.ncbi.nlm.nih.gov/43087782/)
-   Biomedicines · 2026 11 03 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-166. [Hypoxic-Ischaemic Encephalopathy in Maternal Diabetes: Mirror of a Chronic Antepartum Process or an Acute Intrapartum Event? A Systematic Review.](https://pubmed.ncbi.nlm.nih.gov/43087751/)
-   Biomedicines · 2026 10 30 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-167. [Localization of Pathogenic Variants in the Structure of the ATP7B Gene Defines Distinct Clinical Outcomes in Wilson's Disease.](https://pubmed.ncbi.nlm.nih.gov/43087730/)
-   Biomedicines · 2026 10 28 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-168. [Societal Acceptability of People with Epilepsy: A Mixed-Methods Systematic Review with Targeted Meta-Analyses.](https://pubmed.ncbi.nlm.nih.gov/43087392/)
-   Behavioral sciences (Basel, Switzerland) · 2026 11 03 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-169. [Hydroalcoholic extract of Tribulus terrestris may attenuate seizure severity and influence learning and memory in a pentylenetetrazole-induced kindling model.](https://pubmed.ncbi.nlm.nih.gov/43087083/)
-   Acta epileptologica · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-170. [Hexokinase 2 reduces aberrant neurogenesis by promoting TREM2-mediated microglial phagocytosis in epilepsy mouse model.](https://pubmed.ncbi.nlm.nih.gov/43087062/)
-   Cell & bioscience · 2026 09 02 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-171. [The mediation of anxiety symptoms in the association between seizure frequency and inhibitory control in temporal lobe epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43087000/)
-   Acta epileptologica · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-172. [Inheritance-dependent genotype-phenotype architecture in DEAF1-associated neurodevelopmental disorders: five unrelated patients with de novo DEAF1 variants and an updated synthesis of 67 individuals.](https://pubmed.ncbi.nlm.nih.gov/43086922/)
-   Orphanet journal of rare diseases · 2026 09 02 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-173. [A 7-year-old boy with cerebral vein thrombosis in favor of multisystem inflammatory syndrome: a case report.](https://pubmed.ncbi.nlm.nih.gov/43086759/)
-   BMC pediatrics · 2026 09 04 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-174. [Automated epilepsy and seizure type phenotyping with transformer-based language models.](https://pubmed.ncbi.nlm.nih.gov/43086327/)
-   NPJ digital medicine · 2026 08 11 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜HEALTH CARE SCIENCES & SERVICES：Q1；MEDICAL INFORMATICS：Q1
+146. [Drosophila UBE3A regulates substrates associated with gliopathic seizures through direct ubiquitination of translation initiation and ubiquitin-proteasome proteins.](https://pubmed.ncbi.nlm.nih.gov/43120046/)
+   Communications biology · 2026 08 21 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜生物学｜1区
+   JCR分区：2026发布版（2025数据）｜BIOLOGY：Q1
+   研究取向（自动）：基础机制
+   主题标签：癫痫
 
-175. [Cannabinoids suppress chemotherapy- and ionizing radiation-induced apoptosis of glioblastoma cells.](https://pubmed.ncbi.nlm.nih.gov/43086236/)
-   Cell death discovery · 2026 08 10 · 期刊论文（研究设计待核对）
+147. [Diamond™ nucleic acid dye reformulation for enhanced visualisation of DNA-containing material and ridge detail in fingermarks on plastic surfaces.](https://pubmed.ncbi.nlm.nih.gov/43119658/)
+   Science & justice : journal of the Forensic Science Society · 2026 10 30 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-176. [Modified Atkins diet versus classic ketogenic diet for paediatric epilepsy: A systematic review and meta-analyses of efficacy, side effects, and attrition rates.](https://pubmed.ncbi.nlm.nih.gov/43086198/)
-   Developmental medicine and child neurology · 2026 11 25 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+148. [Fencepost Technique for Insular Resection of Epileptogenic Focus.](https://pubmed.ncbi.nlm.nih.gov/43119290/)
+   World neurosurgery · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3；SURGERY：Q2
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-177. [Medial temporal lobe anatomy on epilepsy MRI: the LATCH approach.](https://pubmed.ncbi.nlm.nih.gov/43086011/)
-   Practical neurology · 2026 11 25 · 期刊论文（研究设计待核对）
+149. [Association between human immunodeficiency virus and Taenia solium cysticercosis seropositivity in southern Tanzania - a matched, cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43119152/)
+   International journal of infectious diseases : IJID : official publication of the International Society for Infectious Diseases · 2026 12 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-178. [Porphyria-associated leukoencephalopathy mimicking metachromatic leukodystrophy in a child with epileptic spasms.](https://pubmed.ncbi.nlm.nih.gov/43085835/)
-   BMJ case reports · 2026 11 25 · 期刊论文（研究设计待核对）
+150. [Antenatal Management Using SMFM versus a Modified ISUOG Surveillance Protocols (FAME): A Multi-Center Quality Improvement Initiative.](https://pubmed.ncbi.nlm.nih.gov/43119075/)
+   American journal of obstetrics & gynecology MFM · 2026 12 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-179. [Efficacy of Levetiracetam Combined with Sodium Valproate (Oral) in the Treatment of Senile Epilepsy and Its Effects on Cognitive Function, Inflammatory Factors, and Neurotransmitters.](https://pubmed.ncbi.nlm.nih.gov/43085787/)
-   Dementia and geriatric cognitive disorders · 2026 10 10 · 期刊论文（研究设计待核对）
+151. [Kainate-Induced status epilepticus Attenuates NeuN (RbFox3) antigenicity of the retrosplenial cortex in the absence of cell loss.](https://pubmed.ncbi.nlm.nih.gov/43119056/)
+   Brain research · 2026 12 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-180. [Clinical Observational Study on Individualized Targeted Repetitive Transcranial Magnetic Stimulation for Drug-Resistant Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43085725/)
-   Brain stimulation · 2026 11 25 · 来信
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：基础机制
+   主题标签：癫痫
 
-181. [MIND diet adherence, incident epilepsy, and multi-omics signatures: a prospective cohort study.](https://pubmed.ncbi.nlm.nih.gov/43085661/)
-   The American journal of clinical nutrition · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜NUTRITION & DIETETICS：Q1
+152. [Learning of visual sequences by neurons in the human hippocampus.](https://pubmed.ncbi.nlm.nih.gov/43118924/)
+   Current biology : CB · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜生物学｜1区
+   JCR分区：2026发布版（2025数据）｜BIOCHEMISTRY & MOLECULAR BIOLOGY：Q1；BIOLOGY：Q1；CELL BIOLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫、视觉与上丘
 
-182. [Adverse perinatal outcomes associated with increasing birthweight among U.S. births complicated by diabetes.](https://pubmed.ncbi.nlm.nih.gov/43085498/)
-   American journal of obstetrics & gynecology MFM · 2026 11 25 · 期刊论文（研究设计待核对）
+153. [A method to distinguish methamphetamine (Stimulant) from structurally similar amines.](https://pubmed.ncbi.nlm.nih.gov/43118821/)
+   Journal of forensic and legal medicine · 2026 11 30 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
 
-183. [Temporal course of seizure cluster resolution in children with benign convulsions with mild gastroenteritis.](https://pubmed.ncbi.nlm.nih.gov/43085291/)
-   The American journal of emergency medicine · 2026 11 17 · 期刊论文（研究设计待核对）
+154. [Predictors of consultation, cranial CT, and revision in pediatric emergency department visits for ventriculoperitoneal shunts.](https://pubmed.ncbi.nlm.nih.gov/43118774/)
+   The American journal of emergency medicine · 2026 11 09 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-184. [Lamotrigine induces dose-dependent cardiotoxicity associated with altered calcium-regulatory genes expression in Sprague-Dawley rats.](https://pubmed.ncbi.nlm.nih.gov/43085060/)
-   Tissue & cell · 2026 11 18 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-185. [Reclassification of deaths reveals underrecognized epilepsy-related mortality in registry data - a retrospective cohort study from a tertiary epilepsy center.](https://pubmed.ncbi.nlm.nih.gov/43085042/)
-   Seizure · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
-
-186. [Clinical scores for predicting functional and neurological outcomes in paediatric status epilepticus: A focused review.](https://pubmed.ncbi.nlm.nih.gov/43085041/)
-   Seizure · 2026 11 22 · 综述
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
-
-187. [Clinical cohort study on the prognosis of drug treatment for malformations of cortical development with epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43085040/)
-   Seizure · 2026 11 22 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-188. [Spatial organisation of EEG-derived functional brain networks across physiological, sedated, and disordered states of consciousness: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43084986/)
-   EBioMedicine · 2026 11 25 · 期刊论文（研究设计待核对）
+155. [Microstructural signature of focal cortical dysplasia type II: integrating advanced diffusion MRI with ex vivo analysis.](https://pubmed.ncbi.nlm.nih.gov/43118714/)
+   EBioMedicine · 2026 12 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜MEDICINE, RESEARCH & EXPERIMENTAL：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-189. [The aging brain and epilepsy: Current knowledge and novel therapeutic targets.](https://pubmed.ncbi.nlm.nih.gov/43084901/)
-   Pharmacological reviews · 2026 10 30 · 综述
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜PHARMACOLOGY & PHARMACY：Q1
-
-190. [Utility of Point-of-Care EEG in Tertiary Hospitals With Existing Conventional EEG Infrastructure: A Case Series From the SAFER-EEG Trial.](https://pubmed.ncbi.nlm.nih.gov/43084817/)
-   Neurology. Clinical practice · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-191. [Trajectory Metric Analysis in Stereotactic Robotic-Guided Stereoelectroencephalography: Fiducial-Based Intraoperative Computed Tomography Versus Laser Facial Scanning Registration Workflows.](https://pubmed.ncbi.nlm.nih.gov/43084782/)
-   Operative neurosurgery (Hagerstown, Md.) · 2025 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-192. [When the Brain Breaks the Heart: Non-Convulsive Status Epilepticus Triggered Takotsubo Cardiomyopathy Leading to Ventricular Tachycardic Arrest.](https://pubmed.ncbi.nlm.nih.gov/43084528/)
-   Journal of investigative medicine high impact case reports · 2026 11 25 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-193. [Synaptic Vesicle Glycoprotein 2A and Excitatory-Inhibitory Balance in Psychiatric Disorders: A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43084313/)
-   JAMA psychiatry · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜PSYCHIATRY：Q1
-
-194. [Focal FDG-PET hypermetabolism 48 hours after clinico-electrographic resolution of aphasic status epilepticus with lateralized periodic discharges.](https://pubmed.ncbi.nlm.nih.gov/43084233/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 25 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-195. [ILAE genetic literacy series: Variant interpretation in epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43084225/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 25 · 综述
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-196. [ILAE Genetics Literacy Series: Epilepsy-associated ion channel disorders.](https://pubmed.ncbi.nlm.nih.gov/43084179/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 25 · 综述
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-197. [Outpatient anti-seizure medication tapering following status epilepticus: Clinical predictors and seizure outcomes.](https://pubmed.ncbi.nlm.nih.gov/43084051/)
-   Epilepsia open · 2026 11 25 · 期刊论文（研究设计待核对）
+156. [Topiramate and valproate dispensing in England before and after the 2024 safety restrictions: an interrupted time series analysis.](https://pubmed.ncbi.nlm.nih.gov/43118622/)
+   Seizure · 2026 11 23 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-198. [Adaptive Temporal-Scale Mamba with Rhythm-Aware Gating for the Classification of Ictal, Interictal, and Normal EEG Segments.](https://pubmed.ncbi.nlm.nih.gov/43083905/)
-   International journal of neural systems · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜计算机科学｜1区
-   JCR分区：2026发布版（2025数据）｜COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE：Q2
-
-199. [Cognitive Changes in Epilepsy: A Narrative Review.](https://pubmed.ncbi.nlm.nih.gov/43083423/)
-   Neurology international · 2026 11 19 · 综述
+157. [Clinical yield of contralateral sentinel electrodes in temporal lobe stereo-EEG investigations.](https://pubmed.ncbi.nlm.nih.gov/43118448/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-200. [Primary Intra-Axial Benign Brain Schwannoma: A Systematic Review with Pooled Individual Patient-Level Analysis.](https://pubmed.ncbi.nlm.nih.gov/43083406/)
-   Neurology international · 2026 10 26 · 综述
+158. [Early feasibility technique analysis: sampling the insula from an orthogonal perspective.](https://pubmed.ncbi.nlm.nih.gov/43118447/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-201. [Longitudinal and Machine-Learning Analysis of Concentration-Dependent Clinicopathologic Changes During Phenobarbital Treatment in Dogs.](https://pubmed.ncbi.nlm.nih.gov/43083282/)
-   Journal of xenobiotics · 2026 11 16 · 期刊论文（研究设计待核对）
+159. [Subtotal hemispherotomy in hemispheric refractory epilepsy: an illustrated surgical technique and case series.](https://pubmed.ncbi.nlm.nih.gov/43118446/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-202. [Phelan-McDermid Syndrome in a 4-Year-Old Girl: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43082610/)
-   Diseases (Basel, Switzerland) · 2026 11 18 · 病例报告
+160. [Introduction. Emerging and transformative surgical therapies for epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43118445/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-203. [Patterns of multiple long-term conditions in patients presenting with breathlessness and their associations with adverse outcomes.](https://pubmed.ncbi.nlm.nih.gov/43082235/)
-   Scientific reports · 2026 08 19 · 期刊论文（研究设计待核对）
+161. [Surgical management of rolandic epilepsy: an update on modern electrocorticography-guided resections and neuromodulation.](https://pubmed.ncbi.nlm.nih.gov/43118443/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-204. [Severe Pancreatitis Followed by Posterior Reversible Encephalopathy Syndrome After Pegaspargase in Pediatric Acute Lymphoblastic Leukemia.](https://pubmed.ncbi.nlm.nih.gov/43081998/)
-   Journal of pediatric hematology/oncology · 2026 11 25 · 期刊论文（研究设计待核对）
+162. [A novel microbeam radiosurgery treatment for intractable seizures utilizing tissue-sparing 25- to 50-μm synchrotron-derived x-rays.](https://pubmed.ncbi.nlm.nih.gov/43118440/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-205. [Patterns of Treatment Response to Long-Term Vagus Nerve Stimulation in Children With Drug-Resistant Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43081948/)
-   CNS neuroscience & therapeutics · 2026 Nov · 期刊论文（研究设计待核对）
+163. [Framework for network-guided neuromodulation for remitting epilepsy syndromes of childhood.](https://pubmed.ncbi.nlm.nih.gov/43118439/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
 
-206. [Neuron-tumor network integration drives glioma progression through synaptic coupling, metabolic reprogramming, and neuroimmune remodeling.](https://pubmed.ncbi.nlm.nih.gov/43081829/)
-   Journal of neuropathology and experimental neurology · 2026 11 25 · 期刊论文（研究设计待核对）
+164. [Epilepsy as a dynamic network disorder.](https://pubmed.ncbi.nlm.nih.gov/43118438/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-207. [A Laparoscopic Magnet-Assisted Technique for Retrieval of Retained Peritoneal Foreign Bodies: Lessons from a Case Report.](https://pubmed.ncbi.nlm.nih.gov/43081507/)
-   Reports (MDPI) · 2026 11 10 · 病例报告
+165. [Toward precision thalamic neuromodulation: imaging and electrophysiological advances for accurate targeting in epilepsy surgery.](https://pubmed.ncbi.nlm.nih.gov/43118437/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫、闭环神经调控
 
-208. [A Rare Case of Drug-Induced Allergy in Childhood: Acute Generalized Exanthematous Pustulosis (AGEP) Case Report.](https://pubmed.ncbi.nlm.nih.gov/43081488/)
-   Reports (MDPI) · 2026 10 26 · 病例报告
+166. [Comparative analysis of neurosurgical stereotactic platforms with application to gene and cell therapy delivery for temporal lobe epilepsy and translation to clinical practice.](https://pubmed.ncbi.nlm.nih.gov/43118436/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-209. [Antibiotic-Associated Encephalopathy in Geriatric Patients: A Neglected Challenge.](https://pubmed.ncbi.nlm.nih.gov/43081470/)
-   Geriatrics (Basel, Switzerland) · 2026 10 28 · 综述
+167. [Low-intensity focused ultrasound for epilepsy: a scoping review toward circuit-level neuromodulation and parameter discovery.](https://pubmed.ncbi.nlm.nih.gov/43118434/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫、闭环神经调控
 
-210. [Real-World Clinical and Electroencephalographic Outcomes Following Sulthiame Treatment in Children with SeLECTS and SWAS: A Retrospective Study Predominantly Involving Polytherapy.](https://pubmed.ncbi.nlm.nih.gov/43081422/)
-   Pediatric reports · 2026 11 14 · 期刊论文（研究设计待核对）
+168. [Emerging and transformative epilepsy surgical therapies.](https://pubmed.ncbi.nlm.nih.gov/43118433/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-211. [Fanconi Anemia in a Child With a Novel FANCD2 Start-Loss Variant: A Rare Case Report From Nepal.](https://pubmed.ncbi.nlm.nih.gov/43081268/)
-   Clinical case reports · 2026 11 24 · 期刊论文（研究设计待核对）
+169. [Stereo-EEG-guided radiofrequency ablation as a minimally invasive treatment for drug-resistant epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43118432/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫、视觉与上丘
 
-212. [Posterior Reversible Encephalopathy Syndrome Associated With Severe Autoimmune Hyperthyroidism: A Case of Cortical Visual Loss Mimicking Posterior Cerebral Artery Infarction.](https://pubmed.ncbi.nlm.nih.gov/43081213/)
-   Cureus · 2026 10 25 · 病例报告
+170. [Treating epilepsy with white matter stimulation: past experiences and future directions.](https://pubmed.ncbi.nlm.nih.gov/43118431/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+171. [Responsive neurostimulation in pediatric Lennox-Gastaut syndrome: long-term outcomes in a single-center cohort.](https://pubmed.ncbi.nlm.nih.gov/43118430/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫、闭环神经调控
+
+172. [Seizure burden after complete corpus callosotomy in pediatric and young adult patients with Lennox-Gastaut syndrome.](https://pubmed.ncbi.nlm.nih.gov/43118429/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+173. [Endovascular embolization for seizure control: toward a minimally invasive paradigm of hemispheric functional disconnection.](https://pubmed.ncbi.nlm.nih.gov/43118427/)
+   Neurosurgical focus · 2026 Dec 01 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+174. [Implantation laterality and seizure focus discovery in stereoelectroencephalography: effects on network disruption when treating pediatric epilepsy with surgery and radiofrequency thermocoagulation.](https://pubmed.ncbi.nlm.nih.gov/43118426/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+175. [Beyond seizure freedom: adult cognitive and psychiatric risk profiles in epilepsy surgery.](https://pubmed.ncbi.nlm.nih.gov/43118425/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+176. [In-tandem electrode implantation for hippocampal deep brain stimulation in refractory temporal lobe epilepsy: technical note.](https://pubmed.ncbi.nlm.nih.gov/43118421/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+177. [Focal high-density SEEG and lesion ablation with SEEG electrodes: a technical and philosophical evolution of SEEG-guided radiofrequency thermocoagulation.](https://pubmed.ncbi.nlm.nih.gov/43118420/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+178. [Advantages of endoscopic selective amygdalohippocampectomy for mesial temporal lobe epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43118419/)
+   Neurosurgical focus · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫、视觉与上丘
+
+179. [Validation of the DIAS3 Score in Cerebral Venous Thrombosis Patients Treated by Decompressive Surgery.](https://pubmed.ncbi.nlm.nih.gov/43118138/)
+   European neurology · 2026 Dec 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+180. [The national burden of Idiopathic epilepsy in China from 1990 to 2023: A Study Based on the GBD 2023 Database.](https://pubmed.ncbi.nlm.nih.gov/43118118/)
+   Neuroepidemiology · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+181. [Population pharmacokinetic analyses of valproic acid in pediatric patients: a systematic review.](https://pubmed.ncbi.nlm.nih.gov/43117545/)
+   European journal of clinical pharmacology · 2026 12 01 · 系统综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+182. [Temporal lobectomy for glioma surgery: how I do it.](https://pubmed.ncbi.nlm.nih.gov/43117482/)
+   Acta neurochirurgica · 2026 09 10 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+183. [Factors Influencing the Health-Related Quality of Life in People With Epilepsy in India: A Systematic Literature Review and Meta-Analysis of Observational Studies.](https://pubmed.ncbi.nlm.nih.gov/43117320/)
+   Value in health regional issues · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+184. [A FIRES phenotype associated with a DNM1 variant and exceptional recovery.](https://pubmed.ncbi.nlm.nih.gov/43117021/)
+   Epilepsia · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+185. [Mechanistic categorization of first seizures and risk of recurrence beyond the acute symptomatic-unprovoked dichotomy.](https://pubmed.ncbi.nlm.nih.gov/43116997/)
+   Epilepsia · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+186. [Epidemiology of epilepsy in adolescents and young adults using validated and linked data from Norwegian health registries.](https://pubmed.ncbi.nlm.nih.gov/43116937/)
+   Epileptic disorders : international epilepsy journal with videotape · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+187. [Features and clinical associations of unreported seizures captured by long-term subscalp electroencephalograms: Results from the UMPIRE study.](https://pubmed.ncbi.nlm.nih.gov/43116775/)
+   Epilepsia · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+188. [Microsurgical resection of intraventricular tumor through the posterior interhemispheric transparieto-occipital fissure approach: Operative video.](https://pubmed.ncbi.nlm.nih.gov/43116206/)
+   Surgical neurology international · 2026 09 18 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+189. [Microsurgical management of delayed radiation injury after arteriovenous malformation radiosurgery: An experience-based analysis.](https://pubmed.ncbi.nlm.nih.gov/43116196/)
+   Surgical neurology international · 2026 06 12 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+190. [Déjà Vécu as a reliable "epileptic aura" distinct from déjà vu: A case report.](https://pubmed.ncbi.nlm.nih.gov/43116187/)
+   Epilepsy & behavior reports · 2026 11 14 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+191. [Thalamic volume changes and cognitive impairment in anti-LGI1 encephalitis.](https://pubmed.ncbi.nlm.nih.gov/43115949/)
+   Brain, behavior, & immunity - health · 2026 11 17 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+192. [Early predictors of neurodevelopmental disability in children with congenital heart disease.](https://pubmed.ncbi.nlm.nih.gov/43115754/)
+   International journal of cardiology. Congenital heart disease · 2026 11 06 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+193. [Inflammatory mechanism of COP1-mediated low-frequency repetitive transcranial magnetic stimulation in the treatment of epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43115736/)
+   Biomedical reports · 2026 11 06 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+194. [EPI-SPA Net: hypergraph-based deep learning framework for seizure detection and propagation analysis in EEG signals.](https://pubmed.ncbi.nlm.nih.gov/43115476/)
+   Frontiers in artificial intelligence · 2026 11 16 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+195. [Patient-specific epileptic seizure prediction from EEG using EMD-SVD reconstruction and a ResNeXt-attention BiLSTM network.](https://pubmed.ncbi.nlm.nih.gov/43115460/)
+   Frontiers in neuroscience · 2026 11 16 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q2
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+196. [Comparative benchmark of four selected large language models for generating patient education content in pediatric neurology: a prospective study.](https://pubmed.ncbi.nlm.nih.gov/43115446/)
+   Frontiers in pediatrics · 2026 11 16 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：
+
+197. [The complement-microglia-synapse axis across brain disorders: a dual-database systematic bibliometric review.](https://pubmed.ncbi.nlm.nih.gov/43115418/)
+   Frontiers in neuroscience · 2026 11 16 · 系统综述
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q2
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+198. [SEZ6L2 antibody-associated cerebellar ataxia mimicking alcohol-related brain damage - diagnostic challenges and successful treatment with double filtration plasmapheresis and glucocorticoids: a case report.](https://pubmed.ncbi.nlm.nih.gov/43115406/)
+   Frontiers in immunology · 2026 11 16 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+199. [Bilateral Basal Ganglia Calcification Presenting With Seizure in Young Adult: A Diagnostic Dilemma in a Resource-Limited Setting.](https://pubmed.ncbi.nlm.nih.gov/43115335/)
+   Clinical case reports · 2026 11 29 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+200. [Correlates of critical illness in acute autoimmune glial fibrillary acidic protein astrocytopathy.](https://pubmed.ncbi.nlm.nih.gov/43115326/)
+   Frontiers in immunology · 2026 11 16 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+201. [Beyond an Initially Non-Diagnostic MRI: Electroclinical Evolution of HSV-1 Encephalitis: Case Report.](https://pubmed.ncbi.nlm.nih.gov/43115325/)
+   Clinical case reports · 2026 11 29 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+202. [Postnatal Tsc2 loss disrupts neuronal development and synaptic integration in cortex.](https://pubmed.ncbi.nlm.nih.gov/43115141/)
+   Frontiers in cellular neuroscience · 2026 11 16 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+203. [Severe Encephalopathy Associated With Ivermectin Use and Extensive CYP3A4 Inhibition in a Patient Undergoing Self-Directed Treatment for Malignancy.](https://pubmed.ncbi.nlm.nih.gov/43115114/)
+   Cureus · 2026 10 30 · 病例报告
    中科院分区：2025版｜医学｜4区
    JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-213. [Electrocution-Induced Brain Injury: Report of Unique MRI Findings.](https://pubmed.ncbi.nlm.nih.gov/43081177/)
-   Advanced biomedical research · 2026 10 27 · 病例报告
+204. [Medicare Part D antiseizure medication spending, generic entry, and prescriber patterns, 2013-2024.](https://pubmed.ncbi.nlm.nih.gov/43114794/)
+   Journal of managed care & specialty pharmacy · 2026 Dec · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-214. [Clarithromycin-Associated Carbamazepine Toxicity Presenting as a Posterior Circulation Stroke Mimic.](https://pubmed.ncbi.nlm.nih.gov/43081174/)
-   Cureus · 2026 10 25 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+205. [Neurofibrillary tangle maturation in nodding syndrome of Uganda.](https://pubmed.ncbi.nlm.nih.gov/43114535/)
+   Acta neuropathologica communications · 2026 09 09 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-215. [Carbamazepine-Induced Vitamin B12 Deficiency Leading to Polyneuropathy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43080863/)
-   Advanced biomedical research · 2026 10 27 · 病例报告
+206. [Long-term variation of dietary fiber intake in subjects with neurological diseases on a classic ketogenic dietary therapy.](https://pubmed.ncbi.nlm.nih.gov/43114523/)
+   BMC nutrition · 2026 09 09 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-216. [Acute Encephalopathy in a Patient with Dravet Syndrome Successfully Managed with Therapeutic Normothermia and Vitamin Supplementation Therapy: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43080706/)
-   Yonago acta medica · 2026 11 21 · 病例报告
+207. [Varicella zoster virus encephalitis mimicking acute stroke: a case report.](https://pubmed.ncbi.nlm.nih.gov/43114459/)
+   Journal of medical case reports · 2026 09 09 · 病例报告
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-217. [Clinical Severity, Resuscitation Characteristics, and Early Outcomes of Hypoxic-Ischemic Encephalopathy Among Newborns at Banadir Hospital, Mogadishu, Somalia.](https://pubmed.ncbi.nlm.nih.gov/43080687/)
-   Pediatric health, medicine and therapeutics · 2026 11 19 · 期刊论文（研究设计待核对）
+208. [Living with developmental and/or epileptic encephalopathies: exploring health-related quality of life in children, youth, and their families.](https://pubmed.ncbi.nlm.nih.gov/43114441/)
+   Italian journal of pediatrics · 2026 09 09 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-218. [Cerebral Cavernous Malformation Mimicking a Transient Ischemic Attack: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43080525/)
-   Clinical case reports · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-219. [Drug-resistant infantile spasms with focal onset in encephalocraniocutaneous lipomatosis harboring a somatic mosaic KRAS mutation: a case report and literature review.](https://pubmed.ncbi.nlm.nih.gov/43080305/)
-   Frontiers in pediatrics · 2026 11 10 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-220. [Prevalence and associated factors of seizures and epilepsy in children with congenital heart disease: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43080303/)
-   Frontiers in public health · 2026 11 10 · Meta分析
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-221. [Is an Early Decrease in the E/I Ratio a Biomarker of Epileptogenesis?](https://pubmed.ncbi.nlm.nih.gov/43080302/)
-   Epilepsy currents · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-222. [Diagnostic misclassification in suspected new-onset seizures: a prospective study of non-epileptic paroxysmal events and age-dependent patterns.](https://pubmed.ncbi.nlm.nih.gov/43080291/)
-   Frontiers in neurology · 2026 11 10 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-223. [Cytotoxic lesions of the corpus callosum secondary to hypoxic brain injury in an adult: a case report.](https://pubmed.ncbi.nlm.nih.gov/43079538/)
-   Journal of medical case reports · 2026 09 01 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-224. [Detection of a mosaic DNMT3A variant with potential neurodevelopmental and malignancy risks in monozygotic twins: a case report.](https://pubmed.ncbi.nlm.nih.gov/43079462/)
-   BMC medical genomics · 2026 09 01 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-225. [Multidisciplinary rescue and evidence-based nursing intervention for severe postoperative hypoxemia in a former preterm infant: a case report.](https://pubmed.ncbi.nlm.nih.gov/43079396/)
+209. [Identification of a novel homozygous FRRS1L variant in a Chinese girl with development delay and epilepsy: a case report.](https://pubmed.ncbi.nlm.nih.gov/43114310/)
    BMC pediatrics · 2026 09 09 · 病例报告
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-226. [Comparative analysis of six inflammatory markers in epilepsy severity: SIRI shows the strongest association.](https://pubmed.ncbi.nlm.nih.gov/43079325/)
-   BMC neurology · 2026 09 01 · 期刊论文（研究设计待核对）
+210. [Insight Into the Recent Advancements in the Synthesis of Thiazolidine-2,4- Dione Derivatives as Anticonvulsant Agents.](https://pubmed.ncbi.nlm.nih.gov/43114108/)
+   Medicinal chemistry (Shariqah (United Arab Emirates)) · 2026 11 24 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-227. [Developmental skills and adaptive functioning in MECP2 duplication syndrome.](https://pubmed.ncbi.nlm.nih.gov/43079241/)
-   Journal of neurodevelopmental disorders · 2026 08 12 · 期刊论文（研究设计待核对）
+211. [Early EEG findings and ICANS severity following CAR T-cell therapy.](https://pubmed.ncbi.nlm.nih.gov/43113910/)
+   Journal of neurology · 2026 11 30 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-228. [Integrative Transcriptomic Mapping Reveals C1Q/AP-Like Microglial State Reconfiguration in Temporal Lobe Epilepsy with Hippocampal Sclerosis.](https://pubmed.ncbi.nlm.nih.gov/43079150/)
-   Cellular and molecular neurobiology · 2026 09 02 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-229. [Homozygous SPOUT1 variants cause protein destabilization, resulting in epileptic encephalopathy.](https://pubmed.ncbi.nlm.nih.gov/43079048/)
-   Human genetics · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-230. [\[18F\]DPA714 PET reveals occult glial activation and tracks disease severity in MOGAD: a prospective study.](https://pubmed.ncbi.nlm.nih.gov/43078937/)
-   European journal of nuclear medicine and molecular imaging · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜RADIOLOGY, NUCLEAR MEDICINE & MEDICAL IMAGING：Q1
-
-231. [Acorus tatarinowii and its bioactive constituents: Ethnopharmacology, chemical variability, preclinical pharmacology, safety, and translational challenges.](https://pubmed.ncbi.nlm.nih.gov/43078368/)
-   Journal of ethnopharmacology · 2026 11 24 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-232. [Persistent bilateral STAU1 elevation accompanies increases in p62, GFAP, and phosphorylated tau after traumatic brain injury.](https://pubmed.ncbi.nlm.nih.gov/43078335/)
-   Experimental neurology · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-233. [Toward optimised magnetic seizure therapy for depression: A systematic review and meta-analysis of stimulation parameters and clinical outcomes.](https://pubmed.ncbi.nlm.nih.gov/43078282/)
-   Journal of affective disorders · 2026 11 24 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-234. [Connectivity, receptor architecture and gene expression are associated with brain-wide responses to intracranial electrical stimulation.](https://pubmed.ncbi.nlm.nih.gov/43078202/)
-   Brain stimulation · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
-
-235. [Vagus nerve stimulation ameliorates epilepsy via a gut microbiota-butyrate-vagal axis.](https://pubmed.ncbi.nlm.nih.gov/43078092/)
-   Cell host & microbe · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜MICROBIOLOGY：Q1；PARASITOLOGY：Q1；VIROLOGY：Q1
-
-236. [Development of a transition summary and checklist for adolescents with epilepsy using the international classification of functioning, disability and health: a modified Delphi study.](https://pubmed.ncbi.nlm.nih.gov/43077845/)
-   Epilepsy & behavior : E&B · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
-
-237. [Peripheral nerve continuous theta-burst stimulation induces selective and divergent effects on cortical excitability.](https://pubmed.ncbi.nlm.nih.gov/43077818/)
-   Neurophysiologie clinique = Clinical neurophysiology · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-238. [Illness Identity Portraits of Adolescents With Epilepsy: A Qualitative Study.](https://pubmed.ncbi.nlm.nih.gov/43077682/)
-   Clinical child psychology and psychiatry · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-239. [Clinical Reasoning: A 7-Year-Old Boy With Left-Sided Involuntary Movements.](https://pubmed.ncbi.nlm.nih.gov/43077651/)
-   Neurology · 2026 11 24 · 病例报告
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-240. [Conservative management: diagnostic error after suspected CSF leak.](https://pubmed.ncbi.nlm.nih.gov/43077598/)
-   Diagnosis (Berlin, Germany) · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-241. [Investigation of layer-specific tACS effects across healthy and epileptic brain networks.](https://pubmed.ncbi.nlm.nih.gov/43077416/)
-   PloS one · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-242. [Correction to: Synaptic dysregulation in a mouse model of GRIN2D developmental and epileptic encephalopathy.](https://pubmed.ncbi.nlm.nih.gov/43077319/)
-   Brain : a journal of neurology · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
-
-243. [Oxidative stress and glutamine availability shape glial glutamine synthetase remodeling and metabolic adaptation following seizures.](https://pubmed.ncbi.nlm.nih.gov/43077262/)
-   The Journal of clinical investigation · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜MEDICINE, RESEARCH & EXPERIMENTAL：Q1
-
-244. [Bistability and intermittency: linking synaptic variability and slow potassium currents to spontaneous seizures generation.](https://pubmed.ncbi.nlm.nih.gov/43077168/)
-   Journal of computational neuroscience · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-245. [Intraoperative electrocorticography in epilepsy surgery: background, technological advances, clinical impact, and current recommendations - a literature review.](https://pubmed.ncbi.nlm.nih.gov/43077132/)
-   Neurosurgical review · 2026 11 24 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-246. [Diffusion Kurtosis Imaging and 2-year Neurodevelopmental Outcomes in Mild Neonatal Hypoxic-Ischemic Encephalopathy: A Multicenter Study.](https://pubmed.ncbi.nlm.nih.gov/43076683/)
-   Radiology · 2026 Nov · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜RADIOLOGY, NUCLEAR MEDICINE & MEDICAL IMAGING：Q1
-
-247. [Rodent studies of hypoxic-ischemic encephalopathy-induced neonatal seizures: A systematic review on model variations and reporting standards.](https://pubmed.ncbi.nlm.nih.gov/43076605/)
-   Epilepsia · 2026 11 24 · 综述
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-248. [Disparities in Epilepsy Burden Across Asia, 1990-2050: Trends, Decomposition, and Projections.](https://pubmed.ncbi.nlm.nih.gov/43076459/)
-   Neuroepidemiology · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-249. [Impact of EEG-related HPO terms on phenotype-driven variant prioritization in pediatric epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43076434/)
-   Epilepsia open · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-250. [Artifact Reduction and Improved Signal Localization with a Novel Stereoelectroencephalography Headband: A Blinded Retrospective Study.](https://pubmed.ncbi.nlm.nih.gov/43076288/)
-   Journal of visualized experiments : JoVE · 2026 11 17 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-251. [Integration of GWAS and Transcriptomic Data Links RMI1, ARHGEF15, TTC21B, and HAGH to Mitochondrial-Neuroinflammatory Coupling in Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43076155/)
-   Journal of visualized experiments : JoVE · 2026 11 17 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-252. [Cerebral Aspergillosis Following Severe COVID-19 Treated with Immunomodulatory Therapy: A Case Report and Focused Literature Review.](https://pubmed.ncbi.nlm.nih.gov/43075840/)
-   Infectious disorders drug targets · 2026 11 20 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-253. [Novel Quinazolinone-based CNS-active Agents: In Silico Studies, Synthesis, and In Vivo Evaluation.](https://pubmed.ncbi.nlm.nih.gov/43075690/)
-   Current computer-aided drug design · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-254. [New-Onset Seizures and Acute Renal Failure: An Atypical and Severe Sarcoidosis Presentation.](https://pubmed.ncbi.nlm.nih.gov/43075299/)
-   Cureus · 2026 10 24 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
-
-255. [Tocilizumab for cerebral amyloid angiopathy-related inflammation with elevated IL-6 levels: A case report.](https://pubmed.ncbi.nlm.nih.gov/43075095/)
-   Therapeutic advances in neurological disorders · 2026 11 10 · 病例报告
+212. [Direct human thalamic recordings reveal a low-dimensional structure of thalamocortical brain-state coupling.](https://pubmed.ncbi.nlm.nih.gov/43113471/)
+   The Journal of neuroscience : the official journal of the Society for Neuroscience · 2026 11 30 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜2区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q2
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-256. [Distinct modes of propagation within interictal epilepsy networks revealed using magnetoencephalographic distributed source imaging.](https://pubmed.ncbi.nlm.nih.gov/43075046/)
-   Brain communications · 2026 11 10 · 期刊论文（研究设计待核对）
+213. [Navigating a Rare Cause of Seizures in Pregnancy: Maternal and Neonatal Implications.](https://pubmed.ncbi.nlm.nih.gov/43112919/)
+   NeoReviews · 2026 Dec 01 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-257. [Electroconvulsive seizures for reducing voluntary ethanol consumption in a mixed-sex cohort of adult rats.](https://pubmed.ncbi.nlm.nih.gov/43074966/)
-   Frontiers in psychiatry · 2026 11 09 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-258. [Surface-based quantification of temporal-pole gray-white matter blurring in hippocampal sclerosis: an exploratory MRI profiling study.](https://pubmed.ncbi.nlm.nih.gov/43074875/)
-   Frontiers in neurology · 2026 11 09 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
-
-259. [Case Report: Prenatal diagnosis and postnatal reclassification of a CNNM2 gene variant from variant of uncertain significance to likely pathogenic: a family report.](https://pubmed.ncbi.nlm.nih.gov/43074856/)
-   Frontiers in medicine · 2026 11 09 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-260. [High seroprevalence of anti-Toxocara IgG but no detectable association with epilepsy: a community-based case-control study in Southern Nigeria.](https://pubmed.ncbi.nlm.nih.gov/43074562/)
-   Journal of helminthology · 2026 11 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-261. [Minimal network of brain dynamics: Hierarchy of approximations to quasicritical neural network dynamics.](https://pubmed.ncbi.nlm.nih.gov/43074325/)
-   Physical review. E · 2026 Oct · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-262. [Factors Associated with Post-Traumatic Brain Injury Sequelae: A Single-Center Cross-Sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43074195/)
-   Journal of neurotrauma · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-263. [CSF Biomarkers of Synaptic Damage and Dysfunction in Epilepsy and Epileptic Seizures.](https://pubmed.ncbi.nlm.nih.gov/43074119/)
-   Brain and behavior · 2026 Nov · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-264. [Development and internal validation of a nomogram for predicting early postoperative seizures in patients with supratentorial meningioma accompanied by peritumoral brain edema.](https://pubmed.ncbi.nlm.nih.gov/43073863/)
-   BMC neurology · 2026 08 31 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-265. [Sequential MOG antibody-associated disease and anti-NMDAR encephalitis in a patient with an MEFV E148Q variant.](https://pubmed.ncbi.nlm.nih.gov/43073798/)
-   BMC neurology · 2026 08 12 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-266. [Nomogram model for predicting brain parenchymal damage in cerebral venous sinus thrombosis.](https://pubmed.ncbi.nlm.nih.gov/43073787/)
-   BMC neurology · 2026 08 31 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-267. [Association of plasma microRNA-21 expression with seizures in glioma patients.](https://pubmed.ncbi.nlm.nih.gov/43073770/)
-   BMC neurology · 2026 08 17 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-268. [Gene therapy for developmental and epileptic encephalopathies: a mechanism-driven framework for therapeutic design.](https://pubmed.ncbi.nlm.nih.gov/43073533/)
-   EMBO molecular medicine · 2026 11 23 · 综述
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜MEDICINE, RESEARCH & EXPERIMENTAL：Q1
-
-269. [Neighbourhood influence on health in epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43073516/)
-   Nature reviews. Neurology · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-270. [Sodium-glucose co-transporter 2 inhibitors and risk of post-stroke epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43073423/)
-   Communications medicine · 2026 08 07 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-271. [Ketogenic diet induces cardiac changes via the OHB-Ffar3-Hopx/ACTC1 regulatory pathway in growing mice.](https://pubmed.ncbi.nlm.nih.gov/43073327/)
-   NPJ science of food · 2026 08 08 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜农林科学｜1区
-   JCR分区：2026发布版（2025数据）｜FOOD SCIENCE & TECHNOLOGY：Q1
-
-272. [Complementary axes of functional system integrity and integration with divergent clinical correlates characterize focal epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43073316/)
-   Nature communications · 2026 10 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜综合性期刊｜1区
-   JCR分区：2026发布版（2025数据）｜MULTIDISCIPLINARY SCIENCES：Q1
-
-273. [Human brain organoids reveal MGE interneuron defects independent of mTOR-hyperactivation in genetic focal epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43073295/)
-   Nature communications · 2026 10 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜综合性期刊｜1区
-   JCR分区：2026发布版（2025数据）｜MULTIDISCIPLINARY SCIENCES：Q1
-
-274. [Familial VAMP2-Related Disorder With Generalized Epilepsy Caused by an Intronic Regulatory Variant With Evidence of Haploinsufficiency.](https://pubmed.ncbi.nlm.nih.gov/43073210/)
-   American journal of medical genetics. Part A · 2026 11 23 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-275. [Expanding the Phenotypic Spectrum of TTI2-Related Neurodevelopmental Disorder: A Novel Biallelic Splice-Site Variant in Two Siblings.](https://pubmed.ncbi.nlm.nih.gov/43073199/)
-   American journal of medical genetics. Part B, Neuropsychiatric genetics : the official publication of the International Society of Psychiatric Genetics · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-276. [Diagnostic Performance of Arterial Spin-Labeling MRI in the Presurgical Evaluation of Focal Epilepsy and the Limits of Current Evidence for Predicting Surgical Outcome: A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43073028/)
-   AJNR. American journal of neuroradiology · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-277. [Hearing voices in patients with functional seizures: Case reports and insights into mechanisms and treatments.](https://pubmed.ncbi.nlm.nih.gov/43072970/)
-   Neurologia · 2026 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-278. [Neuroscience-informed psychoeducation for epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43072955/)
-   Progress in brain research · 2026 11 10 · 综述
-   中科院分区：不适用（图书系列章节）
-   JCR分区：不适用（图书系列章节）
-
-279. [Clinical analysis of patients with refractory status epilepticus in a tertiary hospital in northern Ceará, Brazil: a case series.](https://pubmed.ncbi.nlm.nih.gov/43072787/)
-   Arquivos de neuro-psiquiatria · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-280. [Decoding microglia-neuron crosstalk in epileptogenesis.](https://pubmed.ncbi.nlm.nih.gov/43072567/)
-   Biochemical pharmacology · 2026 11 23 · 综述
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-281. [Diagnostic yield of massive exome sequencing in an adult epilepsy monographic consultation.](https://pubmed.ncbi.nlm.nih.gov/43072527/)
-   Neurologia · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-282. [Association between Z-hypnotic prescription and clinical, cognitive and seizure duration outcomes of electroconvulsive therapy for depression.](https://pubmed.ncbi.nlm.nih.gov/43072284/)
-   Journal of psychiatric research · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-283. [Alice in Wonderland Syndrome in Children: A Clinical Spectrum.](https://pubmed.ncbi.nlm.nih.gov/43072254/)
-   Pediatric neurology · 2026 11 02 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-284. [Mesial temporal function during language fMRI in pre-surgical epilepsy patients.](https://pubmed.ncbi.nlm.nih.gov/43072082/)
-   Epilepsy research · 2026 11 20 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-285. [Analysis of factors associated with bone loss induced by long-term antiseizure medication use and exploration of potential monitoring markers.](https://pubmed.ncbi.nlm.nih.gov/43072081/)
-   Epilepsy research · 2026 11 20 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-286. [Rare bilateral supplementary motor area syndrome following gross-total resection of a meningioma and review of the literature: illustrative case.](https://pubmed.ncbi.nlm.nih.gov/43071942/)
-   Journal of neurosurgery. Case lessons · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-287. [The association between epilepsy and inflammatory bowel disease in adults: Findings from the 2023 National Health Interview Survey.](https://pubmed.ncbi.nlm.nih.gov/43071725/)
-   PloS one · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-288. [Maternal epilepsy, prenatal antiseizure medication exposure, and risk of special education needs: A population-based cohort study in Wales.](https://pubmed.ncbi.nlm.nih.gov/43071620/)
-   PloS one · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-289. [Verbal fluency tasks in focal epilepsy-Language or executive functioning measures? A factor-analytic study.](https://pubmed.ncbi.nlm.nih.gov/43071459/)
-   Neuropsychology · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-290. [Artificial intelligence in epilepsy care: a systematic review and meta-analysis of clinical applications in diagnosis, classification, outcome prediction, and surgical decision-making.](https://pubmed.ncbi.nlm.nih.gov/43071202/)
-   Neurosurgical review · 2026 11 23 · Meta分析
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-291. [Temporal Heterogeneity and Driving Factors of Idiopathic Epilepsy Incidence in BRICS Countries: A Population-Based Age-Period-Cohort Analysis.](https://pubmed.ncbi.nlm.nih.gov/43070906/)
-   Neuroepidemiology · 2026 10 05 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-292. [Epilepsy Incidence in Patients with Post-Stroke Aphasia: A Nationwide, Population-Based Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43070901/)
-   Neuroepidemiology · 2026 10 08 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-293. [Antibody negativity and the limits of biological inference in autoimmune encephalitis-associated epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43070764/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 23 · 来信
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-294. [Direct cortical electrical stimulation-induced seizures: Are they reliable? A systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43070741/)
-   Epileptic disorders : international epilepsy journal with videotape · 2026 11 23 · 综述
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-295. [The hidden cost of seizure suppression: Understanding neurological outcome in refractory and superrefractory status epilepticus.](https://pubmed.ncbi.nlm.nih.gov/43070722/)
-   Epilepsia · 2026 11 23 · 综述
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-296. [A Rare Autoantibody with Catastrophic Consequences.](https://pubmed.ncbi.nlm.nih.gov/43070563/)
-   Journal of human immunity · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-297. [JAK Inhibition in Febrile Infection-Related Epilepsy Syndrome: A Case Series from Sydney Children's Hospital.](https://pubmed.ncbi.nlm.nih.gov/43070554/)
-   Journal of human immunity · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-298. [Emergence of ANTI-GAD65 Autoimmunity in Longstanding Drug-Resistant Temporal Lobe Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43070542/)
-   Journal of human immunity · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-299. [Letter regarding: Intranasal midazolam vs mouth-dissolving clobazam in terminating seizures: A randomized controlled trial.](https://pubmed.ncbi.nlm.nih.gov/43070110/)
-   Epilepsia · 2026 11 23 · 来信
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
-
-300. [Atypical Neurological Presentation of Familial Mediterranean Fever Mimicking Refractory Childhood Epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43069996/)
-   European journal of rheumatology · 2026 11 11 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-301. [An apparently de novo UBE3A missense variant p.(Tyr777Cys) in the HECT domain in a child with an atypical early childhood phenotype suggestive of Angelman syndrome: a case report and focused literature review.](https://pubmed.ncbi.nlm.nih.gov/43069976/)
-   Frontiers in genetics · 2026 11 09 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-302. [Molecular Diagnosis of Rickettsial Meningoencephalitis With Concurrent Herpes Simplex Virus Type 2 Infection in a Young Female Presenting With Acute Febrile Encephalopathy: A Report on a Rare Case.](https://pubmed.ncbi.nlm.nih.gov/43069904/)
-   Cureus · 2026 10 23 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
-
-303. [Mid-Jejunal Bezoar Causing Small Bowel Obstruction in an Adult With Intellectual Disability: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43069868/)
-   Cureus · 2026 10 23 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
-
-304. [The Ethics of Artificial Intelligence in Epilepsy Care, Research and in Everyday Work.](https://pubmed.ncbi.nlm.nih.gov/43069802/)
-   Epilepsy currents · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-305. [Phenotypic expansion of TUBGCP6 primary microcephaly: severe cortical malformations without chorioretinopathy and insights into variant interpretation.](https://pubmed.ncbi.nlm.nih.gov/43069726/)
-   Clinical and experimental pediatrics · 2026 11 20 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-306. [The extracellular turret as a structural hub for voltage sensor-pore coupling in HCN channels.](https://pubmed.ncbi.nlm.nih.gov/43069270/)
-   Nature communications · 2026 10 24 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜综合性期刊｜1区
-   JCR分区：2026发布版（2025数据）｜MULTIDISCIPLINARY SCIENCES：Q1
-
-307. [Initial pediatric palliative care provision in patients under 25 years of age classified in ACT/RCPCH group 4: a three-year multicenter retrospective study.](https://pubmed.ncbi.nlm.nih.gov/43069109/)
-   BMC palliative care · 2026 08 28 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-308. [Long-Term Neurologic Complication and Healthcare Burden in Infants Receiving Extracorporeal Life Support: A Nationwide Population-Based Cohort Study.](https://pubmed.ncbi.nlm.nih.gov/43055590/)
-   Pediatric critical care medicine : a journal of the Society of Critical Care Medicine and the World Federation of Pediatric Intensive and Critical Care Societies · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-309. [\[Medication dose adjustment in obesity: lessons from practice\].](https://pubmed.ncbi.nlm.nih.gov/43055323/)
-   Nederlands tijdschrift voor geneeskunde · 2026 10 06 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-310. [Synaptic Transmission Onto Somatostatin Interneurons Is Enhanced Under Acidic Conditions in an Elfn1-Dependent Manner.](https://pubmed.ncbi.nlm.nih.gov/43055155/)
-   Journal of neurophysiology · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q3；PHYSIOLOGY：Q3
-
-311. [Autistic Adolescents and Associate Medical Conditions.](https://pubmed.ncbi.nlm.nih.gov/43055125/)
-   NASN school nurse (Print) · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-312. [Vincamine abrogates lithium/pilocarpine-induced epileptic experimental model and consequent depressive-like behavior: Deciphering the crosstalk between oxidative stress, ferroptosis and neuroinflammation.](https://pubmed.ncbi.nlm.nih.gov/43068738/)
-   Neuropharmacology · 2026 11 22 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-313. [Inverted cross-compartment coupling enables fast ripples in two Pinsky-Rinzel neurons.](https://pubmed.ncbi.nlm.nih.gov/43068734/)
-   Journal of theoretical biology · 2026 11 22 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-314. [Intranasal embelin-nanostructured lipid carrier with β-cyclodextrin inclusion complex (EBCD) produces sustained behavioural control of convulsive activity in the lithium-pilocarpine rat model: A behavioural and neurochemical comparison with intranasal diazepam.](https://pubmed.ncbi.nlm.nih.gov/43068585/)
-   Epilepsy research · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
-
-315. [Association of the 2HELPS2B Score With Impaired Recovery of Consciousness and In-Hospital Mortality in Critically Ill Patients: A Multicenter Retrospective Study.](https://pubmed.ncbi.nlm.nih.gov/43068338/)
-   Cureus · 2026 10 22 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
-
-316. [Seizure Freedom After Focal Epilepsy Surgery in a Child With Tuberous Sclerosis Complex and Coexisting Suspected Subependymal Giant Cell Astrocytoma: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43068313/)
-   Cureus · 2026 10 22 · 病例报告
-   中科院分区：2025版｜医学｜4区
-   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
-
-317. [Severe Diphenhydramine Intoxication Presenting with Status Epilepticus and Wide QRS Complex Tachycardia: A Case with High Serum Concentration.](https://pubmed.ncbi.nlm.nih.gov/43068179/)
-   Open access emergency medicine : OAEM · 2026 11 17 · 病例报告
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-318. [Most to Gain, Hardest to Reach: Psychosocial Vulnerability and Pediatric Epilepsy Surgery.](https://pubmed.ncbi.nlm.nih.gov/43067912/)
-   Epilepsy currents · 2026 11 20 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-319. [Preserved social development but impaired executive function in a Shank3 -deficient rat model of Phelan-McDermid syndrome.](https://pubmed.ncbi.nlm.nih.gov/43067741/)
-   bioRxiv : the preprint server for biology · 2026 08 18 · 期刊论文（研究设计待核对）
-   中科院分区：不适用（预印本）
-   JCR分区：不适用（预印本）
-
-320. [Functional transcriptomic profile of mouse controlled cortical impact model of post-traumatic epilepsy with robust spontaneous recurrent seizures.](https://pubmed.ncbi.nlm.nih.gov/43067479/)
-   Experimental neurology · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-321. [Surgical treatment of extratemporal epilepsy in children: seizure outcomes, complications and patterns of relapse.](https://pubmed.ncbi.nlm.nih.gov/43067287/)
-   Seizure · 2026 11 20 · 期刊论文（研究设计待核对）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+214. [Longitudinal electronic health record analysis of patients with SCN2A-related disorders reveals a multifaceted phenotypic landscape across childhood.](https://pubmed.ncbi.nlm.nih.gov/43112681/)
+   Seizure · 2026 11 21 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜3区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-322. [Seizure-like behaviors in a mutant mouse with increased calpain-dependent cleavage of αII-spectrin.](https://pubmed.ncbi.nlm.nih.gov/43067278/)
-   Epilepsy & behavior : E&B · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+215. [Comparison of 11 High-Frequency Oscillation Detectors Across Scalp and Intracranial EEG to Evaluate Clinical Utility.](https://pubmed.ncbi.nlm.nih.gov/43112530/)
+   Journal of clinical neurophysiology : official publication of the American Electroencephalographic Society · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3；NEUROSCIENCES：Q4
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-323. [Reproductive health practices and access to preconception care among women with epilepsy in Cameroon.](https://pubmed.ncbi.nlm.nih.gov/43067277/)
-   Epilepsy & behavior : E&B · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+216. [Anti-mGluR1 antibody-associated autoimmune cerebellar ataxia without extracerebellar manifestations and with unrevealing cerebellar MRI: A case report.](https://pubmed.ncbi.nlm.nih.gov/43112092/)
+   Medicine · 2026 Nov 30 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫、视觉与上丘
 
-324. [Barriers and facilitators to anxiety and depression treatment in epilepsy: A qualitative interview study of patient perspectives.](https://pubmed.ncbi.nlm.nih.gov/43067276/)
-   Epilepsy & behavior : E&B · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+217. [Oral biofilm-mediated periodontal disease and neurological disorders: A narrative review of associations.](https://pubmed.ncbi.nlm.nih.gov/43112074/)
+   Medicine · 2026 Nov 30 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-325. [Epilepsy landscape in the Democratic Republic of Congo: A narrative review.](https://pubmed.ncbi.nlm.nih.gov/43067275/)
-   Epilepsy & behavior : E&B · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+218. [Local anesthetic systemic toxicity in ophthalmic practice: What every ophthalmologist must know.](https://pubmed.ncbi.nlm.nih.gov/43111912/)
+   Indian journal of ophthalmology · 2026 11 30 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-326. [Maternal exposure to lacosamide and zonisamide during pregnancy and risk of major congenital malformations: A systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43067274/)
-   Epilepsy & behavior : E&B · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜BEHAVIORAL SCIENCES：Q2；CLINICAL NEUROLOGY：Q3；PSYCHIATRY：Q3
+219. [CPEB4 mediated EZH2 dependent beclin1 methylation affecting neuronal ferroptosis in epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43111693/)
+   Cell biology and toxicology · 2026 09 24 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-327. [Periodic generalized nonepileptiform discharges (PGNDs) during NREM sleep before nocturnal seizures in temporal and extratemporal lobe epilepsy: An exploratory quantitative EEG study.](https://pubmed.ncbi.nlm.nih.gov/43067248/)
-   Epilepsy research · 2026 11 18 · 期刊论文（研究设计待核对）
+220. [Outcomes after surgical versus conservative treatment of pediatric cerebral cavernous malformations: a systematic review and meta-analysis.](https://pubmed.ncbi.nlm.nih.gov/43111643/)
+   Neurosurgical review · 2026 11 30 · Meta分析
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+221. [18F-DPA-714 PET/MR improves localization of bottom-of-sulcus dysplasia compared with 18F-FDG PET/MR and MRI.](https://pubmed.ncbi.nlm.nih.gov/43111638/)
+   European journal of nuclear medicine and molecular imaging · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜RADIOLOGY, NUCLEAR MEDICINE & MEDICAL IMAGING：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫、视觉与上丘
+
+222. [Ketogenic diet modulation of drug resistance and epigenetic biomarkers in pediatric drug-resistant epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43111344/)
+   Epileptic disorders : international epilepsy journal with videotape · 2026 11 30 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜4区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-328. [Association of vitamin therapy with acute encephalopathy with febrile convulsive status epilepticus and neurological outcomes.](https://pubmed.ncbi.nlm.nih.gov/43067116/)
-   Journal of the neurological sciences · 2026 11 17 · 期刊论文（研究设计待核对）
+223. [NAP (davunetide) improves survival and remodels the hippocampal proteome in a mouse model of Dravet syndrome.](https://pubmed.ncbi.nlm.nih.gov/43111306/)
+   Epilepsia · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+224. [Efficacy and safety of management guided by intraventricular intracranial pressure monitoring in patients with aneurysmal subarachnoid haemorrhage: the multicentre, randomised ASTIM trial protocol.](https://pubmed.ncbi.nlm.nih.gov/43111237/)
+   European stroke journal · 2026 Nov 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
 
-329. [Epilepsy and trigeminal neuralgia as regional hyperexcitability syndromes: converging mechanisms and translational insights from equine trigeminal-mediated headshaking.](https://pubmed.ncbi.nlm.nih.gov/43066999/)
-   Journal of comparative pathology · 2026 11 21 · 综述
+225. [Ketogenic diet therapy for autoimmune epilepsy: A systematic review and meta-analysis of predominantly case-based evidence, including an exploratory comparison with infectious encephalitis.](https://pubmed.ncbi.nlm.nih.gov/43110772/)
+   Epilepsy research · 2026 11 26 · 综述
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+226. [Silk fibroin neural probes for multisite recording of electrophysiological signals in deep brain.](https://pubmed.ncbi.nlm.nih.gov/43110740/)
+   Biosensors & bioelectronics · 2026 11 25 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜化学｜1区
+   JCR分区：2026发布版（2025数据）｜BIOPHYSICS：Q1；BIOTECHNOLOGY & APPLIED MICROBIOLOGY：Q1；CHEMISTRY, ANALYTICAL：Q1；ELECTROCHEMISTRY：Q1；NANOSCIENCE & NANOTECHNOLOGY：Q1
+   研究取向（自动）：方法技术
+   主题标签：癫痫
+
+227. [Memory assessment using electrical stimulation in stereo-EEG: a national overview of clinical practices and proposal for a common methodological framework.](https://pubmed.ncbi.nlm.nih.gov/43110712/)
+   Neurophysiologie clinique = Clinical neurophysiology · 2026 11 28 · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
 
-330. [Risk factors and clinical phenotype stratification of secondary and drug-resistant epilepsy in children with gray matter heterotopia.](https://pubmed.ncbi.nlm.nih.gov/43066863/)
-   World journal of pediatrics : WJP · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-331. [Knowledge and Counselling Gaps Among Women with Epilepsy: A Single-Centre Cross-sectional Study.](https://pubmed.ncbi.nlm.nih.gov/43066629/)
-   Neuroepidemiology · 2026 11 21 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜待核验（期刊资料未覆盖）
-   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
-
-332. [Expanding neurologic phenotypes in Ehlers-Danlos syndromes: a narrative review.](https://pubmed.ncbi.nlm.nih.gov/43066490/)
-   Frontiers in neurology · 2026 11 06 · 综述
+228. [Neuromodulation for drug-resistant epilepsy in tuberous sclerosis complex: Current evidence and future directions.](https://pubmed.ncbi.nlm.nih.gov/43110455/)
+   Seizure · 2026 11 25 · 综述
    中科院分区：2025版｜医学｜3区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q2
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫、闭环神经调控
 
-333. [Evaluating the Role of Visceral Adiposity in Neurological Disorders: A Systematic Review and Meta-Analysis.](https://pubmed.ncbi.nlm.nih.gov/43066480/)
-   Neurosciences (Riyadh, Saudi Arabia) · 2026 10 30 · Meta分析
+229. [Post-mortem presentation of seizure-related deaths in young individuals: a single-center observational study.](https://pubmed.ncbi.nlm.nih.gov/43110454/)
+   Seizure · 2026 11 24 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+230. [White matter connection abnormalities in seizure networks: Associations with surgical outcome.](https://pubmed.ncbi.nlm.nih.gov/43110438/)
+   Epilepsia · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+231. [From Stereotaxy to Neuromodulation: The Development of Functional Neurosurgery in Peru. A Critical Historical Narrative Review of the Evidence and Knowledge Gaps.](https://pubmed.ncbi.nlm.nih.gov/43110357/)
+   World neurosurgery · 2026 11 28 · 综述
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3；SURGERY：Q2
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+232. [Cerebral and systemic phaeohyphomycosis in a dog with presumed concurrent necrotizing meningoencephalitis.](https://pubmed.ncbi.nlm.nih.gov/43110215/)
+   Topics in companion animal medicine · 2026 11 29 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-334. [Pediatric Cerebral Venous Sinus Thrombosis: Insights into Risk Profiles, Imaging Features, and Management Outcomes from a Single-Center Cohort.](https://pubmed.ncbi.nlm.nih.gov/43066173/)
-   Neurosciences (Riyadh, Saudi Arabia) · 2026 10 30 · 期刊论文（研究设计待核对）
+233. [Why are ketones therapeutically beneficial in brain disorders? Insights from their important physiological role in normal brain development.](https://pubmed.ncbi.nlm.nih.gov/43110174/)
+   Progress in lipid research · 2026 11 30 · 综述
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜BIOCHEMISTRY & MOLECULAR BIOLOGY：Q1；NUTRITION & DIETETICS：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+234. [Clinical characteristics, acute-phase treatment, and in-hospital outcomes of MELAS-related status epilepticus: A single-center retrospective study.](https://pubmed.ncbi.nlm.nih.gov/43109801/)
+   Seizure · 2026 11 26 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜3区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3
+   研究取向（自动）：临床应用
+   主题标签：癫痫、视觉与上丘
+
+235. [Responsive neurostimulation and anterior thalamic deep brain stimulation in focal drug-resistant epilepsy: A systematic review of long-term seizure, quality-of-life, and safety outcomes.](https://pubmed.ncbi.nlm.nih.gov/43109750/)
+   Epileptic disorders : international epilepsy journal with videotape · 2026 11 30 · 综述
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫、闭环神经调控
+
+236. [Expanding the AI horizon in epilepsy diagnosis: Pedagogical XAI dashboards, pediatric hetero-anamnesis, and multimodal ecosystems.](https://pubmed.ncbi.nlm.nih.gov/43109747/)
+   Epileptic disorders : international epilepsy journal with videotape · 2026 11 30 · 来信
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q3
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+237. [Effects of weather and climate on epileptic seizures in rural coastal Kenya.](https://pubmed.ncbi.nlm.nih.gov/43109685/)
+   Epilepsia · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+238. [Mood and cognitive profiles in children with new onset epilepsy: A multicenter longitudinal cohort study.](https://pubmed.ncbi.nlm.nih.gov/43109579/)
+   Epilepsia · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+239. [Autonomic reflex plasticity associates with SUDEP susceptibility in a murine model with hyperreactive stress circuits.](https://pubmed.ncbi.nlm.nih.gov/43109568/)
+   eLife · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜生物学｜1区
+   JCR分区：2026发布版（2025数据）｜无JIF分区
+   研究取向（自动）：基础机制
+   主题标签：癫痫
+
+240. [Supportive Evidence for a Framework-Guided, Provider-Engaged Recruitment Approach to Representative Cohort Enrollment in Pediatric Epilepsy Research.](https://pubmed.ncbi.nlm.nih.gov/43109472/)
+   Neuroepidemiology · 2026 10 22 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：方法技术
+   主题标签：癫痫
 
-335. [Organelle distribution and protein translation defects in radial glia cells with mutations in Eml1.](https://pubmed.ncbi.nlm.nih.gov/43066112/)
-   iScience · 2026 11 14 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜综合性期刊｜2区
-   JCR分区：2026发布版（2025数据）｜MULTIDISCIPLINARY SCIENCES：Q1
-
-336. [Transformer-based EEG source imaging localizes pathological high-frequency oscillations in focal epilepsy.](https://pubmed.ncbi.nlm.nih.gov/43066071/)
-   Brain communications · 2026 11 06 · 期刊论文（研究设计待核对）
+241. [The Interplay of Sleep, Genetics, and Epilepsy in Developmental and Epileptic Encephalopathies.](https://pubmed.ncbi.nlm.nih.gov/43109308/)
+   Journal of neuroscience research · 2026 Dec · 综述
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
 
-337. [Fahr Syndrome Secondary to Primary Hypoparathyroidism Presenting With Status Epilepticus: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43065886/)
-   Case reports in neurological medicine · 2026 11 19 · 期刊论文（研究设计待核对）
+242. [Juvenile Dentatorubral-Pallidoluysian Atrophy (DRPLA) in a Patient From Northeastern Mexico: Whole-Genome Sequencing With ExpansionHunter as a Key Diagnostic Tool.](https://pubmed.ncbi.nlm.nih.gov/43109062/)
+   Cureus · 2026 10 30 · 病例报告
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+243. [Range-Wide Phylogeographic Analyses of Leopards (Panthera pardus) Reveal African Mito-Nuclear Discordance and Previously Unrecognized Diversity.](https://pubmed.ncbi.nlm.nih.gov/43108975/)
+   Ecology and evolution · 2026 11 29 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜待核验（期刊资料未覆盖）
    JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+244. [Antenatal-Onset Clues to Congenital Myopathy in a Term Neonate With Birth Asphyxia: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43108922/)
+   Cureus · 2026 10 29 · 病例报告
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+245. [Prevalence and factors associated with suicidal ideation among patients with epilepsy: a cross-sectional study.](https://pubmed.ncbi.nlm.nih.gov/43108281/)
+   Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+246. [Preoperative sign language acquisition in patients undergoing awake craniotomy: a prospective pilot study.](https://pubmed.ncbi.nlm.nih.gov/43108221/)
+   Acta neurochirurgica · 2026 09 07 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+247. [When the devil's trumpet starts to play: a comprehensive review of case reports on Datura stramonium intoxication.](https://pubmed.ncbi.nlm.nih.gov/43108188/)
+   Naunyn-Schmiedeberg's archives of pharmacology · 2026 11 30 · 综述
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+248. [Sneddon syndrome without antiphospholipid antibodies: a possible link to rheumatic fever-a case report.](https://pubmed.ncbi.nlm.nih.gov/43108044/)
+   Journal of medical case reports · 2026 09 08 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+249. [Carotid Artery Stenting with Distal Embolic Protection: Outcomes and Procedural Insights from an Indian Institutional Cohort.](https://pubmed.ncbi.nlm.nih.gov/43107629/)
+   Annals of African medicine · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+250. [Evaluation of the Prevalence of Epilepsy and Congenital Heart Disease Among Patients with Down Syndrome Attending the Paediatric Neurology Clinic of the University of Benin Teaching Hospital.](https://pubmed.ncbi.nlm.nih.gov/43107314/)
+   West African journal of medicine · 2026 Nov 27 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+251. [Role of Brain Magnetic Resonance Imaging in the Evaluation of Seizure Disorders at a Tertiary Care Centre in Rajasthan, India: A Descriptive Observational Study.](https://pubmed.ncbi.nlm.nih.gov/43107309/)
+   Cureus · 2026 10 28 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜4区
+   JCR分区：2026发布版（2025数据）｜无JIF分区（已移出WoS）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+252. [A brain-targeted ultrasound-responsive nanoplatform for pharmacological therapy in an acute seizure model.](https://pubmed.ncbi.nlm.nih.gov/43107258/)
+   Materials today. Bio · 2026 11 16 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜ENGINEERING, BIOMEDICAL：Q1；MATERIALS SCIENCE, BIOMATERIALS：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫、闭环神经调控
+
+253. [Evaluation of quality of life in Pediatric epilepsy patients in the epilepsy monitoring unit.](https://pubmed.ncbi.nlm.nih.gov/43107248/)
+   Epilepsy & behavior reports · 2026 10 27 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+254. [Diagnosis of Todd's paralysis using arterial spin labeling.](https://pubmed.ncbi.nlm.nih.gov/43107156/)
+   Radiology case reports · 2026 11 20 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+255. [When Mind Controls the Heart: A Rare and Diagnostically Challenging Cause of Recurrent Syncope; Ictal Asystole-A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43107049/)
+   Clinical case reports · 2026 11 27 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+256. [Pediatric cannabis exposures at an academic medical center: A 23-year retrospective review.](https://pubmed.ncbi.nlm.nih.gov/43107042/)
+   Toxicology reports · 2026 11 13 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+257. [Asparagine Synthetase Deficiency Mimicking Atypical Non-Ketotic Hyperglycinaemia: A Case Report and Review of the Literature.](https://pubmed.ncbi.nlm.nih.gov/43106861/)
+   JIMD reports · 2026 11 27 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+258. [Seizure detection using multiple wearable sensors and multi-class linear discriminant analysis.](https://pubmed.ncbi.nlm.nih.gov/43106799/)
+   Clinical neurophysiology practice · 2026 11 04 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+259. [Piezoelectric hydrogels empowering closed-loop smart medicine: from self-powered sensing to autonomous therapy.](https://pubmed.ncbi.nlm.nih.gov/43106766/)
+   Theranostics · 2027 01 01 · 综述
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜MEDICINE, RESEARCH & EXPERIMENTAL：Q1
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+260. [Prevalence and incidence of epilepsy in patients with Alzheimer's disease: a systematic review with meta-analysis of comorbid prevalence.](https://pubmed.ncbi.nlm.nih.gov/43106589/)
+   Journal of neurology · 2026 11 28 · Meta分析
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+261. [Neonatal meningitis: Diagnostic and therapeutic challenges.](https://pubmed.ncbi.nlm.nih.gov/43106460/)
+   La Tunisie medicale · 2026 09 13 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+262. [Real-World Experience with Intravenous Efgartigimod to Treat Autoimmune Epilepsy in a Patient with Autoimmune Encephalitis: A Case Report.](https://pubmed.ncbi.nlm.nih.gov/43106423/)
+   Neurology and therapy · 2026 11 28 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫
+
+263. [Manual curation resolves misclassified loss-of-function variants in SCN1A within population databases.](https://pubmed.ncbi.nlm.nih.gov/43106303/)
+   Human genetics · 2026 11 28 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：待判定
+   主题标签：癫痫
+
+264. [A novel homozygous pathogenic c.66 + 2T > a variant in a paediatric case of Unverricht-Lundborg disease.](https://pubmed.ncbi.nlm.nih.gov/43106297/)
+   Neurogenetics · 2026 11 28 · 病例报告
+   中科院分区：2025版｜待核验（期刊资料未覆盖）
+   JCR分区：2026发布版（2025数据）｜待核验（期刊资料未覆盖）
+   研究取向（自动）：临床应用
+   主题标签：癫痫

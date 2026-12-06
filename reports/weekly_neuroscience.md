@@ -1,97 +1,196 @@
 # 每周神经科学候选
 
-检索范围：2026-11-22 至 2026-11-28（PubMed入库日，Neuron、Brain、Nature Neuroscience）。
+检索范围：2026-11-29 至 2026-12-05（PubMed入库日，Neuron、Brain、Nature Neuroscience）。
 
-共 18 条；状态：完整
+共 27 条；状态：完整
 
 这些是待筛选候选，包含近期更新的章节；尚未自动加入飞书待读。
 
-1. [Hippocampal reactivation of aversive experience promotes a slow-breathing recovery state.](https://pubmed.ncbi.nlm.nih.gov/43104062/)
-   Nature neuroscience · 2026 11 27 · 期刊论文（研究设计待核对）
+1. [Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD.](https://pubmed.ncbi.nlm.nih.gov/43139831/)
+   Nature neuroscience · 2026 12 04 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
 
-2. [Tuning curves as random projections.](https://pubmed.ncbi.nlm.nih.gov/43103406/)
-   Neuron · 2026 11 27 · 综述
+2. [Neurobiology of host defense: How the nervous system detects and responds to peripheral infection.](https://pubmed.ncbi.nlm.nih.gov/43139037/)
+   Neuron · 2026 12 04 · 综述
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
 
-3. [The identity gene Fezf2 is repurposed postnatally to specify inhibitory input in an activity-dependent manner.](https://pubmed.ncbi.nlm.nih.gov/43099166/)
-   Nature neuroscience · 2026 11 26 · 期刊论文（研究设计待核对）
+3. [Myeloid proton channel Hv1 regulates neuroimmune signaling in glioma through STING.](https://pubmed.ncbi.nlm.nih.gov/43139036/)
+   Neuron · 2026 12 04 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：基础机制
+   主题标签：
 
-4. [Frontal ripples cooperate with mixed-selectivity neurons for compositional sequence control.](https://pubmed.ncbi.nlm.nih.gov/43098138/)
-   Neuron · 2026 11 26 · 期刊论文（研究设计待核对）
+4. [Hydrocrine regulation of the brain milieu by the choroid plexus.](https://pubmed.ncbi.nlm.nih.gov/43132900/)
+   Nature neuroscience · 2026 12 03 · 综述
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
 
-5. [Basal forebrain atrophy links short-latency afferent inhibition to cognition in Parkinson's disease.](https://pubmed.ncbi.nlm.nih.gov/43095792/)
-   Brain : a journal of neurology · 2026 11 26 · 期刊论文（研究设计待核对）
+5. [Maps, models and mechanisms of transmodal association hubs in the mammalian cortex.](https://pubmed.ncbi.nlm.nih.gov/43132899/)
+   Nature neuroscience · 2026 12 03 · 综述
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：基础机制
+   主题标签：
+
+6. [A precise atlas of the human subcortex.](https://pubmed.ncbi.nlm.nih.gov/43132038/)
+   Neuron · 2026 12 03 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+7. [How measles virus causes subacute sclerosing panencephalitis: resolving a long-standing mystery.](https://pubmed.ncbi.nlm.nih.gov/43130366/)
+   Brain : a journal of neurology · 2026 12 03 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
 
-6. [Longitudinal trajectories of plasma biomarkers, amyloid-β burden and cognitive decline in Alzheimer's disease.](https://pubmed.ncbi.nlm.nih.gov/43094361/)
-   Brain : a journal of neurology · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
-
-7. [Reward-based motor learning in post-stroke hemiparesis.](https://pubmed.ncbi.nlm.nih.gov/43094358/)
-   Brain : a journal of neurology · 2026 11 26 · 述评/社论
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
-
-8. [From heterogeneous to identical burst suppression: a continuum of network simplification.](https://pubmed.ncbi.nlm.nih.gov/43094294/)
-   Brain : a journal of neurology · 2026 11 26 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
-
-9. [Hypothalamic delivery of self-assembled Ampkα1 siRNA via host extracellular vesicles treats obesity.](https://pubmed.ncbi.nlm.nih.gov/43079974/)
-   Brain : a journal of neurology · 2026 11 25 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
-
-10. [Highly selective visual circuits in mouse frontal cortex.](https://pubmed.ncbi.nlm.nih.gov/43079064/)
-   Nature neuroscience · 2026 11 24 · 期刊论文（研究设计待核对）
+8. [A slow-breathing state of immobility facilitates recovery from stress.](https://pubmed.ncbi.nlm.nih.gov/43127010/)
+   Nature neuroscience · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
 
-11. [Repetitive levodopa treatment drives cell-type-specific striatal adaptations associated with progressive dyskinesia in parkinsonian mice.](https://pubmed.ncbi.nlm.nih.gov/43078095/)
-   Neuron · 2026 11 24 · 期刊论文（研究设计待核对）
+9. [Science in the open: lessons from the FlyWire connectome.](https://pubmed.ncbi.nlm.nih.gov/43127009/)
+   Nature neuroscience · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
 
-12. [Correction to: Synaptic dysregulation in a mouse model of GRIN2D developmental and epileptic encephalopathy.](https://pubmed.ncbi.nlm.nih.gov/43077319/)
-   Brain : a journal of neurology · 2026 11 24 · 期刊论文（研究设计待核对）
+10. [TDP43 dysfunction and mitochondrial ATAD3A loss form a neurodegenerative feedback loop in amyotrophic lateral sclerosis.](https://pubmed.ncbi.nlm.nih.gov/43126131/)
+   Neuron · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+11. [Ring, resonance, and renormalization: A selectionist perspective on sleep function.](https://pubmed.ncbi.nlm.nih.gov/43126130/)
+   Neuron · 2026 12 01 · 综述
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+12. [Real-world characterization of amyloid-related imaging abnormalities in lecanemab treatment.](https://pubmed.ncbi.nlm.nih.gov/43123214/)
+   Brain : a journal of neurology · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：临床应用
+   主题标签：
 
-13. [Motor neuron disease due to a novel PIK3R1 mutation.](https://pubmed.ncbi.nlm.nih.gov/43076871/)
-   Brain : a journal of neurology · 2026 11 24 · 期刊论文（研究设计待核对）
+13. [A brain-penetrant nanobody reduces ischaemic brain injury via β2AR-dependent Ca2+ homeostasis.](https://pubmed.ncbi.nlm.nih.gov/43121219/)
+   Brain : a journal of neurology · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
 
-14. [Presynaptic functional organization by phase separation.](https://pubmed.ncbi.nlm.nih.gov/43073587/)
-   Nature neuroscience · 2026 11 23 · 综述
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
-
-15. [A shared meaning component across languages in the human brain.](https://pubmed.ncbi.nlm.nih.gov/43073586/)
-   Nature neuroscience · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
-
-16. [A three-axis structural framework for state-dependent spectral gradients in macaque cortex.](https://pubmed.ncbi.nlm.nih.gov/43072373/)
-   Neuron · 2026 11 23 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
-
-17. [Disrupting a cargo receptor entrapment complex is a therapeutic node for distinct proteinopathies.](https://pubmed.ncbi.nlm.nih.gov/43067349/)
-   Neuron · 2026 11 19 · 期刊论文（研究设计待核对）
-   中科院分区：2025版｜医学｜1区
-   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
-
-18. [Cerebellar optogenetic stimulation restores motor cortex activity and behaviour after stroke.](https://pubmed.ncbi.nlm.nih.gov/43066526/)
-   Brain : a journal of neurology · 2026 11 21 · 期刊论文（研究设计待核对）
+14. [Targeting neuronal RIPK3 delays retinal pathology in a preclinical model of dominant optic atrophy.](https://pubmed.ncbi.nlm.nih.gov/43121216/)
+   Brain : a journal of neurology · 2026 12 02 · 期刊论文（研究设计待核对）
    中科院分区：2025版｜医学｜1区
    JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：视觉与上丘
+
+15. [Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration.](https://pubmed.ncbi.nlm.nih.gov/43121208/)
+   Brain : a journal of neurology · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+16. [Lesion network mapping is robust to bias from the normative connectome in controlled designs.](https://pubmed.ncbi.nlm.nih.gov/43121137/)
+   Brain : a journal of neurology · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+17. [Fetal growth restriction-related brain developmental compromises and implications for interventions.](https://pubmed.ncbi.nlm.nih.gov/43121124/)
+   Brain : a journal of neurology · 2026 12 02 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+18. [How causal perspectives can inform neuroscience data analysis.](https://pubmed.ncbi.nlm.nih.gov/43120071/)
+   Nature neuroscience · 2026 12 01 · 综述
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+19. [Neuronal selection.](https://pubmed.ncbi.nlm.nih.gov/43120070/)
+   Nature neuroscience · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+20. [Environment and brain health.](https://pubmed.ncbi.nlm.nih.gov/43120069/)
+   Nature neuroscience · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+21. [Crossing the border.](https://pubmed.ncbi.nlm.nih.gov/43120068/)
+   Nature neuroscience · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+22. [Words in the wild.](https://pubmed.ncbi.nlm.nih.gov/43120067/)
+   Nature neuroscience · 2026 Dec · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
+
+23. [Orchestrated multi-omic remodeling underlies brain aging.](https://pubmed.ncbi.nlm.nih.gov/43118933/)
+   Neuron · 2026 12 01 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：基础机制
+   主题标签：
+
+24. [Chronically activated microglia restrict the reactivation of latent viral infection at the expense of neuronal synaptic connectivity.](https://pubmed.ncbi.nlm.nih.gov/43113790/)
+   Nature neuroscience · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：基础机制
+   主题标签：
+
+25. [A cold-responsive hypothalamic-adrenal circuit restores sympathetic tone to alleviate depressive symptoms in mice and human patients.](https://pubmed.ncbi.nlm.nih.gov/43112840/)
+   Neuron · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜NEUROSCIENCES：Q1
+   研究取向（自动）：基础机制
+   主题标签：
+
+26. [Individualized multimodal deviations reveal a depression-dominant functional-structural axis.](https://pubmed.ncbi.nlm.nih.gov/43112238/)
+   Brain : a journal of neurology · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：视觉与上丘
+
+27. [Hemizygous GSPT2 variants identified in individuals are associated with neurodevelopmental disorders.](https://pubmed.ncbi.nlm.nih.gov/43111884/)
+   Brain : a journal of neurology · 2026 11 30 · 期刊论文（研究设计待核对）
+   中科院分区：2025版｜医学｜1区
+   JCR分区：2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q1；NEUROSCIENCES：Q1
+   研究取向（自动）：待判定
+   主题标签：
