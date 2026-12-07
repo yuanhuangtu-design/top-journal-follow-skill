@@ -1999,6 +1999,82 @@
     "43139919": {
       "title": "Decoding molecular and cellular underpinnings of macroscopic spatial brain phenotypes with ZOOM.",
       "title_zh": "使用ZOOM解码宏观空间脑表型的分子和细胞基础。"
+    },
+    "43142959": {
+      "title": "Latent classes of comorbid clinical presentations for patients with functional/dissociative seizures.",
+      "title_zh": "功能性/分离性癫痫发作患者合并症临床表现的潜在类别。"
+    },
+    "43142958": {
+      "title": "An overview of systematic reviews on ketogenic dietary therapies for epilepsy: outcome and follow-up reporting with focused appraisal of efficacy outcomes reported at ≥6 months.",
+      "title_zh": "关于癫痫生酮饮食疗法的系统综述概述：结果和随访报告，重点评估≥6个月时报告的疗效结果。"
+    },
+    "43142957": {
+      "title": "Age-dependent phenotypic evolution and electroclinical trajectories in glucose transporter type 1 deficiency syndrome.",
+      "title_zh": "葡萄糖转运蛋白1型缺陷综合征的年龄依赖性表型演变和电临床轨迹。"
+    },
+    "43142956": {
+      "title": "Recent advances in epilepsy treatment and multidisciplinary management of CDKL5 deficiency disorder: an updated clinical review.",
+      "title_zh": "癫痫治疗和CDKL5缺陷障碍多学科管理方面的最新进展：最新临床综述。"
+    },
+    "43142955": {
+      "title": "Hemispherotomy in adults with drug-resistant focal epilepsy.",
+      "title_zh": "成人难治性局灶性癫痫的半球切除术。"
+    },
+    "43142234": {
+      "title": "Affect-related behaviors elicited by direct cortical stimulation during invasive EEG explorations: A systematic review.",
+      "title_zh": "侵入性脑电图检查期间直接皮层刺激诱发的与情感相关的行为：系统综述。"
+    },
+    "43142232": {
+      "title": "From enlargement to apnea: A critical review of amygdala morphology as a candidate biomarker for seizure-induced respiratory dysfunction and SUDEP risk.",
+      "title_zh": "从肿大到呼吸暂停：对杏仁核形态作为癫痫诱发呼吸功能障碍和SUDEP风险候选生物标志物的批判性综述。"
+    },
+    "43142207": {
+      "title": "Digital assessment of memory impairment in adults with epilepsy.",
+      "title_zh": "对癫痫成年患者记忆障碍的数字评估。"
+    },
+    "43142888": {
+      "title": "Deep brain stimulation artifacts in magnetoencephalography: characterization and suppression techniques: systematic review.",
+      "title_zh": "脑深部刺激在脑磁图中的伪影：特征和抑制技术：系统综述。"
+    },
+    "43142528": {
+      "title": "Age-Related Differences in C1 Heartbeat-Evoked EEG Activity: Cross-Task Replication and Cardiac-Field Control Analyses.",
+      "title_zh": "心跳诱发的C1脑电活动在不同年龄段的差异：跨任务重复和心脏场控制分析。"
+    },
+    "43142484": {
+      "title": "A Review of Deep Learning Models for Ictal Seizure Detection Using EEG and other Brain Signals.",
+      "title_zh": "使用脑电图和其他脑信号进行癫痫发作检测的深度学习模型综述。"
+    },
+    "43142475": {
+      "title": "Longitudinal Changes in Resting-State EEG Microstate Dynamics Across Cognitive Frailty Phenotypes.",
+      "title_zh": "不同认知衰弱表型下静息态脑电图微状态动态的纵向变化。"
+    },
+    "43142400": {
+      "title": "Spectral Analysis and Scale-Free Activity of Topographical Microstates During NREM Sleep.",
+      "title_zh": "非快速眼动睡眠期间地形微观状态的频谱分析和无标度活动。"
+    },
+    "43143727": {
+      "title": "Ultrasound-controllable gene therapy for neurological diseases.",
+      "title_zh": "用于神经系统疾病的超声可控基因治疗。"
+    },
+    "43142330": {
+      "title": "Rescue Intracranial Neuromodulation Following Vagus Nerve Stimulation Failure in Drug-Resistant Epilepsy: A Systematic Review and Meta-Analysis.",
+      "title_zh": "迷走神经刺激术治疗难治性癫痫失败后的颅内神经调节补救治疗：系统综述和荟萃分析。"
+    },
+    "43141237": {
+      "title": "Brain-computer interfaces in acupuncture research: current evidence and methodological challenges.",
+      "title_zh": "脑机接口在针灸研究中的应用：当前证据和方法学挑战。"
+    },
+    "43141185": {
+      "title": "From network biomarkers to closed-loop control in post-stroke rehabilitation.",
+      "title_zh": "从网络生物标志物到卒中后康复的闭环控制。"
+    },
+    "43140623": {
+      "title": "A wearable system for closed-loop transcranial electrical stimulation during sleep and its application to REM.",
+      "title_zh": "一种用于睡眠期间闭环经颅电刺激的可穿戴系统及其在REM中的应用。"
+    },
+    "43140496": {
+      "title": "Brain-state foundation modeling: applications to adaptive closed-loop neuromodulation of epilepsy.",
+      "title_zh": "脑状态基础建模：在癫痫适应性闭环神经调节中的应用。"
     }
   },
   "pending": {}
