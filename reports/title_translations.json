@@ -2075,6 +2075,86 @@
     "43140496": {
       "title": "Brain-state foundation modeling: applications to adaptive closed-loop neuromodulation of epilepsy.",
       "title_zh": "脑状态基础建模：在癫痫适应性闭环神经调节中的应用。"
+    },
+    "43148117": {
+      "title": "Alzheimer Disease Neuroimaging Signature in Older Adults With Epilepsy: Associations With Epilepsy Chronicity, Biomarkers, and Cognition.",
+      "title_zh": "癫痫老年患者的阿尔茨海默病神经影像学特征：与癫痫慢性性、生物标志物和认知功能的关联。"
+    },
+    "43148115": {
+      "title": "Prevalence, Associated Factors, Topography, and Postoperative Outcomes of Epilepsy in Adults With Intracranial Meningiomas.",
+      "title_zh": "颅内脑膜瘤成年患者癫痫的患病率、相关因素、地形和术后结局。"
+    },
+    "43146921": {
+      "title": "Non-epileptiform sharp EEG transients with a nonphysiologic field: An air-conditioner-associated artifact.",
+      "title_zh": "具有非生理性场的非癫痫样尖波脑电图瞬变：与空调相关的伪影。"
+    },
+    "43146898": {
+      "title": "Response to : Expanding the AI horizon in epilepsy diagnosis: pedagogical XAI dashboards, pediatric hetero-anamnesis, and multimodal ecosystems.",
+      "title_zh": "回复：拓宽癫痫诊断中的人工智能视野：教学用XAI仪表板、儿科异质病史和多模态生态系统。"
+    },
+    "43146890": {
+      "title": "Beyond video counts: Clinical risk and exposure in epilepsy misinformation.",
+      "title_zh": "超越视频计数：癫痫虚假信息的临床风险和接触。"
+    },
+    "43149342": {
+      "title": "Live imaging of central nervous system toxicity under hyperbaric oxygen.",
+      "title_zh": "高压氧下中枢神经系统毒性的活体成像。"
+    },
+    "43148188": {
+      "title": "BCI-sift: An automated feature selection toolbox for Brain-Computer Interface applications.",
+      "title_zh": "BCI-sift：用于脑机接口应用的自动化特征选择工具箱。"
+    },
+    "43148187": {
+      "title": "Adaptive tangent-space features for cross-session EEG movement-intent decoding under temporally structured test streams.",
+      "title_zh": "在具有时间结构的测试流下，用于跨会话EEG运动意图解码的自适应切空间特征。"
+    },
+    "43148184": {
+      "title": "Visuospatial Neglect After Stroke: A Review of Technology-based Advances in Detection and Assessment.",
+      "title_zh": "中风后的视觉空间忽视：技术进步在检测和评估方面的综述。"
+    },
+    "43147432": {
+      "title": "Cortical Sources of Agreement and Disagreement: An hdEEG Study.",
+      "title_zh": "一致与不一致的大脑皮层来源：一项hdEEG研究。"
+    },
+    "43147429": {
+      "title": "Interpretable Multimodel Learning on EEG Microstates Reveals APOE ε4-Associated Brain Network Reorganization in Cognitively Normal Adults.",
+      "title_zh": "基于EEG微状态的可解释多模型学习揭示了认知正常的成年人中与APOE ε4相关的脑网络重组。"
+    },
+    "43147129": {
+      "title": "Prospective Connectomic Stereoelectroencephalography-Guided Biomarker and Target Identification for Adaptive Deep Brain Stimulation in Treatment-Resistant Chronic Pain.",
+      "title_zh": "用于治疗难治性慢性疼痛的自适应深部脑刺激的前瞻性连接组学立体脑电图引导的生物标志物和靶点鉴定。"
+    },
+    "43145404": {
+      "title": "The Riemannian geometry of user learning in MI-BCI: A Cybathlon longitudinal study.",
+      "title_zh": "MI-BCI中用户学习的黎曼几何：一项Cybathlon纵向研究。"
+    },
+    "43148753": {
+      "title": "Adaptive DBS in psychiatric diseases: technologies, biomarkers, and translational challenges.",
+      "title_zh": "精神疾病中的自适应DBS：技术、生物标志物和转化挑战。"
+    },
+    "43148190": {
+      "title": "Neurotechnologies for closed-loop cortical visual neuroprostheses.",
+      "title_zh": "用于闭环皮层视觉神经假体的神经技术。"
+    },
+    "43147758": {
+      "title": "Low-Latency iEEG Seizure Onset Detection with Multiband Spiking Neural Networks.",
+      "title_zh": "使用多频段脉冲神经网络进行低延迟iEEG癫痫发作的起病检测。"
+    },
+    "43149384": {
+      "title": "Perceptual regulation of food intake and dietary preference formation.",
+      "title_zh": "食物摄入的感知调节和饮食偏好的形成。"
+    },
+    "43149383": {
+      "title": "Sensory cortex participation in human motor learning and memory.",
+      "title_zh": "感觉皮层参与人类运动学习和记忆。"
+    },
+    "43148512": {
+      "title": "Animal flight: A circuit for altitude control in the fly.",
+      "title_zh": "动物飞行：果蝇中用于高度控制的回路。"
+    },
+    "43148510": {
+      "title": "Microstimulation of the Egyptian fruit bat superior colliculus evokes lingual echolocation.",
+      "title_zh": "对埃及狐蝠的顶盖微刺激可诱发舌回声定位。"
     }
   },
   "pending": {}

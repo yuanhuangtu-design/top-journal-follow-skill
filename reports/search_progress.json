@@ -1,47 +1,47 @@
 {
   "groups": {
     "A": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "44aabef55e620589d54c6e1b533279373a48335e0add0db6e6badb958e707d4f"
     },
     "B1": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "b9bc6994977172f5e89f4c2bea5982f55db917bce2d3f888d5f3a773d9fa0096"
     },
     "B2": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "7ead37db1e0a8ad6f2679f5f739437fc89253e30b5e98c17e5eeed79b541f298"
     },
     "C": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "4a52e2bf04ee9194d2f50470e28626e7345fbd2b484db6e3211a2d17fdd550be"
     },
     "D": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "8f654c6205c0582c890f368a6c7a10aeb21749ffbbc20027199ea5ca79d780e2"
     },
     "E": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "02682cb475bdd01391f29d076f16386d9b1289bbb145066b5c730992ed183fbf"
     },
     "R": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "e71de4dd20ab89d37e5e27d1559af0a873fa968e71cfeeae64e022f09a788735"
     },
     "ER": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "b9249384e769a45a2691ed01ab7743dc23900dfe22f8be2d3be7204d067c5282"
     },
     "V": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "9b599116d966a927cd2a5798f1bf7b4d9865d1a54378913d936a08d2a851e96f"
     },
     "M": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "04978836927267783c4722c258b2722f90756f22edced0ed888c3fca3c42a76f"
     },
     "BCI": {
-      "through": "2026-12-06",
+      "through": "2026-12-07",
       "fingerprint": "db5344968a889eba7432ce408e88c0cf2940519832da194166ae32e42e863de6"
     }
   }
