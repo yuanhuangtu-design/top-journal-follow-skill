@@ -4,7 +4,7 @@
     "target_edat": "2026-12-10",
     "pipeline": "PubMed E-utilities",
     "source": "NCBI PubMed（GitHub Actions 定时抓取）",
-    "generated_at": "2026-12-11 10:58:38",
+    "generated_at": "2026-12-11 12:07:46",
     "strategy_version": "2026-12-01-neuroscience-topics-v1",
     "priority_note": "自动相关度仅作推荐；必读由读者判断",
     "search_complete": true,
@@ -24,37 +24,26 @@
       "pending": 29
     },
     "title_translation_diag": {
-      "status": "partial",
-      "missing_title_pmids": [
-        "43165694",
-        "43165656",
-        "43166161",
-        "43166160",
-        "43166005",
-        "43165992",
-        "43163963",
-        "43161411",
-        "43161410",
-        "43161449"
-      ],
-      "pending_titles": 10,
-      "cached_titles": 565
+      "status": "ok",
+      "missing_title_pmids": [],
+      "pending_titles": 0,
+      "cached_titles": 575
     },
     "feishu_diag": {
-      "status": "ok",
+      "status": "empty",
       "stage": "complete",
       "searched": 36,
-      "created": 10,
-      "expected": 10,
+      "created": 0,
+      "expected": 0,
       "verified": true,
       "candidates": 36,
-      "dedup_skipped": 26,
+      "dedup_skipped": 36,
       "classifications_updated": 0,
       "rankings_updated": 0,
-      "titles_updated": 0,
-      "missing_titles": 10,
+      "titles_updated": 9,
+      "missing_titles": 0,
       "closed_loop_papers": 140,
-      "closed_loop_missing_titles": 1,
+      "closed_loop_missing_titles": 0,
       "pending": 0
     }
   },
@@ -244,7 +233,7 @@
       "index": 1,
       "pmid": "43165694",
       "title": "GATOR aid to the rescue.",
-      "title_zh": "",
+      "title_zh": "GATOR 援助来拯救。",
       "journal": "Science (New York, N.Y.)",
       "iso_journal": "Science",
       "authors": [
@@ -259,7 +248,7 @@
       "first_seen": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43165694/",
       "abstract": "Seizure and cognitive dysfunction lie downstream of two pathways that share a genetic mutation.",
-      "abstract_zh": "",
+      "abstract_zh": "癫痫发作和认知功能障碍位于两条具有共同遗传突变的通路下游。",
       "hit_groups": [
         "A"
       ],
@@ -298,7 +287,7 @@
       "index": 2,
       "pmid": "43165656",
       "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease.",
-      "title_zh": "",
+      "title_zh": "在mTORC1介导的疾病中将癫痫和认知功能障碍的分子起源解耦。",
       "journal": "Science (New York, N.Y.)",
       "iso_journal": "Science",
       "authors": [
@@ -336,7 +325,7 @@
       "first_seen": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43165656/",
       "abstract": "mTORopathies are neurological disorders caused by hyperactivation of mechanistic target of rapamycin complex 1 (mTORC1), leading to drug-resistant epilepsy and cognitive impairment. Loss-of-function variants in DEPDC5, which activate mTORC1 by disrupting the GATOR1 complex, are common genetic causes of epilepsy. Using Depdc5-deficient mice and human neurons, we found that seizures and cognitive deficits arise from distinct mechanisms downstream of mTORC1. The mTORC1 inhibitor rapamycin delayed seizure onset but failed to improve cognition, whereas integrated stress response (ISR) inhibition selectively rescued the memory deficits without suppressing epilepsy. Conversely, genetic deletion of Raptor, an mTORC1 scaffold, reset mTORC1 and ISR signaling, fully rescuing seizures, cognitive deficits, and lifespan. Guided by this insight, we developed a Raptor-targeting antisense oligonucleotide that reversed seizures, restored cognition, and extended lifespan in Depdc5-deficient mice, establishing next-generation disease-modifying strategies.",
-      "abstract_zh": "",
+      "abstract_zh": "mTOR病变是由雷帕霉素靶蛋白复合物1（mTORC1）过度活化引起的神经系统疾病，会导致耐药性癫痫和认知障碍。DEPDC5的功能丧失变异通过破坏GATOR1复合体来激活mTORC1，是癫痫的常见遗传性原因。我们使用Depdc5缺陷小鼠和人神经元，发现癫痫发作和认知缺陷源于下游的不同机制。\nf mTORC1。mTORC1抑制剂雷帕霉素延迟了癫痫发作的发生，但未能改善认知功能，而整合应激反应（ISR）抑制则选择性地挽救了记忆缺陷，但未抑制癫痫。相反，遗传性缺失mTORC1支架蛋白Raptor可重置mTORC1和ISR信号传导，完全挽救癫痫发作、认知缺陷和寿命。在这一见解的指导下，我们开发了一种靶向Raptor的反义寡核苷酸\n该疗法在Depdc5缺陷小鼠中逆转了癫痫发作、恢复了认知能力并延长了寿命，从而确立了下一代疾病修饰策略。",
       "hit_groups": [
         "A"
       ],
@@ -377,7 +366,7 @@
       "index": 3,
       "pmid": "43166161",
       "title": "Caregiver burden in patients with developmental and epileptic encephalopathy: A scoping review.",
-      "title_zh": "",
+      "title_zh": "发育性和癫痫性脑病患者的照护者负担：范围综述。",
       "journal": "Epilepsy & behavior : E&B",
       "iso_journal": "Epilepsy Behav",
       "authors": [
@@ -395,7 +384,7 @@
       "first_seen": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166161/",
       "abstract": "BACKGROUND: Developmental and epileptic encephalopathies (DEEs) are severe neurological disorders in which early-onset epilepsy and developmental impairment co-exist, with the impairment attributable to both the underlying etiology and the epileptic activity. The complex symptomatology and high care needs place a substantial and multifaceted burden on caregivers.\nMETHODS: Embase was searched in August 2024, with an update in July 2025, supplemented by backward citation searching and external input. Primary research reporting caregiver burden in DEEs was included. Data were charted and thematically analysed across five burden domains: emotional, physical, financial, social and relationship, and time and work.\nRESULTS: Twenty-seven studies met the inclusion criteria, encompassing caregivers of patients with Dravet syndrome, Lennox-Gastaut syndrome, and other rarer DEEs. Multiple study types were identified, with many different instruments employed. Caregiver burden was reported in all five domains: emotional/psychological (25/27 studies), most often anxiety, depression and worry; time and work (25/27), including extensive caregiving hours and employment disruption; physical and sleep (23/27), mainly fatigue and sleep disruption; social and relationship (21/27), including isolation and strained family relationships; and financial (18/27), including direct and indirect costs. Heterogeneous outcome measures and limited use of validated instruments restrict comparison across studies.\nCONCLUSIONS: The burden of care for caregivers of patients with DEEs is pervasive but inconsistently measured across the literature. Future research should be aimed at standardisation in caregiver outcome reporting - developing specific DEE caregiving burden outcome measures to assess the holistic impact of caregiving for people with DEEs. This could inform targeted interventions and services to better support this community. We propose a \"dual-patient\" model of care, in which caregiver health is screened alongside the patient's; this proposal requires prospective development and evaluation.",
-      "abstract_zh": "",
+      "abstract_zh": "背景：发育性癫痫性脑病（DEE）是一种严重的神经系统疾病，其特征是早发性癫痫与发育障碍并存，发育障碍既可归因于潜在病因，也可归因于癫痫发作。复杂的症状和较高的护理需求给照护者带来了沉重而多方面的负担。\n方法：2024年8月检索了Embase数据库，并于2025年7月进行了更新，补充\n通过向后引用检索和外部意见进行编辑。纳入了报告DEE患者照护者负担的主要研究。对数据进行了图表化，并围绕五个负担领域（情绪、身体、经济、社交和人际关系，以及时间和工作）进行了专题分析。\n结果：27项研究符合纳入标准，涵盖德拉韦综合征、Lennox-Gastaut综合征和其他更罕见DEE患者的照护者。多种研究类型\n确定了……，并采用了许多不同的工具。所有五个领域均有报告照护者负担：情绪/心理（25/27项研究），最常见的是焦虑、抑郁和担忧；时间与工作（25/27），包括长时间的照护和工作中断；身体与睡眠（23/27），主要是疲劳和睡眠障碍；社交与关系（21/27），包括孤立和紧张的家庭关系；以及经济（\n18/27），包括直接和间接成本。异质性结局指标和经验证工具的使用有限，限制了不同研究之间的比较。\n结论：DEE患者照护者的照护负担普遍存在，但在文献中的衡量方式并不一致。未来的研究应着眼于照护者结局报告的标准化，制定具体的DEE照护负担结局指标，以全面评估\nc 为DEE患者提供照护的影响。这可以为有针对性的干预措施和服务提供依据，以便更好地支持这个群体。我们提出了一种“双重患者”护理模式，其中照护者的健康与患者的健康一同接受筛查；该提议需要进行前瞻性开发和评估。",
       "hit_groups": [
         "B1"
       ],
@@ -429,7 +418,7 @@
       "index": 4,
       "pmid": "43166160",
       "title": "Effectiveness of psychological interventions on the burden of care among caregivers of children with seizure disorders at Abeokuta, Nigeria.",
-      "title_zh": "",
+      "title_zh": "心理干预对尼日利亚阿贝奥库塔癫痫患儿照护者照护负担的影响。",
       "journal": "Epilepsy & behavior : E&B",
       "iso_journal": "Epilepsy Behav",
       "authors": [
@@ -447,7 +436,7 @@
       "first_seen": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166160/",
       "abstract": "AIM: This study aimed to assess and compare the effectiveness of psychological interventions on the burden of care (BoC) among caregivers of children with epilepsy in Abeokuta, Nigeria.\nMETHODS: A pilot experimental study was conducted at the Child and Adolescent Clinic at the Neuro-psychiatric Hospital, Aro, involving 40 caregivers who were divided into four groups of 10 participants each: psychoeducation (PE), problem-solving therapy (PST), a combination of PE and PST (PEPST), and a control group. Each group received four sessions of their respective interventions. We assessed participants using the Zarit Burden Interview before and after the interventions, and at four- and eight-week intervals post-intervention.\nRESULTS: The mean age (SD) of the participants was 48.5 (7.1) years, and most were female (87.5%). The group with PE alone had a significantly reduced caregiver burden (F(1, 19) = 44.97, p < 0.001, partial eta-squared (ηp2) = 0.73) compared to the control group, while those with PST alone (F (1, 17) = 0.96, p > 0.05, ηp2 = 0.05) were not significantly different from the control. Those who received PEPST scored significantly lower (x¯= 19.40, SE = 1.88) (LSD = 21.30, p < 0.05). All the intervention groups apart from the PST, showed a progressive reduction in caregiver burden across the four time periods (pre-intervention, post-intervention, 4-week follow-up, and 8-week follow-up) compared to caregivers in the control group (Wilks' λ = 0.03, F(9,82.6) = 132.04, p < 0.001, ηp2 = 0.92).\nCONCLUSIONS: BoC decreased across timelines in all intervention groups except PST and control. PEPST was most effective, then PE.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：本研究旨在评估和比较心理干预对尼日利亚阿贝奥库塔癫痫患儿照护者照护负担（BoC）的有效性。\n方法：在Aro神经精神病医院的儿童和青少年诊所开展了一项试点实验研究，涉及40名照护者，他们被分为四组，每组10人：心理教育（PE）、问题解决疗法（PST）、\nPE和PST的组合（PEPST）以及对照组。每个组分别接受了四次干预。我们在干预前后以及干预后每隔四周和八周使用Zarit负担量表对参与者进行评估。\n结果：参与者的平均年龄（标准差）为48.5（7.1）岁，大多数为女性（87.5%）。仅接受PE的组的照护者负担显著减轻（F(1, 1\n9) = 44.97，p < 0.001，偏 eta 平方 (ηp2) = 0.73)，而仅接受PST的组（F (1, 17) = 0.96，p > 0.05，ηp2 = 0.05）与对照组无显著差异。接受PEPST的参与者得分显著较低（x¯= 19.40，SE = 1.88）（LSD = 21.30，p < 0.05）。除PST组外，所有干预组在四个时间段（干预前、\n干预后、4周随访和8周随访）与对照组的照护者相比（Wilks' λ = 0.03，F(9,82.6) = 132.04，p < 0.001，ηp2 = 0.92）。\n结论：除PST和对照组外，所有干预组的BoC在各时间点均有所下降。PEPST的效果最好，其次是PE。",
       "hit_groups": [
         "B1"
       ],
@@ -480,7 +469,7 @@
       "index": 5,
       "pmid": "43166005",
       "title": "A post hoc analysis of real-world data from the BRITOBA study: Effectiveness, tolerability, and quality of life in adult patients on one concomitant antiseizure medication at brivaracetam initiation.",
-      "title_zh": "",
+      "title_zh": "BRITOBA研究中真实世界数据的事后分析：在开始使用比非司他胺时正在接受一种伴随抗癫痫药物的成年患者的有效性、耐受性和生活质量。",
       "journal": "Epilepsy research",
       "iso_journal": "Epilepsy Res",
       "authors": [
@@ -500,7 +489,7 @@
       "first_seen": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166005/",
       "abstract": "OBJECTIVE: To assess the effectiveness, tolerability, and quality of life (QoL) of brivaracetam (BRV) used in earlier treatment lines in patients taking one concomitant antiseizure medication (ASM).\nMETHODS: BRITOBA was a 12-month, non-interventional study of adjunctive BRV in Europe and Canada (BRITOBA; EP0103). Patients (≥18 years of age) had a history of focal seizures, no prior BRV, ≥ 1 ASM at BRV initiation, and ≤ 3 lifetime ASMs. Post hoc analyses included patients taking (only) 1 concomitant ASM at BRV initiation and focused on the four most common concomitant ASMs (taken by ≥25 patients).\nRESULTS: Of 392 patients with ≥ 1 BRV dose, 241 (61.5%) received one concomitant ASM (any 1 ASM), most commonly lamotrigine (LTG, 25.7%)/lacosamide (LCM, 21.2%)/levetiracetam (LEV, 14.1%)/carbamazepine (CBZ, 12.9%). Among patients on concomitant LTG/LCM/LEV/CBZ/any 1 ASM, 36.4%/39.5%/35.5%/56.5%/43.7% were seizure-free for ≥ 6 consecutive months during the observation period (n = 44/n = 43/n = 31/n = 23/N = 183); at 12 months 82.6%/73.8%/72.4%/78.3%/77.6% (n = 46/n = 42/n = 29/n = 23/N = 183 completing 12 months) had ≥ 50% reduction in focal seizure frequency from baseline, and 12-month BRV retention rate was 75.8%/86.3%/82.4%/74.2%/76.3% (n = 62/n = 51/n = 34/n = 31/N = 241). Among patients on concomitant LTG/LCM/LEV/CBZ/any 1 ASM, 33.9%/23.5%/2.9%/32.3%/23.7% reported treatment-emergent adverse events (TEAEs), 17.7%/11.8%/0/16.1%/12.9% had drug-related TEAEs, and 11.3%/3.9%/0/9.7%/7.5% discontinued BRV due to TEAEs. Improvements in Patient Weighted Quality of Life in Epilepsy Inventory-10-P total scores from baseline to 12 months were observed in patients on concomitant LTG/LCM/LEV/CBZ/any 1 ASM (mean change 7.6/17.4/18.7/5.6/11.5; n = 20/n = 21/n = 18/n = 12/N = 95).\nSIGNIFICANCE: This post hoc analysis suggests that BRV in earlier treatment lines is effective, well tolerated, and improves QoL in patients with focal seizures on one concomitant ASM (LTG/LCM/LEV/CBZ).\nPLAIN LANGUAGE SUMMARY: Brivaracetam is an antiseizure medication used to treat patients with focal seizures, which are seizures that start in one part of the brain. In the analysis reported here, we looked at patients who added brivaracetam to one other antiseizure medication (lamotrigine, lacosamide, levetiracetam, carbamazepine, or any one antiseizure medication). The results show that adding brivaracetam reduced the number of seizures, the combinations were well tolerated, and improved the quality of life of those patients. These results provide valuable information for doctors and healthcare providers who monitor patients with epilepsy, helping them to make decisions on treatment approaches.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：评估在既往治疗线中对正在服用一种伴随抗癫痫药物（ASM）的患者使用比非那麦（BRV）的有效性、耐受性和生活质量（QoL）。\n方法：BRITOBA是一项为期12个月的非干预性研究，旨在评估欧洲和加拿大辅助使用BRV的疗效（BRITOBA；EP0103）。患者（≥18岁）有局灶性癫痫发作史，既往未用过BRV，在开始使用BRV时正在使用≥ 1种ASM，且终生使用≤ 3种ASM。事后分析a\n分析纳入了在开始使用BRV时（仅）同时服用1种抗癫痫药物的患者，并着重于四种最常见的伴随抗癫痫药物（≥25名患者服用）。\n结果：在接受≥ 1剂BRV的392例患者中，241例（61.5%）接受了一种伴随ASM（任何1种ASM），最常见的是拉莫三嗪（LTG，25.7%）/拉科沙胺（LCM，21.2%）/左乙拉西坦（LEV，14.1%）/卡马西平（CBZ，12.9%）。在伴用LTG/LCM/LEV/CBZ/任何1种抗癫痫药物的患者中，36.4%/39.5%/35.5%/56.5%\n/43.7%的患者在观察期内连续≥ 6个月无癫痫发作（n = 44/n = 43/n = 31/n = 23/N = 183）；在12个月时，82.6%/73.8%/72.4%/78.3%/77.6%（n = 46/n = 42/n = 29/n = 23/N = 183完成12个月）的患者局灶性癫痫发作频率较基线降低≥ 50%，12个月的BRV留用率为75.8%/86.3%/82.4%/74.2%/76.3%（n = 62/n = 51/n = 34/n = 31/N = 241）。在同时使用LTG/LCM/LEV/CBZ/任何1种抗癫痫药物的患者中，33.\n9%/23.5%/2.9%/32.3%/23.7%的患者报告了治疗中出现的不良事件（TEAE），17.7%/11.8%/0/16.1%/12.9%的患者出现了药物相关TEAE，11.3%/3.9%/0/9.7%/7.5%的患者因TEAE而停用BRV。在接受LTG/LCM/LEV/CBZ/任何1种抗癫痫药物（ASM）联合治疗的患者中，从基线到12个月，癫痫患者加权生活质量量表-10-P总分有所改善（平均变化7.6/17.4/18.7/5.6/11.5；n = 20/n = 21/n = 18/n = 12/N = 95）。\nSIGNIFI\nCANCE：这项事后分析表明，在较早的治疗线中，BRV对于正在接受一种伴随抗癫痫药物（LTG/LCM/LEV/CBZ）治疗的局灶性癫痫发作患者有效、耐受性良好，并能改善其生活质量。\n通俗易懂的摘要：比拉西坦是一种抗癫痫药物，用于治疗局灶性癫痫发作的患者，这种癫痫发作始于大脑的一个部位。在本文报告的分析中，我们研究了在另一种抗癫痫药物（LTG/LCM/LEV/CBZ）基础上加用比拉西坦的患者。\n抗癫痫药物（拉莫三嗪、拉科沙胺、左乙拉西坦、卡马西平或任何一种抗癫痫药物）。结果显示，加用比非司他胺可减少癫痫发作次数，联合用药耐受性良好，并改善了这些患者的生活质量。这些结果为监测癫痫患者的医生和医疗保健提供者提供了有价值的信息，帮助他们就治疗方案做出决策。\n.",
       "hit_groups": [
         "B1"
       ],
@@ -554,7 +543,7 @@
       "first_seen": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43160007/",
       "abstract": "AIM: To synthesize caregiver-related factors influencing medication adherence in children with epilepsy and construct a theoretical hypothesis model based on the Integrated Theory of Health Behavior Change (ITHBC), providing theoretical foundations and target references for future interventions.\nMETHODS: This review adhered to the PRISMA-ScR guidelines. The protocol was registered on OSF. Six databases (PubMed, Web of Science, Embase, Cochrane Library, CINAHL, and PsycINFO) were searched from inception to May 1, 2026. Two reviewers independently screened citations, extracted data, and performed narrative synthesis.\nRESULTS: Thirty studies were included. Twenty-two studies (73%) used subjective adherence measures. Forty caregiver-related factors were examined across 208 association tests; 58% were not statistically significant. Fourteen factors were significantly associated with adherence in three or more studies: economic level (11 studies), family size (5), occupation (4), educational level (4), place of residence (3), epilepsy knowledge (6), perceived medication necessity (3), number of antiseizure medications (8), seizure frequency (5), caregiver psychological distress (4), access to medical services (4), medication affordability (4), family function (3), and treatment satisfaction (3).\nCONCLUSION: Caregiver epilepsy knowledge, perceived medication necessity, psychological distress, treatment satisfaction, family function, and access to medical services are the most consistent modifiable targets for intervention development. The ITHBC framework demonstrates good classification utility, but pathway relationships and cross-cultural applicability require further validation. Future research should prioritize developing epilepsy-specific adherence tools and shifting from factor identification to pathway validation and intervention translation.\nIMPLICATIONS FOR THE PROFESSION AND/OR PATIENT CARE: This review provides evidence-based intervention targets for clinicians, highlighting the need to address caregiver education, psychological support, and social support in practice.\nIMPACT: This review organizes fragmented caregiver adherence research within the ITHBC framework, identifies priority intervention targets, and offers a testable hypothesis model to guide future research and clinical intervention design.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：归纳影响癫痫患儿药物依从性的照护者相关因素，基于健康行为改变综合理论（ITHBC）构建理论假设模型，为未来干预提供理论依据和目标参考。\n方法：本综述遵循PRISMA-ScR指南。该方案已在OSF上注册。六个数据库（PubMed、Web of Science、Embase、Cochrane Li\nCochrane图书馆、CINAHL和PsycINFO）从成立之初至2026年5月1日进行了检索。两名审稿人独立筛选文献、提取数据并进行叙述性综述。\n结果：纳入了30项研究。22项研究（73%）使用了主观依从性指标。在208项关联性检验中，对40项与照护者相关的因素进行了检验；其中58%在统计学上不显著。14个因素与依从性显著相关。\n在三项或更多研究中：经济水平（11项研究）、家庭规模（5项）、职业（4项）、教育水平（4项）、居住地（3项）、癫痫知识（6项）、对药物必要性的认知（3项）、抗癫痫药物数量（8项）、癫痫发作频率（5项）、照护者心理困扰（4项）、医疗服务可及性（4项）、药物可负担性（4项）、家庭功能（3项）和治疗满意度（3项）。\n结论：照护者对癫痫的认识\ne、感知到的药物必要性、心理困扰、治疗满意度、家庭功能和获得医疗服务的机会是干预措施制定中最一致的可变目标。ITHBC框架表现出良好的分类实用性，但通路关系和跨文化适用性仍需进一步验证。未来的研究应优先考虑开发针对癫痫的依从性工具，并从\n从因素识别到通路验证和干预措施转化。\n对专业和/或患者护理的影响：本综述为临床医生提供了循证干预目标，强调了在实践中解决照护者教育、心理支持和社会支持的必要性。\n影响：本综述在ITHBC框架内梳理了零散的照护者依从性研究，确定了优先干预目标，\n并提供了一个可检验的假设模型，以指导未来的研究和临床干预设计。",
       "hit_groups": [
         "B1"
       ],
@@ -628,7 +617,7 @@
       "first_seen": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43158797/",
       "abstract": "OBJECTIVE: Hippocampal sclerosis (HS) is a common cause of drug-resistant focal epilepsy and amenable to neurosurgical treatment. Detection relies on magnetic resonance imaging (MRI) but can be challenging. 7 Tesla ultra-high-field MRI and automated MRI postprocessing tools have independently been shown to improve radiological diagnosis of HS. However, combining these approaches remains underexplored. This study evaluated whether Automated and Interpretable Detection of Hippocampal Sclerosis (AID-HS), a tool for HS detection developed using 3 T MRI, generalizes to 7 T MRI data.\nMETHODS: We collated a dataset of paired 3 T and 7 T T1-weighted MRI from four epilepsy centers, including 23 patients with HS, 39 healthy controls, and 23 individuals with focal cortical dysplasia as disease controls. Histopathology served as the gold standard for defining HS where available (n = 7), otherwise radiological findings were used (n = 16). AID-HS was applied to images acquired at both field strengths, and sensitivity and specificity for detection and lateralization of HS were compared. Additionally, agreement of hippocampal features across 3 T and 7 T was evaluated.\nRESULTS: We found no evidence of a difference in performance of AID-HS between 3 T and 7 T. Sensitivity for detection of unilateral HS was 63% (12/19) at 3 T and 68% (13/19) at 7 T (McNemar exact test, p = 1.0). Specificity in controls was 97% (60/62) at 3 T and 100% (62/62) at 7 T (p = .5). Bilateral HS was correctly flagged in three of four cases using feature-based criteria, with high specificity in controls. Quantitative hippocampal features showed moderate to good agreement across field strengths (intraclass correlation coefficient = .70-.98), with small differences observed for volume and thickness estimates.\nSIGNIFICANCE: Detection and lateralization of HS by AID-HS is consistent and robust to domain shift between 3 T and 7 T MRI across multiple centers, highlighting its potential to inform lesion detection. Future work is needed to investigate whether models trained on 7 T data can leverage the improved image quality for gains in HS detection performance.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：海马硬化（HS）是难治性局灶性癫痫的常见病因，可通过神经外科治疗。检测依赖于磁共振成像（MRI），但可能具有挑战性。7特斯拉超高场强MRI和自动化MRI后处理工具已被独立证明可改善HS的影像学诊断。然而，将这些方法相结合的研究仍未得到充分探索。本研究评估了自动化和\n可解释的海马硬化检测（AID-HS）是一种使用3 T MRI开发的HS检测工具，可推广至7 T MRI数据。\n方法：我们整理了来自四个癫痫中心的成对3 T和7 T T1加权MRI数据集，其中包括23名HS患者、39名健康对照者和23名局灶性皮质发育不良患者作为疾病对照者。在有条件的情况下（n = 7），组织病理学是确定HS的金标准，否则\n使用了病理学结果（n = 16）。将AID-HS应用于在两种磁场强度下采集的影像，并比较了HS检测和侧化的敏感性和特异性。此外，还评估了3 T和7 T之间海马特征的一致性。\n结果：我们未发现3 T和7 T之间AID-HS性能存在差异的证据。在3 T时，单侧HS的检出敏感性为63%（12/19），在7 T时为68%（13/19）。 \nT（麦克尼玛尔精确检验，p = 1.0）。对照组的特异性在3 T时为97%（60/62），在7 T时为100%（62/62）（p = 0.5）。使用基于特征的标准，在四例中的三例中正确标记了双侧HS，在对照组中具有较高的特异性。定量海马特征在不同磁场强度下表现出中等至良好的一致性（组内相关系数 = 0.70-0.98），在体积和厚度估计方面观察到较小的差异。\n意义\nICANCE：在多个中心，AID-HS对海绵状血管瘤（HS）的检测和侧向定位在3 T和7 T MRI之间的域偏移方面具有一致性和稳健性，突显了其为病灶检测提供信息的潜力。今后的工作需要研究在7 T数据上训练的模型是否能够利用图像质量的提升来提高海绵状硬化症的检测性能。",
       "hit_groups": [
         "B1"
       ],
@@ -678,7 +667,7 @@
       "first_seen": "2026-12-11",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43158637/",
       "abstract": "While consciousness has consistently been a key concept in epilepsy classification, it has also faced sustained skepticism, particularly due to concerns about the scientific tractability of the concept. The recent revision in the 2025 International League Against Epilepsy (ILAE) seizure classification provides an opportunity to revisit the often-contested role that consciousness plays in classification. This paper investigates how a skeptical stance, most markedly articulated by Pierre Gloor, has shaped the development of classifications, motivating recurring terminological changes from \"consciousness\" to \"dyscognitive\" and \"awareness,\" and finally back to \"consciousness\" in 2025. By revisiting the skeptical stance and inspecting it through contemporary philosophical distinctions (e.g., between access consciousness, understood in terms of availability for report, memory, and action, and phenomenal consciousness, understood as subjective experience), it is argued that efforts to replace the concept of consciousness have failed to address the ambiguities that originally motivated skepticism toward it. Responsiveness and recall are clinically useful proxies, but they do not track subjective experience in a straightforward manner. Although the reintroduction of \"consciousness\" in the 2025 ILAE classification marks a step forward, the paper emphasizes that significant challenges persist and calls for further conceptual clarification and additional safeguards.",
-      "abstract_zh": "",
+      "abstract_zh": "虽然意识始终是癫痫分类中的一个关键概念，但它也一直面临着持续的质疑，特别是因为人们对该概念的科学可处理性存在疑虑。2025年国际抗癫痫联盟（ILAE）癫痫发作分类的最新修订为我们提供了一个机会，可以重新审视意识在分类中经常受到争议的作用。本文探讨了怀疑态度如何\nNCE（由皮埃尔·格洛尔（Pierre Gloor）最明确地阐述）塑造了分类的发展，促使术语反复变化，从“意识”到“认知障碍”和“觉知”，最后在2025年又回到“意识”。通过重新审视怀疑主义立场，并运用当代哲学区分（例如，在可报告性、记忆和行动方面理解的通路意识与\n现象意识，被理解为主观体验），有人认为，旨在取代意识概念的努力未能解决最初导致人们对其持怀疑态度的模糊之处。反应性和回忆能力是临床上有用的替代指标，但它们并不能直接反映主观体验。尽管在2025年ILAE分类中重新引入“意识”标志着向前迈出了一步，但\n本文件强调，重大挑战依然存在，需要进一步厘清概念并采取更多保障措施。",
       "hit_groups": [
         "B1"
       ],
@@ -1288,7 +1277,7 @@
       "index": 19,
       "pmid": "43165992",
       "title": "An energy-efficient asynchronous BCI via sequential LFP-spike processing.",
-      "title_zh": "",
+      "title_zh": "通过顺序LFP-尖峰处理实现的节能异步BCI。",
       "journal": "Journal of neural engineering",
       "iso_journal": "J Neural Eng",
       "authors": [
@@ -1561,7 +1550,7 @@
       "index": 24,
       "pmid": "43163963",
       "title": "Beta Oscillations as a Mechanistic Target for Predictive Processing Deficits in Psychosis.",
-      "title_zh": "",
+      "title_zh": "β振荡作为精神病中预测性加工缺陷的机制靶点。",
       "journal": "Schizophrenia bulletin open",
       "iso_journal": "Schizophr Bull Open",
       "authors": [
@@ -1718,7 +1707,7 @@
       "index": 27,
       "pmid": "43161411",
       "title": "Innovation without equitable access: lessons from spinal muscular atrophy.",
-      "title_zh": "",
+      "title_zh": "缺乏公平可及性的创新：来自脊髓性肌萎缩症的教训。",
       "journal": "Nature reviews. Neurology",
       "iso_journal": "Nat Rev Neurol",
       "authors": [
@@ -1768,7 +1757,7 @@
       "index": 28,
       "pmid": "43161410",
       "title": "Reply to 'Innovation without equitable access: lessons from spinal muscular atrophy'.",
-      "title_zh": "",
+      "title_zh": "对“缺乏公平可及性的创新：脊髓性肌萎缩症的教训”的回应。",
       "journal": "Nature reviews. Neurology",
       "iso_journal": "Nat Rev Neurol",
       "authors": [
@@ -1965,7 +1954,7 @@
       "index": 32,
       "pmid": "43161449",
       "title": "The input-output connectivity of the cortico-thalamic-basal ganglia network and its molecular underpinnings.",
-      "title_zh": "",
+      "title_zh": "皮质-丘脑-基底神经节网络的输入-输出连接及其分子基础。",
       "journal": "Nature neuroscience",
       "iso_journal": "Nat Neurosci",
       "authors": [

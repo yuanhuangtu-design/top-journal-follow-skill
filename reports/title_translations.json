@@ -2259,38 +2259,47 @@
     "43159482": {
       "title": "Faces and bodies are increasingly integrated along the visual hierarchy in humans and deep neural networks.",
       "title_zh": "在人类和深度神经网络中，面部和身体在视觉层次结构中正变得日益融合。"
-    }
-  },
-  "pending": {
+    },
     "43165694": {
-      "title": "GATOR aid to the rescue."
+      "title": "GATOR aid to the rescue.",
+      "title_zh": "GATOR 援助来拯救。"
     },
     "43165656": {
-      "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease."
+      "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease.",
+      "title_zh": "在mTORC1介导的疾病中将癫痫和认知功能障碍的分子起源解耦。"
     },
     "43166161": {
-      "title": "Caregiver burden in patients with developmental and epileptic encephalopathy: A scoping review."
+      "title": "Caregiver burden in patients with developmental and epileptic encephalopathy: A scoping review.",
+      "title_zh": "发育性和癫痫性脑病患者的照护者负担：范围综述。"
     },
     "43166160": {
-      "title": "Effectiveness of psychological interventions on the burden of care among caregivers of children with seizure disorders at Abeokuta, Nigeria."
+      "title": "Effectiveness of psychological interventions on the burden of care among caregivers of children with seizure disorders at Abeokuta, Nigeria.",
+      "title_zh": "心理干预对尼日利亚阿贝奥库塔癫痫患儿照护者照护负担的影响。"
     },
     "43166005": {
-      "title": "A post hoc analysis of real-world data from the BRITOBA study: Effectiveness, tolerability, and quality of life in adult patients on one concomitant antiseizure medication at brivaracetam initiation."
+      "title": "A post hoc analysis of real-world data from the BRITOBA study: Effectiveness, tolerability, and quality of life in adult patients on one concomitant antiseizure medication at brivaracetam initiation.",
+      "title_zh": "BRITOBA研究中真实世界数据的事后分析：在开始使用比非司他胺时正在接受一种伴随抗癫痫药物的成年患者的有效性、耐受性和生活质量。"
     },
     "43165992": {
-      "title": "An energy-efficient asynchronous BCI via sequential LFP-spike processing."
+      "title": "An energy-efficient asynchronous BCI via sequential LFP-spike processing.",
+      "title_zh": "通过顺序LFP-尖峰处理实现的节能异步BCI。"
     },
     "43163963": {
-      "title": "Beta Oscillations as a Mechanistic Target for Predictive Processing Deficits in Psychosis."
+      "title": "Beta Oscillations as a Mechanistic Target for Predictive Processing Deficits in Psychosis.",
+      "title_zh": "β振荡作为精神病中预测性加工缺陷的机制靶点。"
     },
     "43161411": {
-      "title": "Innovation without equitable access: lessons from spinal muscular atrophy."
+      "title": "Innovation without equitable access: lessons from spinal muscular atrophy.",
+      "title_zh": "缺乏公平可及性的创新：来自脊髓性肌萎缩症的教训。"
     },
     "43161410": {
-      "title": "Reply to 'Innovation without equitable access: lessons from spinal muscular atrophy'."
+      "title": "Reply to 'Innovation without equitable access: lessons from spinal muscular atrophy'.",
+      "title_zh": "对“缺乏公平可及性的创新：脊髓性肌萎缩症的教训”的回应。"
     },
     "43161449": {
-      "title": "The input-output connectivity of the cortico-thalamic-basal ganglia network and its molecular underpinnings."
+      "title": "The input-output connectivity of the cortico-thalamic-basal ganglia network and its molecular underpinnings.",
+      "title_zh": "皮质-丘脑-基底神经节网络的输入-输出连接及其分子基础。"
     }
-  }
+  },
+  "pending": {}
 }
