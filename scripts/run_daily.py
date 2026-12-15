@@ -275,6 +275,8 @@ def render_html(report, groups):
             meta_html += '<br>发表形式：' + esc(p.get('publication_label', '待核对'))
             meta_html += '<br>研究取向（自动）：' + esc(p.get('research_orientation', '待判定'))
             meta_html += '<br>主题标签：' + esc('、'.join(p.get('topic_tags', [])))
+            if p.get('eeg_learning_tags'):
+                meta_html += '<br>电生理学习：' + esc('、'.join(p['eeg_learning_tags']))
             meta_html += '<br>中科院分区：' + esc(p.get('cas_partition', '待核验'))
             meta_html += '<br>JCR分区：' + esc(p.get('jcr_quartile', '待核验'))
             if p.get('journal_partition_note'):
@@ -399,6 +401,8 @@ def candidate_markdown(report, heading='每周文献候选', scope='不限期刊
             lines.append('   分区补充说明：'+paper['journal_partition_note'])
         lines.append('   研究取向（自动）：'+paper.get('research_orientation', '待判定'))
         lines.append('   主题标签：'+'、'.join(paper.get('topic_tags', [])))
+        if paper.get('eeg_learning_tags'):
+            lines.append('   电生理学习：'+'、'.join(paper['eeg_learning_tags']))
         lines.append('')
     return '\n'.join(lines)
 

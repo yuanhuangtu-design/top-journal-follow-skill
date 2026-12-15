@@ -1,13 +1,14 @@
 """Conservative reading labels from metadata; no model/API calls or journal heuristics."""
 import re
+from eeg_learning import FIELD as LEARNING_FIELD, learning_tags
 
-VERSION = '2026-12-01-v1'
+VERSION = '2026-12-16-eeg-v1'
 ORIENTATION_FIELD = '研究取向（自动）'
 TOPICS_FIELD = '主题标签（自动）'
 ORIENTATIONS = ('基础机制', '临床应用', '方法技术', '转化／混合', '待判定')
 TOPICS = ('癫痫', '视觉与上丘', '脑机接口', '闭环神经调控', '神经记录与分析方法', '神经科学综述与观点', '神经兴奋性机制')
 GROUP_TOPICS = {'A': '癫痫', 'B1': '癫痫', 'B2': '癫痫', 'ER': '癫痫',
-                'C': '神经记录与分析方法', 'M': '神经记录与分析方法',
+                'EP': '神经记录与分析方法', 'C': '神经记录与分析方法', 'M': '神经记录与分析方法',
                 'D': '闭环神经调控', 'BCI': '脑机接口', 'V': '视觉与上丘', 'R': '神经科学综述与观点', 'E': '神经兴奋性机制'}
 
 
@@ -69,7 +70,8 @@ def classify(paper):
         evidence = ['题名／摘要不足以可靠判断主要研究目的，待人工判定']
     if not content.strip():
         tags = {GROUP_TOPICS[g] for g in groups if g in GROUP_TOPICS}
-    return {'research_orientation': orientation, 'orientation_evidence': evidence,
+    return {'eeg_learning_tags': learning_tags(paper),
+            'research_orientation': orientation, 'orientation_evidence': evidence,
             'classification_version': VERSION, 'topic_tags': [t for t in TOPICS if t in tags]}
 
 
@@ -88,4 +90,6 @@ def classification_fields(paper, fields):
         values[ORIENTATION_FIELD] = result['research_orientation']
     if fields.get(TOPICS_FIELD) == 4 and result['topic_tags']:
         values[TOPICS_FIELD] = result['topic_tags']
+    if fields.get(LEARNING_FIELD) == 4 and result['eeg_learning_tags']:
+        values[LEARNING_FIELD] = result['eeg_learning_tags']
     return values
