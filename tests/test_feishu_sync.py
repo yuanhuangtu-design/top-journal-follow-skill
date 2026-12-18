@@ -51,6 +51,50 @@ class SyncTests(unittest.TestCase):
         self.assertEqual(client.writes[0][0], 'POST')
         self.assertEqual(json.loads(self.path.read_text())['papers'], [])
 
+    def test_community_column_matches_live_spelling_and_keeps_first_eight(self):
+        paper = {'pmid': '2', 'first_seen': '2026-12-18',
+                 'authors': ['Team'] + ['Author %d' % i for i in range(1, 10)]}
+        for name in ('作者（Community）', '作者（community）', '作者(Community)', '作者'):
+            with self.subTest(name=name):
+                fields = {'作者': 1, name: 1, '通讯作者': 1}
+                self.assertEqual(paper_fields(paper, fields),
+                                 {name: '；'.join(paper['authors'][:8])})
+        self.assertEqual(paper_fields({**paper, 'authors': []}, {'作者（Community）': 1}), {})
+        self.assertEqual(paper_fields(paper, {'作者（Community）': 4, '通讯作者': 1}), {})
+
+    def test_author_sync_preserves_existing_values_and_verifies_new_ones(self):
+        client = FakeFeishu()
+        name = '作者（Community）'
+        client.records['1']['fields'][name] = '人工整理'
+        for p in self.report['papers']:
+            p['authors'] = ['Wang J', 'Study Group']
+        with patch.object(client, 'snapshot', side_effect=lambda: ({name: 1, 'PMID': 1},
+                                                                  copy.deepcopy(client.records))):
+            _, _, diag = sync(self.report, self.path, lambda: client)
+        self.assertTrue(diag['verified'])
+        self.assertEqual(diag['authors_verified'], 1)
+        self.assertEqual(client.records['1']['fields'][name], '人工整理')
+        self.assertEqual(client.records['2']['fields'][name], 'Wang J；Study Group')
+
+    def test_unrecognized_author_column_retains_pending_before_create(self):
+        client = FakeFeishu()
+        self.report['papers'][1]['authors'] = ['Li J']
+        _, _, diag = sync(self.report, self.path, lambda: client)
+        self.assertEqual(diag['code'], 'author_text_field_missing')
+        self.assertFalse(client.writes)
+        self.assertIn('2', [p['pmid'] for p in json.loads(self.path.read_text())['papers']])
+
+    def test_silent_author_loss_is_not_reported_as_success(self):
+        client = FakeFeishu()
+        self.report['papers'][1]['authors'] = ['Li J']
+        with patch.object(client, 'snapshot', side_effect=[
+                ({'作者（Community）': 1, 'PMID': 1}, client.records),
+                ({'作者（Community）': 1, 'PMID': 1}, {'2': {'fields': {'PMID': '2'}}})]):
+            _, _, diag = sync(self.report, self.path, lambda: client)
+        self.assertFalse(diag['verified'])
+        self.assertEqual(diag['code'], 'author_readback_mismatch')
+        self.assertEqual(json.loads(self.path.read_text())['papers'][0]['pmid'], '2')
+
     def test_timeout_after_server_save_is_not_retried_or_duplicated(self):
         client = FakeFeishu()
         client.ambiguous = True

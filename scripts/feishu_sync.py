@@ -4,6 +4,7 @@ import json
 import os
 import re
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -127,18 +128,38 @@ class Feishu:
         return fields, records
 
 
+def author_field(fields):
+    """Prefer Community, preserving the exact spelling returned by Feishu."""
+    if fields.get('作者（Community）') == 1:
+        return '作者（Community）'
+    matches = [name for name, kind in fields.items()
+               if kind == 1 and unicodedata.normalize('NFKC', name).strip().casefold() == '作者(community)']
+    if len(matches) > 1:
+        raise SyncError('ambiguous_author_fields')
+    if matches:
+        return matches[0]
+    return '作者' if fields.get('作者') == 1 else None
+
+
+def author_text(paper):
+    return '；'.join((paper.get('authors') or [])[:8]).strip('； ')
+
+
 def paper_fields(paper, fields):
     rankings = paper_rankings(paper)
     stamp = int(datetime.strptime(paper['first_seen'], '%Y-%m-%d').replace(
         tzinfo=timezone(timedelta(hours=8))).timestamp() * 1000)
     values = {'PMID': paper['pmid'], '标题': paper.get('title', ''), '期刊': paper.get('journal', ''),
-        '作者': '；'.join(paper.get('authors', [])[:8]), 'DOI': paper.get('doi', ''),
+        'DOI': paper.get('doi', ''),
         '英文摘要': paper.get('abstract', ''), '命中检索': '、'.join(paper.get('hit_group_labels') or paper.get('hit_groups', [])),
         '优先级': paper.get('priority', '浏览'), '相关度得分': paper.get('relevance_score', 0),
         '日报日期': stamp, '首次发现日期': stamp, '已读': False,
         '发表形式（自动）': paper.get('publication_label', ''),
         '中科院分区': rankings['cas_partition'], 'JCR分区': rankings['jcr_quartile'],
         '分区补充说明': rankings.get('journal_partition_note', '')}
+    name = author_field(fields)
+    if name:
+        values[name] = author_text(paper)
     for source, target in [('title_zh', '中文标题'), ('abstract_zh', '中文摘要')]:
         translated = paper.get(source, '')
         if translated and len(re.findall(r'[\u4e00-\u9fff]', translated)) / len(translated) >= .15:
@@ -298,6 +319,10 @@ def sync(report, pending_path=None, client_factory=Feishu):
             if fields.get('中科院分区') != 1 or fields.get('JCR分区') != 1:
                 raise SyncError('ranking_text_fields_missing')
         needed = [paper for pmid, paper in pending.items() if pmid not in existing]
+        author_column = author_field(fields)
+        if required and not author_column and any(author_text(p) for p in needed):
+            raise SyncError('author_text_field_missing')
+        diag['author_field'] = author_column
         diag.update(expected=len(needed), dedup_skipped=len(pending) - len(needed))
         save(path, {'papers': needed})
         diag['stage'] = 'create'
@@ -308,6 +333,12 @@ def sync(report, pending_path=None, client_factory=Feishu):
                 {'records': [{'fields': paper_fields(paper, fields)} for paper in batch]})
         diag['stage'] = 'verify'
         _, after = client.snapshot() if needed else (fields, existing)
+        if author_column:
+            expected_authors = {p['pmid']: author_text(p) for p in needed if author_text(p)}
+            if any(text(after[pmid]['fields'].get(author_column)) != expected
+                   for pmid, expected in expected_authors.items() if pmid in after):
+                raise SyncError('author_readback_mismatch')
+            diag['authors_verified'] = sum(pmid in after for pmid in expected_authors)
         diag['stage'] = 'fill_classifications'
         diag['classifications_updated'] = len(fill_blank_classifications(client, fields, after, list(pending.values())))
         if os.environ.get('FEISHU_FILL_MISSING_RANKINGS', '').lower() == 'true':
