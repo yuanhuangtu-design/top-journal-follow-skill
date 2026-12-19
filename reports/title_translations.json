@@ -2687,62 +2687,79 @@
     "43199593": {
       "title": "Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery.",
       "title_zh": "用于在中枢神经系统和外周时空控制催产素信号传导的光药理学工具。"
-    }
-  },
-  "pending": {
+    },
     "43207585": {
-      "title": "UBA5-ORP8 bridges UFMylation and lipophagy to suppress seizure susceptibility in epilepsy."
+      "title": "UBA5-ORP8 bridges UFMylation and lipophagy to suppress seizure susceptibility in epilepsy.",
+      "title_zh": "UBA5-ORP8桥接UFMylation和脂质自噬，以抑制癫痫中的癫痫发作易感性。"
     },
     "43211110": {
-      "title": "Perampanel in refractory and super-refractory status epilepticus: Timing, exposure, and patient selection."
+      "title": "Perampanel in refractory and super-refractory status epilepticus: Timing, exposure, and patient selection.",
+      "title_zh": "吡拉西坦在难治性和超难治性癫痫持续状态中的应用：时机、用药和患者选择。"
     },
     "43210992": {
-      "title": "Cytokine profiling and NLRP3 inflammasome function in post-acute phase of febrile infection-related epilepsy syndrome."
+      "title": "Cytokine profiling and NLRP3 inflammasome function in post-acute phase of febrile infection-related epilepsy syndrome.",
+      "title_zh": "发热性感染相关癫痫综合征急性期后细胞因子谱分析和NLRP3炎性体功能。"
     },
     "43210974": {
-      "title": "Deep learning-based reduction of ambulatory false alarms in wrist-worn convulsive seizure detection: A dual day-night strategy."
+      "title": "Deep learning-based reduction of ambulatory false alarms in wrist-worn convulsive seizure detection: A dual day-night strategy.",
+      "title_zh": "基于深度学习的腕部佩戴式癫痫发作检测器中动态监测假警报的减少：双重昼夜策略。"
     },
     "43210971": {
-      "title": "Recalibrating the QOLIE-31 for functional/dissociative seizures."
+      "title": "Recalibrating the QOLIE-31 for functional/dissociative seizures.",
+      "title_zh": "重新校准QOLIE-31，用于评估功能性/分离性癫痫发作。"
     },
     "43210958": {
-      "title": "Diagnostic value of auras in focal epilepsy."
+      "title": "Diagnostic value of auras in focal epilepsy.",
+      "title_zh": "先兆在局灶性癫痫中的诊断价值。"
     },
     "43205211": {
-      "title": "Automatic segmentation of tubers from T1-weighted and FLAIR MRI with target oversampling and extensive data augmentation."
+      "title": "Automatic segmentation of tubers from T1-weighted and FLAIR MRI with target oversampling and extensive data augmentation.",
+      "title_zh": "通过目标过采样和大量数据增强，对T1加权和FLAIR MRI中的结节进行自动分割。"
     },
     "43205189": {
-      "title": "Prevalence and clinical characterization of epilepsy among adolescents in Western Sri Lanka: A school-based cross-sectional study."
+      "title": "Prevalence and clinical characterization of epilepsy among adolescents in Western Sri Lanka: A school-based cross-sectional study.",
+      "title_zh": "斯里兰卡西部青少年癫痫的患病率和临床特征：一项基于学校的横断面研究。"
     },
     "43211177": {
-      "title": "Prior Scene Context Shapes the Neural Dynamics of Face Detection."
+      "title": "Prior Scene Context Shapes the Neural Dynamics of Face Detection.",
+      "title_zh": "先前的场景背景塑造了人脸检测的神经动力学。"
     },
     "43207501": {
-      "title": "Optimal calibration of the endpoint-corrected Hilbert transform."
+      "title": "Optimal calibration of the endpoint-corrected Hilbert transform.",
+      "title_zh": "端点校正希尔伯特变换的最佳校准。"
     },
     "43207030": {
-      "title": "Neuromorphic brain-computer interfaces for clinical translation: from energy-efficient computing to bio-integrated closed-loop neural systems."
+      "title": "Neuromorphic brain-computer interfaces for clinical translation: from energy-efficient computing to bio-integrated closed-loop neural systems.",
+      "title_zh": "用于临床转化的神经形态脑机接口：从高能效计算到生物集成闭环神经系统。"
     },
     "43204901": {
-      "title": "Structure-guided diffusion model for EEG-based visual cognition reconstruction."
+      "title": "Structure-guided diffusion model for EEG-based visual cognition reconstruction.",
+      "title_zh": "用于基于脑电图的视觉认知重建的结构引导扩散模型。"
     },
     "43206519": {
-      "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors."
+      "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors.",
+      "title_zh": "用于近零应变系数可拉伸金电子器件的真空加工有机水凝胶。"
     },
     "43205761": {
-      "title": "Structured network representation of EEG-based brain state transition dynamics under acupuncture stimulation."
+      "title": "Structured network representation of EEG-based brain state transition dynamics under acupuncture stimulation.",
+      "title_zh": "针刺刺激下基于脑电图的脑状态转换动态的结构化网络表示。"
     },
     "43205544": {
-      "title": "Rewiring the injured cord: integrating bioengineered delivery and neuromodulation for spinal cord repair."
+      "title": "Rewiring the injured cord: integrating bioengineered delivery and neuromodulation for spinal cord repair.",
+      "title_zh": "重塑受损脊髓：将生物工程递送与神经调节相结合，以实现脊髓修复。"
     },
     "43209086": {
-      "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex."
+      "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex.",
+      "title_zh": "运动状态选择性地增强了初级视觉皮层中致敏神经元的活动。"
     },
     "43206231": {
-      "title": "Border immune cells shape brain function and protection."
+      "title": "Border immune cells shape brain function and protection.",
+      "title_zh": "边界免疫细胞塑造大脑功能和保护。"
     },
     "43210866": {
-      "title": "Hierarchical connectivity, not local NMDA receptor density, dominates the emergence of distributed working memory in the human cortex."
+      "title": "Hierarchical connectivity, not local NMDA receptor density, dominates the emergence of distributed working memory in the human cortex.",
+      "title_zh": "分层连接性（而非局部NMDA受体密度）主导着人类大脑皮层中分布式工作记忆的出现。"
     }
-  }
+  },
+  "pending": {}
 }

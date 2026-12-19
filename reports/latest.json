@@ -4,7 +4,7 @@
     "target_edat": "2026-12-18",
     "pipeline": "PubMed E-utilities",
     "source": "NCBI PubMed（GitHub Actions 定时抓取）",
-    "generated_at": "2026-12-19 00:41:57",
+    "generated_at": "2026-12-19 02:19:34",
     "strategy_version": "2026-12-01-neuroscience-topics-v1",
     "priority_note": "自动相关度仅作推荐；必读由读者判断",
     "search_complete": true,
@@ -23,47 +23,28 @@
       "pending": 35
     },
     "title_translation_diag": {
-      "status": "partial",
-      "missing_title_pmids": [
-        "43207585",
-        "43211110",
-        "43210992",
-        "43210974",
-        "43210971",
-        "43210958",
-        "43205211",
-        "43205189",
-        "43211177",
-        "43207501",
-        "43207030",
-        "43204901",
-        "43206519",
-        "43205761",
-        "43205544",
-        "43209086",
-        "43206231",
-        "43210866"
-      ],
-      "pending_titles": 18,
-      "cached_titles": 672
+      "status": "ok",
+      "missing_title_pmids": [],
+      "pending_titles": 0,
+      "cached_titles": 690
     },
     "feishu_diag": {
-      "status": "ok",
+      "status": "empty",
       "stage": "complete",
       "searched": 52,
-      "created": 18,
-      "expected": 18,
+      "created": 0,
+      "expected": 0,
       "verified": true,
       "candidates": 52,
       "author_field": "作者（Community）",
-      "dedup_skipped": 34,
-      "authors_verified": 18,
+      "dedup_skipped": 52,
+      "authors_verified": 0,
       "classifications_updated": 0,
       "rankings_updated": 0,
-      "titles_updated": 0,
-      "missing_titles": 18,
+      "titles_updated": 18,
+      "missing_titles": 0,
       "closed_loop_papers": 160,
-      "closed_loop_missing_titles": 5,
+      "closed_loop_missing_titles": 0,
       "pending": 0
     }
   },
@@ -297,7 +278,7 @@
       "index": 1,
       "pmid": "43207585",
       "title": "UBA5-ORP8 bridges UFMylation and lipophagy to suppress seizure susceptibility in epilepsy.",
-      "title_zh": "",
+      "title_zh": "UBA5-ORP8桥接UFMylation和脂质自噬，以抑制癫痫中的癫痫发作易感性。",
       "journal": "Brain : a journal of neurology",
       "iso_journal": "Brain",
       "authors": [
@@ -321,7 +302,7 @@
       "first_seen": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43207585/",
       "abstract": "Dysregulated lipid metabolism is increasingly implicated in epileptogenesis, but the mechanisms linking lipid homeostasis to neuronal hyperexcitability remain poorly defined. Here, we investigated whether UBA5, the E1-activating enzyme of the UFMylation pathway, regulates seizure susceptibility through lipid-droplet (LD) homeostasis. Using kainic acid (KA)-based in vivo and in vitro models, human temporal lobe epilepsy tissue, AAV-mediated gene manipulation, electroencephalography, proteomics, and whole-cell patch-clamp recording, we examined the relationship among UBA5, UFMylation, neuronal lipid homeostasis, and seizure susceptibility. UBA5 expression was reduced in human temporal lobe epilepsy tissue and in experimental epilepsy models. In mice, UBA5 knockdown increased seizure susceptibility, whereas UBA5 overexpression reduced chronic seizure burden. UBA5 deficiency promoted neuronal LD accumulation, redox imbalance, reactive oxygen species (ROS) accumulation, lipid peroxidation, and apoptosis. It was also associated with more pronounced lipid/redox abnormalities and impaired inhibitory function in parvalbumin-positive (PV+) interneurons. Mechanistically, we identified oxysterol-binding protein-like 8 (ORP8) as a UFMylation substrate. UBA5-dependent UFMylation of ORP8 at K721, K723, K781, and K845 limited ORP8 polyubiquitination and proteasomal degradation. A UFMylation-deficient ORP8-4R mutant showed reduced stability and failed to restore LD-directed lipophagic flux or fully suppress lipid peroxidation and apoptosis. ORP8 knockdown also attenuated the protective effects of UBA5 overexpression in vitro and in vivo. Together, these findings identify UBA5-dependent ORP8 UFMylation as a mechanism coupling protein stability to LD-directed lipophagy, neuronal lipid/redox homeostasis, and seizure susceptibility, providing a mechanistic basis for future therapeutic investigation.",
-      "abstract_zh": "",
+      "abstract_zh": "脂质代谢失调与癫痫发生的关系日益密切，但将脂质稳态与神经元过度兴奋联系起来的机制仍未得到明确阐明。本文中，我们研究了UFMylation途径的E1活化酶UBA5是否通过脂滴（LD）稳态来调节癫痫发作易感性。使用基于海人藻酸（KA）的体内和体外模型、人颞叶癫痫组织、AAV介导的基因m\n通过行为学、脑电图、蛋白质组学和全细胞膜片钳记录，我们研究了UBA5、UFMylation、神经元脂质稳态和癫痫发作易感性之间的关系。在人颞叶癫痫组织和实验性癫痫模型中，UBA5的表达降低。在小鼠中，UBA5敲低增加了癫痫发作易感性，而UBA5过表达则减轻了慢性癫痫发作负担。UBA5缺陷促进了神经元\nl LD积累、氧化还原失衡、活性氧（ROS）积累、脂质过氧化和细胞凋亡。它还与小清蛋白阳性（PV+）中间神经元中更明显的脂质/氧化还原异常和抑制功能受损相关。在机制上，我们鉴定出羟甾醇结合蛋白样蛋白8（ORP8）是UFMylation底物。ORP8在K721、K723、K781和K845位点的UBA5依赖性UFMylation限制了ORP8的多聚泛素化\n和蛋白酶体降解。UFMylation缺陷型ORP8-4R突变体的稳定性降低，并且无法恢复LD导向的脂自噬通量，也无法完全抑制脂质过氧化和细胞凋亡。ORP8敲低还削弱了UBA5过表达在体外和体内所产生的保护作用。综上所述，这些发现确定了UBA5依赖性ORP8 UFMylation是一种将蛋白质稳定性与LD导向性脂自噬、神经元脂质/红\n氧化稳态和癫痫发作易感性，为未来的治疗研究提供了机制基础。",
       "hit_groups": [
         "A",
         "E"
@@ -378,7 +359,7 @@
       "first_seen": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204790/",
       "abstract": "Subacute onset of progressive ataxia and seizures in pediatric patients require diligent histories, a broad differential, and appropriate imaging. We report a 14-year-old male with Angelman syndrome, duplication of 1q21.1q21.2, and epilepsy who presented with breakthrough seizures after a febrile illness followed by 1 month of gradual worsening of baseline gait imbalance. Neurologic examination revealed lower extremity hyperreflexia, significant ataxia, and irritability greater than his baseline. Brain and spinal cord MRI with and without contrast were notable for too numerous to count small foci of enhancement with associated larger foci of T2/FLAIR signal abnormality throughout cerebral and cerebellar hemispheres and spinal cord. Initial CSF findings were notable for mild pleocytosis with 21 white blood cells/mcL, 87% lymphocytes, and elevated oligoclonal bands. Initial infectious testing was reassuring. He was initially treated with high-dose IV methylprednisolone with oral taper with some reported improvement in gait imbalance. After 8 weeks, repeat imaging showed progression of multifocal T2/FLAIR hyperintense lesions and contrast enhancing innumerable punctate foci prompting the clinical team to reevaluate the differential. In the face of diagnostic uncertainty, this case highlights the usefulness of a stepwise diagnostic approach, while maintaining an open differential to diagnose a rare disease process in a medically complex pediatric patient.",
-      "abstract_zh": "",
+      "abstract_zh": "对于儿童患者亚急性起病的进行性共济失调和癫痫，需要仔细询问病史、进行广泛的鉴别诊断并采用适当的影像学检查。我们报告了一名14岁男性患者，患有天使人综合征、1q21.1q21.2重复和癫痫，该患者在发热性疾病后出现突破性癫痫发作，随后1个月内基线步态不稳逐渐恶化。神经系统检查显示下肢反射亢进，显著\n共济失调，以及比基线更严重的易激惹。有和无造影剂的脑和脊髓MRI显示，整个大脑半球、小脑半球和脊髓中存在大量无法计数的强化小灶，伴有T2/FLAIR信号异常的较大灶。初始脑脊液检查结果显示轻度细胞增多，白细胞计数为21个/mcL，淋巴细胞占87%，寡克隆带升高。初始感染性检查\n令人放心。他最初接受大剂量静脉注射甲泼尼龙治疗，并逐渐减量至口服，据报道步态不稳有所改善。8周后，影像学复查显示多发性T2/FLAIR高信号病灶进展，且有无数强化点状病灶，这促使临床团队重新评估鉴别诊断。面对诊断不确定性，本病例凸显了逐步诊断方法的实用性，\n方法，同时保持开放的鉴别诊断，以诊断一名存在复杂医疗问题的儿科患者的罕见疾病过程。",
       "hit_groups": [
         "A"
       ],
@@ -430,7 +411,7 @@
       "first_seen": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204704/",
       "abstract": "Altered polyamine metabolism reduces the effectiveness of common antiseizure medicines.",
-      "abstract_zh": "",
+      "abstract_zh": "多胺代谢的改变会降低常见抗癫痫药物的有效性。",
       "hit_groups": [
         "A"
       ],
@@ -508,7 +489,7 @@
       "first_seen": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204674/",
       "abstract": "Epilepsy affects >65 million people worldwide, and seizures remain uncontrolled by medication in about 30% of patients. In this study, we identified altered polyamine metabolism as a mechanism underlying resistance to widely used antiseizure drugs targeting sodium (Na+) channels. Reduced expression of spermine synthase (SMS) caused accumulation of the metabolite N1-acetylspermidine, which interfered with drug binding to voltage-gated Na+ channels and thereby diminished inhibitory effects. Restoring SMS expression reinstated drug sensitivity in human and mouse models. These findings reveal an unexpected link between cellular metabolism and the molecular action of antiseizure drugs and show how metabolic changes can render an established therapeutic target drug resistant. Targeting this mechanism may provide a strategy for restoring treatment responsiveness in pharmacoresistant epilepsy.",
-      "abstract_zh": "",
+      "abstract_zh": "癫痫影响着全球超过6500万人，约30%的患者的癫痫发作仍无法通过药物控制。在本研究中，我们确定了多胺代谢的改变是导致对靶向钠（Na+）通道的常用抗癫痫药物产生耐药性的机制。亚精胺合酶（SMS）表达降低导致代谢物N1-乙酰基亚精胺的积累，从而干扰药物与电压门控Na +通道的结合。\n从而削弱了抑制作用。在人和小鼠模型中，恢复SMS表达可使药物敏感性恢复。这些发现揭示了细胞代谢与抗癫痫药物分子作用之间存在意想不到的联系，并表明代谢变化如何使既定的治疗靶点产生耐药性。靶向这一机制可能为恢复耐药性癫痫的治疗反应提供一种策略。",
       "hit_groups": [
         "A"
       ],
@@ -568,7 +549,7 @@
       "first_seen": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43199454/",
       "abstract": "Although endogenous cell competition safeguards embryonic development by eliminating unfit cells, the intrinsic origins of unfitness remain unclear. Here, zebrafish whole-genome sequencing and imaging reveal that endogenous cell competition removes cells with spontaneous de novo mutations in key developmental signalling pathways and in human disease-associated genes, such as those associated with Alzheimer's disease, epilepsy, autism, and premature aging. These mutations arise frequently during normal development but are efficiently eliminated under physiological conditions, thereby preventing the clonal expansion of harmful cells. However, environmental pH stress induces aberrant Ca2+ influx and disrupts this surveillance, allowing mutant cells to persist and resulting in tissue mispatterning and morphological defects. Forced Ca2+ influx alone is sufficient to disrupt cell competition. Our findings establish endogenous cell competition as an intercellular communication-dependent genome quality-control mechanism that removes pathogenic mutant cells before clonal expansion. This link between developmental robustness, environmental stress, and mosaic genetic disorders highlights how intrinsic mutations and extrinsic stressors together shape disease susceptibility across the lifespan.",
-      "abstract_zh": "",
+      "abstract_zh": "虽然内源性细胞竞争通过消除不适宜细胞来保障胚胎发育，但不适宜性的内在起源仍不清楚。本文通过斑马鱼全基因组测序和成像揭示，内源性细胞竞争会消除在关键发育信号通路和人类疾病相关基因（如与阿尔茨海默病、癫痫、自闭症和早产相关的基因）中存在自发性新发突变的细胞。\n衰老。这些突变在正常发育过程中经常发生，但在生理条件下会被有效消除，从而防止有害细胞的克隆扩增。然而，环境pH值应激会诱导异常的Ca2+内流，并破坏这种监测，使突变细胞得以存活，从而导致组织形态异常和形态缺陷。仅Ca2+的强制性内流就足以破坏细胞竞争。\n我们的研究结果证实，内源性细胞竞争是一种依赖细胞间通讯的基因组质量控制机制，它在克隆扩增之前就能清除致病性突变细胞。发育稳健性、环境应激和镶嵌遗传性疾病之间的这种联系凸显了内在突变和外在应激因素如何共同影响个体在整个生命周期中的疾病易感性。",
       "hit_groups": [
         "A"
       ],
@@ -701,7 +682,7 @@
       "index": 8,
       "pmid": "43211110",
       "title": "Perampanel in refractory and super-refractory status epilepticus: Timing, exposure, and patient selection.",
-      "title_zh": "",
+      "title_zh": "吡拉西坦在难治性和超难治性癫痫持续状态中的应用：时机、用药和患者选择。",
       "journal": "Epilepsia open",
       "iso_journal": "Epilepsia Open",
       "authors": [
@@ -720,7 +701,7 @@
       "first_seen": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43211110/",
       "abstract": "Perampanel is used off-label in refractory and super-refractory status epilepticus on a mechanistic rationale: experimental status epilepticus removes synaptic γ-aminobutyric acid type A (GABA-A) receptors and increases surface expression of calcium-permeable α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) receptors. This critical review appraises the preclinical and clinical evidence and separates established findings from unanswered questions. Each clinical report was re-extracted for treatment latency, route, dose, severity score, measured concentration, and concurrent therapy. Cessation attributed to perampanel ranged from 17% to 45% in neurocritical care cohorts, and a systematic review graded the certainty of evidence as very low. Perampanel was usually started days after onset, was given enterally, and was added to regimens that often included continuous anesthesia. In the five cohorts that compared them, latency did not differ significantly between responders and non-responders. Serum or plasma concentrations were measured in few patients and did not distinguish responders from non-responders in the two cohorts that compared them. In post-anoxic disease, resolution has been reported in patients selected by favorable prognostic indicators, including a multicenter cohort of combined ketamine and perampanel, whereas a randomized trial in comatose survivors of cardiac arrest showed that suppression of rhythmic and periodic electroencephalographic patterns did not improve neurological outcome. Three problems are therefore distinguished: treatment latency, inadequate or unmeasured exposure, and irreversible brain injury. They imply different measurements and different study designs, and they are confounded in every available cohort. The effect of perampanel has not been isolated, the concentration required for seizure termination is unknown, and no human data define an interval within which treatment must begin. A table links each open question to the measurement and design required to answer it. Earlier, exposure-guided treatment in patients selected by etiology and prognosis is a reasonable research question. It is not supported as a clinical strategy by current evidence. PLAIN LANGUAGE SUMMARY: Perampanel blocks a brain receptor that becomes more active during prolonged seizures, so it has been tried when standard drugs fail. Published reports suggest that seizures stop in roughly two to four of every ten treated patients, but the drug is usually given late, through a feeding tube, and together with other treatments, so its own effect is uncertain. This review separates three possible reasons for the modest results: late treatment, too little drug reaching the brain, and brain injury that cannot be reversed. It then sets out the studies needed to tell them apart.",
-      "abstract_zh": "",
+      "abstract_zh": "基于作用机制的原理，吡拉西坦被用于治疗难治性和超难治性癫痫持续状态的超适应证用药：实验性癫痫持续状态会消除突触γ-氨基丁酸A型（GABA-A）受体，并增加钙离子通透性α-氨基-3-羟基-5-甲基-4-异噁唑丙酸（AMPA）受体的表面表达。本篇述评对临床前和临床证据进行了评估，并将已确定的发现与未解答的问题\n问题。对每份临床报告重新提取了治疗延迟、给药途径、剂量、严重程度评分、测定浓度和伴随治疗的信息。在神经重症监护队列中，归因于吡拉西坦的癫痫发作停止率在17%至45%之间，一项系统综述将证据的确定性评定为非常低。吡拉西坦通常在发病数天后开始使用，经肠道给药，并添加到通常包括持续麻醉的方案中。在\n在对它们进行比较的五个队列中，缓解者和非缓解者之间的潜伏期没有显著差异。仅在少数患者中测量了血清或血浆浓度，在对它们进行比较的两个队列中，血清或血浆浓度并未区分出有应答者和无应答者。在缺氧后疾病中，据报道，具有良好预后指标的患者中出现了缓解，包括一项联合使用氯胺酮和吡拉西坦的多中心队列研究，其中\n一项针对心脏骤停昏迷幸存者的随机试验表明，抑制有节律和有周期的脑电图模式并不能改善神经系统结局。因此，可以区分出三个问题：治疗延迟、暴露不足或未测量以及不可逆的脑损伤。它们意味着不同的测量方法和不同的研究设计，并且在每个可用的队列中都存在混杂因素。吡拉西坦的作用\nl尚未被分离出来，终止癫痫发作所需的浓度尚不清楚，也没有人类数据确定必须开始治疗的时间间隔。下表将每个未决问题与回答该问题所需的测量和设计联系起来。此前，对于按病因和预后选定的患者，采用暴露导向治疗是一个合理的研究问题。当前证据不支持将其作为临床策略。通俗易懂的摘要：\n吡拉西坦阻断了一种在癫痫发作持续时间较长时会变得更加活跃的大脑受体，因此在标准药物无效时曾尝试使用该药。已发表的报告表明，每十名接受治疗的患者中约有两到四名患者的癫痫发作停止，但该药物通常是在后期通过喂食管与其他治疗药物一起给予的，因此其自身的效果尚不确定。本综述将效果不佳的可能原因归为三类：治疗过晚、\n很少有药物能到达大脑，且脑损伤是不可逆的。然后，文章阐述了区分这两种情况所需的研究。",
       "hit_groups": [
         "B1"
       ],
@@ -759,7 +740,7 @@
       "index": 9,
       "pmid": "43210992",
       "title": "Cytokine profiling and NLRP3 inflammasome function in post-acute phase of febrile infection-related epilepsy syndrome.",
-      "title_zh": "",
+      "title_zh": "发热性感染相关癫痫综合征急性期后细胞因子谱分析和NLRP3炎性体功能。",
       "journal": "Epilepsia open",
       "iso_journal": "Epilepsia Open",
       "authors": [
@@ -782,7 +763,7 @@
       "first_seen": "2026-12-19",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210992/",
       "abstract": "OBJECTIVE: Dysregulated inflammatory responses have been implicated in Febrile infection-related epilepsy syndrome (FIRES), and interleukin (IL)-1 blockade has shown clinical benefit in many patients. Activation of the nucleotide-binding oligomerization domain, leucine-rich repeat and pyrin domain-containing protein 3 (NLRP3) inflammasome promotes IL-1β maturation and secretion. We investigated whether innate immune cells from patients with FIRES show heightened responsiveness to lipopolysaccharide (LPS) stimulation or inflammasome activation in the post-acute stage of FIRES.\nMETHODS: Peripheral blood mononuclear cell-derived macrophages from four patients with prior FIRES and four age- and sex-matched healthy controls were stimulated with LPS and adenosine triphosphate (ATP) to induce canonical NLRP3 inflammasome activation. Cytokines were measured in serum and cell culture supernatants using a 48-plex immunoassay, and selected cytokine transcripts were quantified by RT-qPCR. Between-group differences were characterized using Cliff's delta (δ) and statistical significance was assessed using the Mann-Whitney U test.\nRESULTS: Patient-derived macrophages showed numerically higher LPS-induced responses for several proinflammatory cytokines and chemokines. Particularly large group differences were observed for MIP-1α (δ = 0.88), IFN-α2 (δ = 0.88), and TNF (δ = 0.63). Following ATP activation of LPS-primed macrophages, only small group differences were observed for IL-1β (δ = 0.25) and IL-18 (δ = 0.13) responses. After LPS stimulation, IL1RN expression was numerically lower in patient-derived macrophages than in controls (δ = -0.88). None of the between-group differences remained statistically significant after FDR correction.\nSIGNIFICANCE: In this exploratory cohort, patient-derived macrophages showed a pattern suggestive of increased innate immune responsiveness, while no clear evidence of inflammasome overactivation was observed. Confirmation in larger studies is warranted.\nPLAIN LANGUAGE SUMMARY: Febrile infection-related epilepsy syndrome (FIRES) is a rare and severe epilepsy disorder that may involve abnormal immune activation. We studied how macrophages from four patients responded to inflammatory stimulation several years after FIRES and measured inflammatory mediators in their blood, comparing the findings with healthy controls. The patients' macrophages showed signs of stronger inflammatory responses to bacterial stimulation, but we found no clear evidence of excessive NLRP3 inflammasome activation. These findings suggest that altered immune responsiveness may persist in some patients after FIRES, but larger studies are needed to confirm this.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：炎症反应失调与发热性感染相关癫痫综合征（FIRES）有关，白细胞介素（IL）-1阻断在许多患者中显示出临床获益。核苷酸结合寡聚化结构域、富含亮氨酸的重复序列和含吡啉结构域的蛋白3（NLRP3）炎性体的激活可促进IL-1β的成熟和分泌。我们研究了FIRES患者的先天免疫细胞是否\n在FIRES的急性期后阶段，对脂多糖（LPS）刺激或炎性体活化表现出更高的反应性。\n方法：使用LPS和三磷酸腺苷（ATP）刺激来自四名既往患有FIRES的患者和四名年龄和性别匹配的健康对照的外周血单核细胞衍生的巨噬细胞，以诱导经典NLRP3炎性体的活化。在血清和细胞培养上清液中测量细胞因子。\n使用48-plex免疫测定，并通过RT-qPCR对选定的细胞因子转录物进行定量。使用Cliff's delta (δ) 来表征组间差异，并使用Mann-Whitney U检验来评估统计学显著性。\n结果：对于几种促炎性细胞因子和趋化因子，患者来源的巨噬细胞表现出数值上更高的LPS诱导的反应。在MIP-1α (δ = 0.88)、IFN-γ (δ = 0.86)、IL-1β (δ = 0.85)、IL-6 (δ = 0.84)和IL-8 (δ = 0.83)方面观察到特别大的组间差异。\n-α2 (δ = 0.88)和TNF (δ = 0.63)。在LPS预处理的巨噬细胞经ATP激活后，仅观察到IL-1β（δ = 0.25）和IL-18（δ = 0.13）反应存在较小的组间差异。LPS刺激后，患者来源的巨噬细胞中IL1RN的表达在数值上低于对照组（δ = -0.88）。经过FDR校正后，组间差异均不再具有统计学显著性。\n意义：在这个探索性队列中，患者\nt来源的巨噬细胞表现出提示先天免疫反应性增强的模式，但未观察到炎症小体过度活化的明确证据。有必要在更大规模的研究中进行确认。\n通俗易懂的摘要：发热性感染相关癫痫综合征（FIRES）是一种罕见且严重的癫痫疾病，可能涉及异常的免疫激活。我们研究了四名患者的巨噬细胞对炎症刺激的反应。\n在FIRES发作数年后，我们测量了他们血液中的炎症介质，并将结果与健康对照组进行了比较。患者的巨噬细胞表现出对细菌刺激的炎症反应更强的迹象，但我们没有发现NLRP3炎性体过度活化的明确证据。这些发现表明，在FIRES发作后，一些患者的免疫反应性改变可能持续存在，但需要开展更大规模的研究来证实这一点。",
       "hit_groups": [
         "B1"
       ],
@@ -817,7 +798,7 @@
       "index": 10,
       "pmid": "43210974",
       "title": "Deep learning-based reduction of ambulatory false alarms in wrist-worn convulsive seizure detection: A dual day-night strategy.",
-      "title_zh": "",
+      "title_zh": "基于深度学习的腕部佩戴式癫痫发作检测器中动态监测假警报的减少：双重昼夜策略。",
       "journal": "Epilepsia",
       "iso_journal": "Epilepsia",
       "authors": [
@@ -884,7 +865,7 @@
       "index": 11,
       "pmid": "43210971",
       "title": "Recalibrating the QOLIE-31 for functional/dissociative seizures.",
-      "title_zh": "",
+      "title_zh": "重新校准QOLIE-31，用于评估功能性/分离性癫痫发作。",
       "journal": "Epilepsia",
       "iso_journal": "Epilepsia",
       "authors": [
@@ -940,7 +921,7 @@
       "index": 12,
       "pmid": "43210958",
       "title": "Diagnostic value of auras in focal epilepsy.",
-      "title_zh": "",
+      "title_zh": "先兆在局灶性癫痫中的诊断价值。",
       "journal": "Epilepsia open",
       "iso_journal": "Epilepsia Open",
       "authors": [
@@ -1002,7 +983,7 @@
       "index": 13,
       "pmid": "43205211",
       "title": "Automatic segmentation of tubers from T1-weighted and FLAIR MRI with target oversampling and extensive data augmentation.",
-      "title_zh": "",
+      "title_zh": "通过目标过采样和大量数据增强，对T1加权和FLAIR MRI中的结节进行自动分割。",
       "journal": "Seizure",
       "iso_journal": "Seizure",
       "authors": [
@@ -1069,7 +1050,7 @@
       "index": 14,
       "pmid": "43205189",
       "title": "Prevalence and clinical characterization of epilepsy among adolescents in Western Sri Lanka: A school-based cross-sectional study.",
-      "title_zh": "",
+      "title_zh": "斯里兰卡西部青少年癫痫的患病率和临床特征：一项基于学校的横断面研究。",
       "journal": "Epilepsy research",
       "iso_journal": "Epilepsy Res",
       "authors": [
@@ -2193,7 +2174,7 @@
       "index": 32,
       "pmid": "43211177",
       "title": "Prior Scene Context Shapes the Neural Dynamics of Face Detection.",
-      "title_zh": "",
+      "title_zh": "先前的场景背景塑造了人脸检测的神经动力学。",
       "journal": "Journal of neurophysiology",
       "iso_journal": "J Neurophysiol",
       "authors": [
@@ -2246,7 +2227,7 @@
       "index": 33,
       "pmid": "43207501",
       "title": "Optimal calibration of the endpoint-corrected Hilbert transform.",
-      "title_zh": "",
+      "title_zh": "端点校正希尔伯特变换的最佳校准。",
       "journal": "Journal of neural engineering",
       "iso_journal": "J Neural Eng",
       "authors": [
@@ -2300,7 +2281,7 @@
       "index": 34,
       "pmid": "43207030",
       "title": "Neuromorphic brain-computer interfaces for clinical translation: from energy-efficient computing to bio-integrated closed-loop neural systems.",
-      "title_zh": "",
+      "title_zh": "用于临床转化的神经形态脑机接口：从高能效计算到生物集成闭环神经系统。",
       "journal": "Journal of neuroengineering and rehabilitation",
       "iso_journal": "J Neuroeng Rehabil",
       "authors": [
@@ -2363,7 +2344,7 @@
       "index": 35,
       "pmid": "43204901",
       "title": "Structure-guided diffusion model for EEG-based visual cognition reconstruction.",
-      "title_zh": "",
+      "title_zh": "用于基于脑电图的视觉认知重建的结构引导扩散模型。",
       "journal": "Journal of neural engineering",
       "iso_journal": "J Neural Eng",
       "authors": [
@@ -2613,7 +2594,7 @@
       "index": 39,
       "pmid": "43206519",
       "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors.",
-      "title_zh": "",
+      "title_zh": "用于近零应变系数可拉伸金电子器件的真空加工有机水凝胶。",
       "journal": "Nature materials",
       "iso_journal": "Nat Mater",
       "authors": [
@@ -2682,7 +2663,7 @@
       "index": 40,
       "pmid": "43205761",
       "title": "Structured network representation of EEG-based brain state transition dynamics under acupuncture stimulation.",
-      "title_zh": "",
+      "title_zh": "针刺刺激下基于脑电图的脑状态转换动态的结构化网络表示。",
       "journal": "Neuroscience",
       "iso_journal": "Neuroscience",
       "authors": [
@@ -2740,7 +2721,7 @@
       "index": 41,
       "pmid": "43205544",
       "title": "Rewiring the injured cord: integrating bioengineered delivery and neuromodulation for spinal cord repair.",
-      "title_zh": "",
+      "title_zh": "重塑受损脊髓：将生物工程递送与神经调节相结合，以实现脊髓修复。",
       "journal": "Advanced drug delivery reviews",
       "iso_journal": "Adv Drug Deliv Rev",
       "authors": [
@@ -2908,7 +2889,7 @@
       "index": 44,
       "pmid": "43209086",
       "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex.",
-      "title_zh": "",
+      "title_zh": "运动状态选择性地增强了初级视觉皮层中致敏神经元的活动。",
       "journal": "eLife",
       "iso_journal": "Elife",
       "authors": [
@@ -2961,7 +2942,7 @@
       "index": 45,
       "pmid": "43206231",
       "title": "Border immune cells shape brain function and protection.",
-      "title_zh": "",
+      "title_zh": "边界免疫细胞塑造大脑功能和保护。",
       "journal": "Trends in neurosciences",
       "iso_journal": "Trends Neurosci",
       "authors": [
@@ -3162,7 +3143,7 @@
       "index": 49,
       "pmid": "43210866",
       "title": "Hierarchical connectivity, not local NMDA receptor density, dominates the emergence of distributed working memory in the human cortex.",
-      "title_zh": "",
+      "title_zh": "分层连接性（而非局部NMDA受体密度）主导着人类大脑皮层中分布式工作记忆的出现。",
       "journal": "Science advances",
       "iso_journal": "Sci Adv",
       "authors": [
