@@ -2689,5 +2689,60 @@
       "title_zh": "用于在中枢神经系统和外周时空控制催产素信号传导的光药理学工具。"
     }
   },
-  "pending": {}
+  "pending": {
+    "43207585": {
+      "title": "UBA5-ORP8 bridges UFMylation and lipophagy to suppress seizure susceptibility in epilepsy."
+    },
+    "43211110": {
+      "title": "Perampanel in refractory and super-refractory status epilepticus: Timing, exposure, and patient selection."
+    },
+    "43210992": {
+      "title": "Cytokine profiling and NLRP3 inflammasome function in post-acute phase of febrile infection-related epilepsy syndrome."
+    },
+    "43210974": {
+      "title": "Deep learning-based reduction of ambulatory false alarms in wrist-worn convulsive seizure detection: A dual day-night strategy."
+    },
+    "43210971": {
+      "title": "Recalibrating the QOLIE-31 for functional/dissociative seizures."
+    },
+    "43210958": {
+      "title": "Diagnostic value of auras in focal epilepsy."
+    },
+    "43205211": {
+      "title": "Automatic segmentation of tubers from T1-weighted and FLAIR MRI with target oversampling and extensive data augmentation."
+    },
+    "43205189": {
+      "title": "Prevalence and clinical characterization of epilepsy among adolescents in Western Sri Lanka: A school-based cross-sectional study."
+    },
+    "43211177": {
+      "title": "Prior Scene Context Shapes the Neural Dynamics of Face Detection."
+    },
+    "43207501": {
+      "title": "Optimal calibration of the endpoint-corrected Hilbert transform."
+    },
+    "43207030": {
+      "title": "Neuromorphic brain-computer interfaces for clinical translation: from energy-efficient computing to bio-integrated closed-loop neural systems."
+    },
+    "43204901": {
+      "title": "Structure-guided diffusion model for EEG-based visual cognition reconstruction."
+    },
+    "43206519": {
+      "title": "Vacuum-processable organohydrogel for stretchable gold electronics with near-zero gauge factors."
+    },
+    "43205761": {
+      "title": "Structured network representation of EEG-based brain state transition dynamics under acupuncture stimulation."
+    },
+    "43205544": {
+      "title": "Rewiring the injured cord: integrating bioengineered delivery and neuromodulation for spinal cord repair."
+    },
+    "43209086": {
+      "title": "The locomoting state selectively amplifies activity of sensitizing neurons in primary visual cortex."
+    },
+    "43206231": {
+      "title": "Border immune cells shape brain function and protection."
+    },
+    "43210866": {
+      "title": "Hierarchical connectivity, not local NMDA receptor density, dominates the emergence of distributed working memory in the human cortex."
+    }
+  }
 }
