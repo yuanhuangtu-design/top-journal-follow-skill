@@ -6947,6 +6947,37 @@
       "first_seen": "2026-12-24",
       "last_checked": "2026-12-24",
       "status": "cas_not_1"
+    },
+    "43221879": {
+      "group": "ASO",
+      "paper": {
+        "pmid": "43221879",
+        "title": "Developing genetic therapies for pediatric epilepsy: how far have we come?",
+        "authors": [
+          "Antinao Diaz J",
+          "Pauzuolyte V",
+          "Karda R"
+        ],
+        "journal": "Regenerative medicine",
+        "iso_journal": "Regen Med",
+        "issns": [
+          "1746-0751",
+          "1746-076X"
+        ],
+        "pubdate": "2026 12 21",
+        "doi": "10.1080/17460751.2026.2782185",
+        "abstract": "Genetic epilepsies, particularly developmental and epileptic encephalopathies (DEEs), are increasingly recognized as molecularly defined disorders for which conventional antiseizure medications rarely address the underlying cause. Advances in genomic diagnosis, viral vector engineering and nucleic acid therapeutics have created opportunities for disease-modifying treatment. This review summarizes progress in genetic therapies for pediatric epilepsies, focusing on the transition from preclinical proof-of-concept studies to clinical development. Multiple platforms are being investigated, including adeno-associated virus (AAV)-mediated gene replacement and gene regulation, antisense oligonucleotides (ASOs), RNA editing and emerging genome-editing approaches. Dravet syndrome provides the most advanced clinical example, with both the SCN1A-targeting ASO zorevunersen and AAV9-based gene-regulation therapy ETX101 progressing through clinical development. Programs targeting other genetic epilepsies, including GNAO1 and SLC13A5-related disorders, further demonstrate the expanding clinical landscape. In parallel, personalized \"n-of-1\" ASO and genome-editing approaches are providing potential treatment options for ultra-rare genetic disorders. Genetic medicines for pediatric epilepsy have progressed beyond experimental proof-of-concept. However, further clinical validation is required to establish their long-term efficacy and safety. Also, to determine their potential to provide durable disease-modifying treatments.",
+        "abstract_status": "available",
+        "publication_types": [
+          "Journal Article"
+        ],
+        "publication_label": "期刊论文（研究设计待核对）",
+        "related_articles": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43221879/"
+      },
+      "first_seen": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "status": "cas_unverified"
     }
   }
 }

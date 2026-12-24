@@ -47,6 +47,10 @@
     "EP": {
       "through": "2026-12-23",
       "fingerprint": "277fd5c18c8257eb5579004cb1152583f6209dbdd566a7543a239633ebcf199c"
+    },
+    "ASO": {
+      "through": "2026-12-23",
+      "fingerprint": "a7340661309aa7fc8c00c1c97af017de0a65d50f20e35b230e53c5924f327441"
     }
   }
 }
