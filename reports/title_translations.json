@@ -2939,6 +2939,82 @@
     "43223163": {
       "title": "Homeostatic plasticity: Hunting recalibrates juvenile cortex.",
       "title_zh": "稳态可塑性：狩猎重新校准幼年大脑皮层。"
+    },
+    "43233415": {
+      "title": "Semaglutide and Risk of Adult-Onset Seizure: A Target Trial Emulation.",
+      "title_zh": "司美格鲁肽与成人发作性癫痫的风险：一项目标试验模拟。"
+    },
+    "43231693": {
+      "title": "Temporal interference stimulation: from mechanisms to circuit-based therapeutics.",
+      "title_zh": "时间干涉刺激：从机制到基于环路的治疗。"
+    },
+    "43230627": {
+      "title": "Fast-ripples are emergent properties of neuronal networks.",
+      "title_zh": "快速波纹是神经元网络的涌现特性。"
+    },
+    "43228704": {
+      "title": "Oxidative stress and neuronal injury in human status epilepticus: A longitudinal biomarker study.",
+      "title_zh": "人类癫痫持续状态的氧化应激和神经元损伤：一项纵向生物标志物研究。"
+    },
+    "43227866": {
+      "title": "Heart rate variability during learning and subsequent semantic and procedural memory performance in people with epilepsy.",
+      "title_zh": "癫痫患者在学习过程中的心率变异性及其后语义和程序性记忆的表现。"
+    },
+    "43228309": {
+      "title": "Neural Correlates of Syntactic Processing Across Language, Mathematics, and Programming.",
+      "title_zh": "跨语言、数学和编程的句法处理的神经关联。"
+    },
+    "43228308": {
+      "title": "Methodological challenges in estimating directed functional connectivity from electrophysiological signals: a simulation study.",
+      "title_zh": "从电生理信号估计定向功能连接的方法学挑战：一项模拟研究。"
+    },
+    "43227751": {
+      "title": "Multimodal imaging signatures of electroencephalographic bilateral synchrony associated to focal epilepsy.",
+      "title_zh": "与局灶性癫痫相关的脑电图双侧同步的多模态影像特征。"
+    },
+    "43227463": {
+      "title": "Recording-Specific Association Between Within-Class Riemannian Dispersion and Motor-Imagery EEG Decodability.",
+      "title_zh": "类内黎曼散度和运动想象EEG可解码性之间记录特异性关联。"
+    },
+    "43230264": {
+      "title": "Perfusion evolution in acute aphasia: CT perfusion and arterial spin labelling MRI reveal distinct stroke and seizure patterns.",
+      "title_zh": "急性失语症的灌注演变：CT灌注和动脉自旋标记MRI显示出截然不同的卒中和癫痫发作模式。"
+    },
+    "43227469": {
+      "title": "A Decade of cEEGrid: Technology and Applications.",
+      "title_zh": "cEEGrid 十周年：技术与应用。"
+    },
+    "43233096": {
+      "title": "A Battery-Less Deep Brain Stimulation System for Brain Sensing and Neuromodulation.",
+      "title_zh": "一种用于脑感知和神经调节的无电池深部脑刺激系统。"
+    },
+    "43233040": {
+      "title": "A Latent Dynamical Framework for Real-Time Tracking of Sleep Slow-Wave Activity.",
+      "title_zh": "用于实时跟踪睡眠慢波活动的潜在动态框架。"
+    },
+    "43232783": {
+      "title": "An Analog Bandpower Detection Platform for Closed-Loop Deep Brain Stimulation.",
+      "title_zh": "用于闭环深部脑刺激的模拟频带功率检测平台。"
+    },
+    "43232497": {
+      "title": "Real-Time Sub-Cycle Oscillatory Beta Burst Detection.",
+      "title_zh": "实时子周期振荡β爆发检测。"
+    },
+    "43232203": {
+      "title": "Distinct Network-Level Plasticity Rules in Primary Motor and Somatosensory Cortex Inferred by Correlation-Based Prediction Model.",
+      "title_zh": "通过基于相关性的预测模型推断出的初级运动皮层和躯体感觉皮层中截然不同的网络级可塑性规则。"
+    },
+    "43231926": {
+      "title": "Robust ECoG Motor Decoding Via Adversarial Training for Long-Term Stable Brain-Computer Interfaces.",
+      "title_zh": "通过对抗性训练实现稳健的 ECoG 运动解码，用于长期稳定的脑机接口。"
+    },
+    "43231261": {
+      "title": "Centromedian Nucleus Connectivity With Brainstem Nuclei Unveils a Common Mechanism for Seizure Control.",
+      "title_zh": "中正中核与脑干核的连接揭示了癫痫发作控制的共同机制。"
+    },
+    "43227931": {
+      "title": "Degraded mapping of disparity tuning in visual cortex explains deficits in binocular depth perception.",
+      "title_zh": "视觉皮层视差调谐的受损映射解释了双眼深度知觉的缺陷。"
     }
   },
   "pending": {}
