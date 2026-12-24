@@ -1,8 +1,9 @@
 """Conservative reading labels from metadata; no model/API calls or journal heuristics."""
 import re
 from eeg_learning import FIELD as LEARNING_FIELD, learning_tags
+from reading_topics import FIELD as READING_FIELD, PENDING as READING_PENDING, classify_reading
 
-VERSION = '2026-12-16-eeg-v1'
+VERSION = '2026-12-24-reading-aso-v1'
 ORIENTATION_FIELD = '研究取向（自动）'
 TOPICS_FIELD = '主题标签（自动）'
 ORIENTATIONS = ('基础机制', '临床应用', '方法技术', '转化／混合', '待判定')
@@ -70,7 +71,7 @@ def classify(paper):
         evidence = ['题名／摘要不足以可靠判断主要研究目的，待人工判定']
     if not content.strip():
         tags = {GROUP_TOPICS[g] for g in groups if g in GROUP_TOPICS}
-    return {'eeg_learning_tags': learning_tags(paper),
+    return {**classify_reading(paper), 'eeg_learning_tags': learning_tags(paper),
             'research_orientation': orientation, 'orientation_evidence': evidence,
             'classification_version': VERSION, 'topic_tags': [t for t in TOPICS if t in tags]}
 
@@ -79,7 +80,9 @@ def enrich_classifications(report):
     for paper in report['papers']:
         paper.update(classify(paper))
     report['meta']['classification'] = {'version': VERSION, 'source': '题名、摘要和PubMed发表类型；保守规则初筛',
-        'pending': sum(p['research_orientation'] == '待判定' for p in report['papers'])}
+        'pending': sum(p['research_orientation'] == '待判定' for p in report['papers']),
+        'reading_topic_version': '2026-12-24-v1',
+        'reading_topics_pending': sum('待人工归类' in p['reading_topics'] for p in report['papers'])}
     return report
 
 
@@ -92,4 +95,6 @@ def classification_fields(paper, fields):
         values[TOPICS_FIELD] = result['topic_tags']
     if fields.get(LEARNING_FIELD) == 4 and result['eeg_learning_tags']:
         values[LEARNING_FIELD] = result['eeg_learning_tags']
+    if fields.get(READING_FIELD) == 4 and result['reading_topics'] != [READING_PENDING]:
+        values[READING_FIELD] = result['reading_topics']
     return values

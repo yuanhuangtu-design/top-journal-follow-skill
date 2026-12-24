@@ -275,6 +275,7 @@ def render_html(report, groups):
             meta_html += '<br>发表形式：' + esc(p.get('publication_label', '待核对'))
             meta_html += '<br>研究取向（自动）：' + esc(p.get('research_orientation', '待判定'))
             meta_html += '<br>主题标签：' + esc('、'.join(p.get('topic_tags', [])))
+            meta_html += '<br>阅读主题：' + esc('、'.join(p.get('reading_topics', [])))
             if p.get('eeg_learning_tags'):
                 meta_html += '<br>电生理学习：' + esc('、'.join(p['eeg_learning_tags']))
             meta_html += '<br>中科院分区：' + esc(p.get('cas_partition', '待核验'))
@@ -357,6 +358,7 @@ def build_notion_children(report):
                     blocks.append(text_block('bulleted_list_item', label + '：' + p[key]))
             blocks.append(text_block('bulleted_list_item', '研究取向（自动）：' + p.get('research_orientation', '待判定')))
             blocks.append(text_block('bulleted_list_item', '主题标签：' + '、'.join(p.get('topic_tags', []))))
+            blocks.append(text_block('bulleted_list_item', '阅读主题：' + '、'.join(p.get('reading_topics', []))))
             if p.get("abstract"):
                 b = text_block("paragraph", "英文摘要：" + p["abstract"])
                 if b: blocks.append(b)
@@ -401,6 +403,7 @@ def candidate_markdown(report, heading='每周文献候选', scope='不限期刊
             lines.append('   分区补充说明：'+paper['journal_partition_note'])
         lines.append('   研究取向（自动）：'+paper.get('research_orientation', '待判定'))
         lines.append('   主题标签：'+'、'.join(paper.get('topic_tags', [])))
+        lines.append('   阅读主题：'+'、'.join(paper.get('reading_topics', [])))
         if paper.get('eeg_learning_tags'):
             lines.append('   电生理学习：'+'、'.join(paper['eeg_learning_tags']))
         lines.append('')

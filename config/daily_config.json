@@ -14,7 +14,8 @@
     "ER": "",
     "V": "Nature,Science,Cell,Nat Neurosci,Neuron,Brain,Nat Commun,Sci Adv,Curr Biol,Trends Cogn Sci",
     "M": "Nat Methods,Nat Biomed Eng",
-    "BCI": "Nature,Science,Nat Med,Nat Neurosci,Neuron,Brain,Nat Commun,Sci Adv,Cell Rep Med,Brain Stimul,J Neuroeng Rehabil,Nat Methods,Nat Biomed Eng,Trends Neurosci,Trends Cogn Sci"
+    "BCI": "Nature,Science,Nat Med,Nat Neurosci,Neuron,Brain,Nat Commun,Sci Adv,Cell Rep Med,Brain Stimul,J Neuroeng Rehabil,Nat Methods,Nat Biomed Eng,Trends Neurosci,Trends Cogn Sci",
+    "ASO": ""
   },
   "group_queries": {
     "C": "(electroencephalograph*[Title/Abstract] OR intracranial EEG[Title/Abstract] OR intracranial eeg[Title/Abstract] OR SEEG[Title/Abstract] OR \"local field potential\"[Title/Abstract] OR LFP[Title/Abstract] OR electrocorticograph*[Title/Abstract] OR ECoG[Title/Abstract] OR \"high-frequency oscillation\"[Title/Abstract] OR \"high frequency oscillation\"[Title/Abstract] OR HFO[Title/Abstract] OR \"multi-unit activity\"[Title/Abstract] OR MUA[Title/Abstract] OR \"neural signal\"[Title/Abstract] OR \"signal processing\"[Title/Abstract] OR (\"deep learning\"[Title/Abstract] AND EEG[Title/Abstract]))",
@@ -28,7 +29,8 @@
     "ER": "(epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR \"Epilepsy\"[MeSH Terms] OR \"Seizures\"[MeSH Terms] OR \"Status Epilepticus\"[MeSH Terms]) AND (\"Review\"[Publication Type] OR \"Systematic Review\"[Publication Type])",
     "V": "(\"superior colliculus\"[Title/Abstract] OR \"optic tectum\"[Title/Abstract] OR saccad*[Title/Abstract] OR gaze[Title/Abstract] OR \"visual cortex\"[Title/Abstract] OR \"visual attention\"[Title/Abstract] OR \"visual perception\"[Title/Abstract] OR \"visual processing\"[Title/Abstract] OR \"visual detection\"[Title/Abstract] OR \"visual motion\"[Title/Abstract] OR \"sensory integration\"[Title/Abstract] OR \"perceptual decision\"[Title/Abstract] OR ((visual[Title] OR vision[Title]) AND (brain[Title/Abstract] OR neuron*[Title/Abstract] OR retina*[Title/Abstract] OR cortex[Title/Abstract] OR sensory[Title/Abstract] OR percept*[Title/Abstract] OR oculomotor[Title/Abstract])))",
     "M": "(\"neural recording\"[Title/Abstract] OR electrophysiolog*[Title/Abstract] OR \"calcium imaging\"[Title/Abstract] OR \"voltage imaging\"[Title/Abstract] OR neuroimaging[Title/Abstract] OR \"spike sorting\"[Title/Abstract] OR connectom*[Title/Abstract] OR EEG[Title/Abstract] OR \"neural decoding\"[Title/Abstract]) AND (method*[Title/Abstract] OR tool*[Title/Abstract] OR algorithm*[Title/Abstract] OR framework*[Title/Abstract] OR recording[Title/Abstract] OR imaging[Title/Abstract] OR decod*[Title/Abstract] OR benchmark*[Title/Abstract])",
-    "BCI": "(\"brain-computer interface\"[Title/Abstract] OR \"brain-computer interfaces\"[Title/Abstract] OR \"brain-machine interface\"[Title/Abstract] OR \"brain-machine interfaces\"[Title/Abstract] OR neuroprosthe*[Title/Abstract] OR ((\"neural decoding\"[Title/Abstract] OR \"cortical decoding\"[Title/Abstract] OR intracortical[Title/Abstract]) AND (speech[Title/Abstract] OR handwriting[Title/Abstract] OR cursor[Title/Abstract] OR assistive[Title/Abstract] OR prosthe*[Title/Abstract])) OR (neurofeedback[Title/Abstract] AND (EEG[Title/Abstract] OR fMRI[Title/Abstract] OR \"brain signal\"[Title/Abstract])))"
+    "BCI": "(\"brain-computer interface\"[Title/Abstract] OR \"brain-computer interfaces\"[Title/Abstract] OR \"brain-machine interface\"[Title/Abstract] OR \"brain-machine interfaces\"[Title/Abstract] OR neuroprosthe*[Title/Abstract] OR ((\"neural decoding\"[Title/Abstract] OR \"cortical decoding\"[Title/Abstract] OR intracortical[Title/Abstract]) AND (speech[Title/Abstract] OR handwriting[Title/Abstract] OR cursor[Title/Abstract] OR assistive[Title/Abstract] OR prosthe*[Title/Abstract])) OR (neurofeedback[Title/Abstract] AND (EEG[Title/Abstract] OR fMRI[Title/Abstract] OR \"brain signal\"[Title/Abstract])))",
+    "ASO": "(\"Oligonucleotides, Antisense\"[MeSH Terms] OR \"antisense oligonucleotide*\"[Title/Abstract] OR \"anti-sense oligonucleotide*\"[Title/Abstract] OR \"splice-switching oligonucleotide*\"[Title/Abstract] OR \"splice switching oligonucleotide*\"[Title/Abstract] OR \"antisense therap*\"[Title/Abstract]) AND (epilep*[Title/Abstract] OR seizure*[Title/Abstract] OR Dravet[Title/Abstract] OR SCN1A[Title/Abstract] OR SCN2A[Title/Abstract] OR SCN8A[Title/Abstract] OR GRIA1[Title/Abstract] OR STXBP1[Title/Abstract] OR KCNT1[Title/Abstract] OR KCNQ2[Title/Abstract] OR SAMD12[Title/Abstract] OR SYNGAP1[Title/Abstract] OR neurodevelopmental[Title/Abstract] OR autism[Title/Abstract] OR \"intellectual disability\"[Title/Abstract] OR \"neuronal hyperexcitability\"[Title/Abstract])"
   },
   "group_labels": {
     "A": "高影响力期刊 × Epilepsy",
@@ -42,7 +44,8 @@
     "ER": "癫痫综述（不限期刊 · 中科院2025大类一区）",
     "V": "视觉、上丘与感觉认知",
     "M": "神经记录、成像与分析方法",
-    "BCI": "脑机接口与相关解码方法"
+    "BCI": "脑机接口与相关解码方法",
+    "ASO": "ASO与遗传性癫痫／神经发育障碍（中科院大类一区）"
   },
   "relevance_boost_words": [
     "epilepsy",
@@ -119,6 +122,10 @@
   },
   "group_ranking_filters": {
     "ER": {
+      "cas_version": "2025",
+      "cas_major_partition": 1
+    },
+    "ASO": {
       "cas_version": "2025",
       "cas_major_partition": 1
     }

@@ -1,0 +1,50 @@
+[
+  {
+    "pmid": "43014310",
+    "title": "Antisense oligonucleotide silencing rescues neurodevelopmental deficits in AMPA receptor gain-of-function mice.",
+    "abstract": "AMPA receptors (AMPARs) mediate fast excitatory synaptic transmission and are essential for neuronal development and brain function. We investigated the role of a recurrent AMPAR GluA1 variant (GRIA1 p.A636T) identified in individuals with autism spectrum disorder (ASD) and intellectual disability (ID). Using a Gria1-A636T knock-in mouse model, we show that this variant is sufficient to produce core ASD/ID-like behaviors and cause selective hippocampal vulnerability characterized by progressive dendritic atrophy and neuronal loss. Despite a reduction in GluA1-containing complexes, synaptic AMPARs exhibit hyperexcitability and fail to transition from calcium-permeable to calcium-impermeable AMPARs during development, resulting in persistent excitotoxicity. To explore potential therapeutic interventions, we developed an allele-specific antisense oligonucleotide (ASO) to selectively silence the mutant transcript. A single neonatal ASO dose prevents hippocampal pathology and rescues behavioral deficits. These findings define a mechanism of developmental excitotoxicity driven by a GRIA1 gain-of-function channelopathy and support RNA-targeted precision therapy for AMPAR-related neurodevelopmental disorders.",
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  {
+    "pmid": "43025427",
+    "title": "Expanded repeat RNAs drive aberrant cortical network activity in benign adult familial myoclonus epilepsy.",
+    "abstract": "Expansions of short nucleotide repeats cause diverse neurological disorders, yet how they perturb neuronal function remains unclear. Benign adult familial myoclonus epilepsy (BAFME) is caused by intronic pentanucleotide repeat expansions in genes including SAMD12. Here, we establish patient-derived cortical organoids and a microelectrode array platform, coupled with a frequency-decomposition-based analytical framework, to characterize BAFME-associated neuronal hyperexcitability and compare organoid electrophysiological features with those observed in patient electroencephalographic recordings. Single-cell RNA sequencing reveals altered expression of genes related to calcium regulation and α-amino-3-hydroxy-5-methyl-4-isoxazolepropionic acid (AMPA) receptor function in BAFME cortical neurons. Consistent with these changes, BAFME organoids show an increased density of AMPA-receptor-positive synaptic puncta. Pharmacological AMPA receptor antagonism suppresses hyperexcitability. Antisense oligonucleotides targeting the expanded repeat RNA-which reduce pathogenic RNA foci without significantly affecting SAMD12 mRNA levels-also attenuate hyperexcitability. These findings indicate that targeting expanded repeat RNA mitigates aberrant cortical network activity in BAFME organoids.",
+    "publication_types": [
+      "Journal Article"
+    ]
+  },
+  {
+    "pmid": "43037477",
+    "title": "Individualized antisense oligonucleotide therapy for SCN2A-related developmental epileptic encephalopathy beyond seizure control: A word of caution regarding the development of precision medicine neuropharmaceuticals.",
+    "abstract": "",
+    "publication_types": [
+      "Comment"
+    ]
+  },
+  {
+    "pmid": "43051189",
+    "title": "Dravet syndrome: clinical features across the lifespan, molecular findings, and therapeutic approaches.",
+    "abstract": "Dravet syndrome is a prototypical genetic developmental and epileptic encephalopathy, caused by pathogenic variants in the sodium channel alpha-1 subunit gene (SCN1A) in 95% of individuals. The classic presentation of Dravet syndrome is a baby aged about 6 months, with typical development, who presents with a prolonged febrile generalised tonic-clonic or hemiclonic seizure, and frequent seizures ensue. Individuals with Dravet syndrome usually develop multiple seizure types alongside developmental slowing, and sometimes regression, and a range of morbidities emerge. Dravet syndrome is associated with a poor prognosis and a high risk of mortality. De novo SCN1A pathogenic variants typically cause Dravet syndrome, but parental mosaicism might occur, with implications for reproductive counselling. Early diagnosis is essential to guide prompt, optimal selection of antiseizure medications to control seizures and improve long-term outcomes. Natural history studies are crucial for interpreting the outcomes of trials of novel therapies. Newer antiseizure medications show improved efficacy in controlling seizures, often associated with developmental gains. Pivotal antisense oligonucleotide and genetic therapy trials show promise to transform this devastating disease.",
+    "publication_types": [
+      "Review"
+    ]
+  },
+  {
+    "pmid": "43073533",
+    "title": "Gene therapy for developmental and epileptic encephalopathies: a mechanism-driven framework for therapeutic design.",
+    "abstract": "Developmental and epileptic encephalopathies (DEEs) are a group of severe neurodevelopmental disorders characterized by early-onset seizures, developmental delay or regression, and cognitive impairment. Many DEEs arise from genetic variants that disrupt neuronal excitability, synaptic function, metabolism, cell signaling, or epigenetic regulation. As the genetic architecture of DEEs has expanded, genetic therapy has emerged as a promising strategy to address their underlying molecular causes. Preclinical studies using adeno-associated viral vectors, antisense oligonucleotides, RNA-based therapies, and CRISPR-derived approaches have shown that early intervention can reduce seizure burden, improve neurological phenotypes, and extend survival in selected models. These advances also highlight the importance of therapeutic timing, cell-type specificity, and appropriate vector design. In this Review, we adopt a mechanism-centered framework that links major biological classes of DEEs to gene therapy design parameters, including modality, vector, promoter, and developmental timing, while also considering translational challenges and future directions for precision medicine in this field.",
+    "publication_types": [
+      "Review"
+    ]
+  },
+  {
+    "pmid": "43165656",
+    "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease.",
+    "abstract": "mTORopathies are neurological disorders caused by hyperactivation of mechanistic target of rapamycin complex 1 (mTORC1), leading to drug-resistant epilepsy and cognitive impairment. Loss-of-function variants in DEPDC5, which activate mTORC1 by disrupting the GATOR1 complex, are common genetic causes of epilepsy. Using Depdc5-deficient mice and human neurons, we found that seizures and cognitive deficits arise from distinct mechanisms downstream of mTORC1. The mTORC1 inhibitor rapamycin delayed seizure onset but failed to improve cognition, whereas integrated stress response (ISR) inhibition selectively rescued the memory deficits without suppressing epilepsy. Conversely, genetic deletion of Raptor, an mTORC1 scaffold, reset mTORC1 and ISR signaling, fully rescuing seizures, cognitive deficits, and lifespan. Guided by this insight, we developed a Raptor-targeting antisense oligonucleotide that reversed seizures, restored cognition, and extended lifespan in Depdc5-deficient mice, establishing next-generation disease-modifying strategies.",
+    "publication_types": [
+      "Journal Article"
+    ]
+  }
+]

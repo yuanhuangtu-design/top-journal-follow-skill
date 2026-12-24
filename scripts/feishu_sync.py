@@ -13,6 +13,7 @@ from pathlib import Path
 from title_translations import is_chinese, load_state
 from journal_rankings import paper_rankings, CAS_PREFIX, JCR_PREFIX
 from paper_classification import classification_fields, ORIENTATION_FIELD, TOPICS_FIELD
+from reading_topics import FIELD as READING_FIELD
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_KEYS = ('FEISHU_APP_ID', 'FEISHU_APP_SECRET', 'FEISHU_APP_TOKEN', 'FEISHU_TABLE_ID')
@@ -312,6 +313,9 @@ def sync(report, pending_path=None, client_factory=Feishu):
         client = client_factory()
         diag['stage'] = 'lookup'
         fields, existing = client.snapshot()
+        reading_required = os.environ.get('FEISHU_READING_TOPICS_REQUIRED', '').lower() == 'true'
+        if reading_required and fields.get(READING_FIELD) != 4:
+            raise SyncError('reading_topics_field_missing_or_wrong_type')
         if os.environ.get('FEISHU_CLASSIFICATION_REQUIRED', '').lower() == 'true':
             if fields.get(ORIENTATION_FIELD) != 3 or fields.get(TOPICS_FIELD) != 4:
                 raise SyncError('classification_fields_missing_or_wrong_type')
@@ -339,6 +343,12 @@ def sync(report, pending_path=None, client_factory=Feishu):
                    for pmid, expected in expected_authors.items() if pmid in after):
                 raise SyncError('author_readback_mismatch')
             diag['authors_verified'] = sum(pmid in after for pmid in expected_authors)
+        if fields.get(READING_FIELD) == 4:
+            expected_topics = {p['pmid']: classification_fields(p, fields).get(READING_FIELD, []) for p in needed}
+            if any((after[pmid]['fields'].get(READING_FIELD) or []) != tags
+                   for pmid, tags in expected_topics.items() if pmid in after):
+                raise SyncError('reading_topics_readback_mismatch')
+            diag['reading_topics_verified'] = sum(pmid in after for pmid in expected_topics)
         diag['stage'] = 'fill_classifications'
         diag['classifications_updated'] = len(fill_blank_classifications(client, fields, after, list(pending.values())))
         if os.environ.get('FEISHU_FILL_MISSING_RANKINGS', '').lower() == 'true':
