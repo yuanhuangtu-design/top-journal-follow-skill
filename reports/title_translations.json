@@ -2961,7 +2961,7 @@
       "title_zh": "癫痫患者在学习过程中的心率变异性及其后语义和程序性记忆的表现。"
     },
     "43228309": {
-      "title": "Neural Correlates of Syntactic Processing Across Language, Mathematics, and Programming.",
+      "title": "Neural correlates of syntactic processing across language, mathematics, and programming.",
       "title_zh": "跨语言、数学和编程的句法处理的神经关联。"
     },
     "43228308": {
@@ -3015,6 +3015,94 @@
     "43227931": {
       "title": "Degraded mapping of disparity tuning in visual cortex explains deficits in binocular depth perception.",
       "title_zh": "视觉皮层视差调谐的受损映射解释了双眼深度知觉的缺陷。"
+    },
+    "43240051": {
+      "title": "Associations of Interleukin-18 and Interleukin-6 With Epilepsy in the ARIC Study.",
+      "title_zh": "ARIC研究中白细胞介素-18和白细胞介素-6与癫痫的关联。"
+    },
+    "43237117": {
+      "title": "Epileptiform Activity Burden and Clinical Outcomes in 20,675 Hospitalized Patients: Retrospective Multicenter Cohort Study.",
+      "title_zh": "20675名住院患者的癫痫样活动负担和临床结局：一项回顾性多中心队列研究。"
+    },
+    "43239682": {
+      "title": "Signature of ictal activity in the human thalamus during temporal lobe seizures.",
+      "title_zh": "颞叶癫痫发作期间人丘脑发作性活动的特征。"
+    },
+    "43239669": {
+      "title": "Intubation in status epilepticus without bilateral tonic-clonic activity at onset: Determinants, timing, and clinical outcomes.",
+      "title_zh": "发作时无双侧强直-阵挛活动的癫痫持续状态插管：决定因素、时机和临床结局。"
+    },
+    "43239396": {
+      "title": "Access to new antiseizure medications: A socioeconomic and geographic assessment including impact of National Guidelines.",
+      "title_zh": "获得新型抗癫痫药物：一项包括国家指南影响在内的社会经济和地理评估。"
+    },
+    "43239395": {
+      "title": "Reflex epilepsy in COL2A1-related disorders.",
+      "title_zh": "COL2A1相关疾病中的反射性癫痫。"
+    },
+    "43239149": {
+      "title": "Multicenter validation of a deep learning-based algorithm for spike detection against clinical electroencephalographic reports.",
+      "title_zh": "基于深度学习的尖波检测算法与临床脑电图报告对比的多中心验证。"
+    },
+    "43237550": {
+      "title": "Biological biomarkers in status epilepticus: Insights from the 2026 European Epilepsy Congress forum.",
+      "title_zh": "癫痫持续状态的生物标志物：2026年欧洲癫痫大会论坛的见解。"
+    },
+    "43237539": {
+      "title": "Detection of ictal and interictal epileptiform events in patients undergoing both ambulatory electroencephalography and epilepsy monitoring unit admission.",
+      "title_zh": "对接受门诊脑电图检查和癫痫监测病房住院治疗的患者进行发作期和发作间期癫痫样事件的检测。"
+    },
+    "43237518": {
+      "title": "Predicting epilepsy after a first febrile seizure: When does prediction begin?",
+      "title_zh": "首次热性惊厥后癫痫的预测：何时开始预测？"
+    },
+    "43237093": {
+      "title": "Response to \"Beyond video counts: Clinical risk and exposure in epilepsy misinformation\".",
+      "title_zh": "对“超越视频计数：癫痫虚假信息的临床风险和接触”的回应。"
+    },
+    "43233951": {
+      "title": "MicroRNA expression in pediatric epilepsy and the association of miR-146a with cAMP/PKA/CREB signaling in HEK-293 cells.",
+      "title_zh": "小儿癫痫中的微小RNA表达以及miR-146a与HEK-293细胞中cAMP/PKA/CREB信号通路的关联。"
+    },
+    "43233520": {
+      "title": "Mitigating subject dependency in brain decoding with subject-specific low-rank adapters.",
+      "title_zh": "使用受试者特异性低秩适配器，减轻脑解码中的受试者依赖性。"
+    },
+    "43236865": {
+      "title": "Protecting Cognitive Autonomy: Perspective on Cyberneurosecurity.",
+      "title_zh": "保护认知自主性：网络神经安全的视角。"
+    },
+    "43235911": {
+      "title": "[Responsive Neurostimulation (RNS)].",
+      "title_zh": "[反应性神经刺激（RNS）]。"
+    },
+    "43235908": {
+      "title": "[Neuromodulation for Medically Refractory Epilepsy].",
+      "title_zh": "[难治性癫痫的神经调节]。"
+    },
+    "43235902": {
+      "title": "[Advances in Targeting of Stereotactic Functional Neurosurgery].",
+      "title_zh": "[立体定向功能神经外科靶向定位的进展]。"
+    },
+    "43235901": {
+      "title": "[Progress in Neuromodulation Technology and Devices].",
+      "title_zh": "[神经调节技术和器械的进展]。"
+    },
+    "43239896": {
+      "title": "New approach could create richer vision for blind people.",
+      "title_zh": "新方法有望为盲人带来更丰富的视觉体验。"
+    },
+    "43234969": {
+      "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity.",
+      "title_zh": "通过树突高原诱导的可塑性实现新皮层网络的快速变化。"
+    },
+    "43234965": {
+      "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex.",
+      "title_zh": "树突高原电位驱动新皮层的快速可塑性和学习。"
+    },
+    "43239912": {
+      "title": "Implantable bioelectronic medicine for spinal cord injury.",
+      "title_zh": "用于脊髓损伤的可植入生物电子医学。"
     }
   },
   "pending": {}
