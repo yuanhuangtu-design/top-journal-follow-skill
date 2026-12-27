@@ -3119,23 +3119,43 @@
     "43240787": {
       "title": "Function-specific targeting of repetitive transcranial magnetic stimulation for action, motor control, and cognitive-motor integration.",
       "title_zh": "针对动作、运动控制和认知-运动整合的重复经颅磁刺激的功能特异性靶向。"
-    }
-  },
-  "pending": {
+    },
     "43242288": {
-      "title": "Cumulative neuropsychiatric disorders in HIV: a case-control study."
+      "title": "Cumulative neuropsychiatric disorders in HIV: a case-control study.",
+      "title_zh": "HIV患者的累积性神经精神障碍：一项病例对照研究。"
+    },
+    "43242798": {
+      "title": "Clinical phenotype and genetic characteristics analysis of SCN1A-related epilepsy: A real-world cohort study.",
+      "title_zh": "SCN1A相关癫痫的临床表型和遗传特征分析：一项真实世界队列研究。"
     },
     "43242463": {
-      "title": "Intraoperative normative brain mapping for epileptogenic tissue detection."
+      "title": "Intraoperative normative brain mapping for epileptogenic tissue detection.",
+      "title_zh": "用于癫痫灶组织检测的术中规范性脑功能定位。"
     },
     "43242461": {
-      "title": "Repeated SEEGs should be performed in (strictly) selected cases to reach seizure-free status: A 26-year single-center experience."
+      "title": "Repeated SEEGs should be performed in (strictly) selected cases to reach seizure-free status: A 26-year single-center experience.",
+      "title_zh": "应在（严格）选定的病例中进行多次SEEG，以达到无癫痫发作状态：一项26年的单中心经验。"
     },
     "43242445": {
-      "title": "Association between early use of Vagus nerve stimulation therapy and outcomes in people with drug-resistant epilepsy: Observations from the CORE-VNS study."
+      "title": "Association between early use of Vagus nerve stimulation therapy and outcomes in people with drug-resistant epilepsy: Observations from the CORE-VNS study.",
+      "title_zh": "迷走神经刺激疗法早期使用与难治性癫痫患者结局之间的关联：来自CORE-VNS研究的观察结果。"
+    },
+    "43242876": {
+      "title": "A shift from active inhibition to selective rehearsal: Neural mechanisms of directed forgetting in older adults.",
+      "title_zh": "从主动抑制到选择性复现的转变：老年人定向遗忘的神经机制。"
+    },
+    "43243132": {
+      "title": "What does resting-state EEG add to age, sex and education? Demographic baselines, leakage control and external transfer in Alzheimer's disease classification.",
+      "title_zh": "静息态脑电图对年龄、性别和教育水平有何补充？阿尔茨海默病分类中的人口学基线、泄漏控制和外部迁移。"
+    },
+    "43243150": {
+      "title": "Neurovascular determinants of brain solute clearance across sleep, brain injury, neuroinflammation and neurodegenerative diseases: mechanisms, measurement and therapeutic opportunities.",
+      "title_zh": "睡眠、脑损伤、神经炎症和神经退行性疾病中脑溶质清除的神经血管决定因素：机制、测量和治疗机会。"
     },
     "43242345": {
-      "title": "Vagus Nerve Stimulation: From Implantable Devices to Non-Invasive Neuromodulation and Precision Bioelectronic Medicine."
+      "title": "Vagus Nerve Stimulation: From Implantable Devices to Non-Invasive Neuromodulation and Precision Bioelectronic Medicine.",
+      "title_zh": "迷走神经刺激：从植入式器械到非侵入性神经调节和精准生物电子医学。"
     }
-  }
+  },
+  "pending": {}
 }

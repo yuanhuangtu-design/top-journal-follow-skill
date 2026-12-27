@@ -7609,6 +7609,69 @@
       "first_seen": "2026-12-27",
       "last_checked": "2026-12-27",
       "status": "cas_unverified"
+    },
+    "43243129": {
+      "group": "ER",
+      "paper": {
+        "pmid": "43243129",
+        "title": "CaMKII in neuropsychiatric disorders: linking human genetics, synaptic dysfunction, and neuronal state plasticity.",
+        "authors": [
+          "Kawasaki A",
+          "Murano T",
+          "Takata A",
+          "Miyakawa T"
+        ],
+        "journal": "Neuroscience research",
+        "iso_journal": "Neurosci Res",
+        "issns": [
+          "0168-0102",
+          "1872-8111"
+        ],
+        "pubdate": "2026 12 26",
+        "doi": "10.1016/j.neures.2026.105179",
+        "abstract": "Calcium/calmodulin-dependent protein kinase II (CaMKII) links calcium signaling to synaptic plasticity and cognition. This review examines its role in neuropsychiatric disorders, integrating human genetics, mouse models, and activity-dependent changes in neuronal maturation state. In humans, pathogenic variants in CAMK2A and CAMK2B cause neurodevelopmental disorders with intellectual disability, and a recent large-scale exome study implicated CAMK2A in autism, whereas evidence for schizophrenia remains suggestive. Because these variants alter CaMKII abundance, activation, or localization differently, Camk2a and Camk2b mutant mice help distinguish their effects. Reduced dosage alone, as in Camk2a heterozygous knockout mice, impairs working memory, alters anxiety- and aggression-related behaviors, and produces an immature dentate gyrus whose adult granule cells resemble less mature neurons. Other genetically distinct models show reduced CaMKII expression or similar immaturity, the latter proposed to result from neuronal hyperexcitation. Indeed, repeated activation of mature dentate neurons has been shown to induce dematuration with reduced Camk2a and Camk2b expression. CaMKII expression or protein synthesis also declines after electroconvulsive shock or seizures and during homeostatic downscaling. We discuss the hypothesis that genetic and activity-dependent perturbations converge on reduced CaMKII availability, which impairs the acquisition or maintenance of neuronal maturity, making CaMKII a regulator and target of neuronal state plasticity.",
+        "abstract_status": "available",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "publication_label": "综述",
+        "related_articles": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43243129/"
+      },
+      "first_seen": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "status": "cas_unverified"
+    },
+    "43243126": {
+      "group": "ER",
+      "paper": {
+        "pmid": "43243126",
+        "title": "Epilepsy and Brain Aging: Evidence, Mechanisms, and Clinical Implications.",
+        "authors": [
+          "Sone D"
+        ],
+        "journal": "Neuroscience research",
+        "iso_journal": "Neurosci Res",
+        "issns": [
+          "0168-0102",
+          "1872-8111"
+        ],
+        "pubdate": "2026 12 26",
+        "doi": "10.1016/j.neures.2026.105182",
+        "abstract": "Epilepsy is a common neurological disorder that affects people of all ages and often follows a chronic course. Given the complex interactions between epilepsy and brain changes across the lifespan, brain aging has emerged as an important research topic, particularly in the context of the potentially bidirectional relationship between epilepsy and dementia. Neuroimaging-based brain age estimation has attracted increasing attention as a potential biomarker of brain health. Recent studies have demonstrated increased brain age gaps in various forms of epilepsy, with differences across epilepsy types, underlying structural pathologies, and neuropsychiatric comorbidities. Although advanced brain age does not necessarily indicate accelerated brain aging, longitudinal neuroimaging studies have provided evidence of progressive structural brain alterations in epilepsy. Data-driven disease progression models have further suggested heterogeneous patterns of brain alterations, while neuropathological findings of tau accumulation may offer insights into the underlying biological mechanisms. Furthermore, emerging evidence suggests that some progressive brain alterations may be modified by epilepsy surgery. This review summarizes current evidence on brain aging in epilepsy, discusses its potential clinical relevance to cognitive outcomes and disease progression, and highlights future challenges in developing personalized biomarkers through longitudinal brain age assessments.",
+        "abstract_status": "available",
+        "publication_types": [
+          "Journal Article",
+          "Review"
+        ],
+        "publication_label": "综述",
+        "related_articles": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43243126/"
+      },
+      "first_seen": "2026-12-27",
+      "last_checked": "2026-12-27",
+      "status": "cas_unverified"
     }
   }
 }

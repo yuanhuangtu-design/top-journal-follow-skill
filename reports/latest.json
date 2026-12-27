@@ -4,7 +4,7 @@
     "target_edat": "2026-12-26",
     "pipeline": "PubMed E-utilities",
     "source": "NCBI PubMed（GitHub Actions 定时抓取）",
-    "generated_at": "2026-12-27 02:40:38",
+    "generated_at": "2026-12-27 07:48:09",
     "strategy_version": "2026-12-01-neuroscience-topics-v1",
     "priority_note": "自动相关度仅作推荐；必读由读者判断",
     "search_complete": true,
@@ -25,40 +25,34 @@
     "classification": {
       "version": "2026-12-24-reading-aso-v1",
       "source": "题名、摘要和PubMed发表类型；保守规则初筛",
-      "pending": 22,
+      "pending": 23,
       "reading_topic_version": "2026-12-24-v1",
       "reading_topics_pending": 1
     },
     "title_translation_diag": {
-      "status": "partial",
-      "missing_title_pmids": [
-        "43242288",
-        "43242463",
-        "43242461",
-        "43242445",
-        "43242345"
-      ],
-      "pending_titles": 5,
-      "cached_titles": 780
+      "status": "ok",
+      "missing_title_pmids": [],
+      "pending_titles": 0,
+      "cached_titles": 789
     },
     "feishu_diag": {
-      "status": "empty",
+      "status": "ok",
       "stage": "complete",
-      "searched": 29,
-      "created": 0,
-      "expected": 0,
+      "searched": 33,
+      "created": 4,
+      "expected": 4,
       "verified": true,
-      "candidates": 29,
+      "candidates": 33,
       "author_field": "作者（Community）",
       "dedup_skipped": 29,
-      "authors_verified": 0,
-      "reading_topics_verified": 0,
+      "authors_verified": 4,
+      "reading_topics_verified": 4,
       "classifications_updated": 0,
       "rankings_updated": 0,
-      "titles_updated": 0,
-      "missing_titles": 5,
-      "closed_loop_papers": 181,
-      "closed_loop_missing_titles": 1,
+      "titles_updated": 5,
+      "missing_titles": 0,
+      "closed_loop_papers": 182,
+      "closed_loop_missing_titles": 0,
       "pending": 0
     }
   },
@@ -82,9 +76,10 @@
     {
       "group": "B1",
       "label": "癫痫专科刊 × Epilepsy",
-      "count": 14,
-      "total": 14,
+      "count": 15,
+      "total": 15,
       "pmids": [
+        "43242798",
         "43242463",
         "43242461",
         "43242445",
@@ -119,9 +114,11 @@
     {
       "group": "C",
       "label": "脑电信号分析方法",
-      "count": 0,
-      "total": 0,
-      "pmids": [],
+      "count": 1,
+      "total": 1,
+      "pmids": [
+        "43242876"
+      ],
       "status": "ok",
       "edat_start": "2026-12-24",
       "edat_end": "2026-12-26",
@@ -130,9 +127,11 @@
     {
       "group": "EP",
       "label": "电生理技术学习（临床脑电与动物多通道）",
-      "count": 2,
-      "total": 2,
+      "count": 4,
+      "total": 4,
       "pmids": [
+        "43243132",
+        "43242876",
         "43239149",
         "43237539"
       ],
@@ -144,9 +143,10 @@
     {
       "group": "D",
       "label": "闭环神经调控 · Closed-loop Neuromodulation",
-      "count": 7,
-      "total": 7,
+      "count": 8,
+      "total": 8,
       "pmids": [
+        "43243150",
         "43242345",
         "43240787",
         "43236865",
@@ -186,7 +186,7 @@
       "group": "ER",
       "label": "癫痫综述（不限期刊 · 中科院2025大类一区）",
       "count": 0,
-      "total": 17,
+      "total": 19,
       "pmids": [],
       "status": "ok",
       "edat_start": "2026-12-24",
@@ -197,12 +197,12 @@
           "cas_version": "2025",
           "cas_major_partition": 1
         },
-        "source_retrieved": 17,
-        "source_total": 17,
+        "source_retrieved": 19,
+        "source_total": 19,
         "qualified_current": 0,
         "promoted_candidates": 0,
         "cas_not_1": 1,
-        "cas_unverified": 16
+        "cas_unverified": 18
       }
     },
     {
@@ -268,13 +268,13 @@
       }
     }
   ],
-  "dedup_total": 29,
+  "dedup_total": 33,
   "papers": [
     {
       "index": 1,
       "pmid": "43242288",
       "title": "Cumulative neuropsychiatric disorders in HIV: a case-control study.",
-      "title_zh": "",
+      "title_zh": "HIV患者的累积性神经精神障碍：一项病例对照研究。",
       "journal": "Brain : a journal of neurology",
       "iso_journal": "Brain",
       "authors": [
@@ -295,7 +295,7 @@
       "first_seen": "2026-12-27",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43242288/",
       "abstract": "Despite access to antiretroviral therapy (ART), persons with HIV (PWH) develop a range of nervous system disorders. Their co-occurrence within individuals and the impact of ageing on these brain disorders remain uncertain. We investigated incident neuropsychiatric disorders as outcomes, associated risk factors, and the age at development of these disorders, among PWH with access to ART and matched control persons without HIV (PWoH). Using population-based electronic medical records, clinic lists, and linked electronic sources from 2004-2023, PWH cases were identified and matched (1:4 ratio) in a retrospective case-control study design that included PWH whose first HIV clinic visit (index date) occurred after 2003, together with age-, sex-, time-, and modified Charlson comorbidity index (MCCI)-matched PWoH controls. Nervous system disorder diagnoses as outcomes were identified using ICD-9 and -10 codes, from which the most common cumulative neuropsychiatric outcomes comprised of dementia, depression, substance use disorder (SUD), and other mental health disorders (OMHD) were aggregated to calculate a scale, the NeuroPsychiatric Index (NPI), which measured the occurrence of one or more of the above outcomes after index date. The PWH (n=6301) group showed significantly higher odds ratios of having dementia, depression, SUD, OMHD, NPI≥2, seizures, polyneuropathy, and death following index date compared to PWoH (n=25,134). The median age of the cohort was 38 years, and 67% were male. Among PWH, a low CD4 T-cell (<200x106/L) nadir and unsuppressed plasma viremia (≥200 RNA copies/ml) significantly increased the risk of having multiple cumulative neuropsychiatric disorders (NPI≥2). PWH were significantly younger at diagnosis of incident dementia, SUD, OMHD, NPI≥2, ischemic stroke, and seizure compared with PWoH, regardless of plasma viremia levels. Likewise, accelerated failure time modeling showed that HIV infection contributed to earlier development of NPI≥2. The risk of death was significantly associated with increasing NPI score and was greater in PWH. These findings indicate PWH showed higher rates of neuropsychiatric disorders, especially cumulative neuropsychiatric disorders, compared to matched PWoH. Neuropsychiatric disorders presented at younger ages and were associated with an increased risk of death in PWH, underscoring the complex and adverse nervous system outcomes associated with HIV status.",
-      "abstract_zh": "",
+      "abstract_zh": "尽管可以接受抗逆转录病毒治疗（ART），但HIV感染者（PWH）仍会患上各种神经系统疾病。这些疾病在个体中的共存以及衰老对这些脑部疾病的影响仍不确定。我们对可获得抗逆转录病毒治疗（ART）的HIV感染者（PWH）以及与之匹配的未感染HIV的对照者（PWoH）进行了研究，以新发神经精神障碍作为结局，并研究了相关风险因素以及这些障碍发生时的年龄。我们使用人口\n基于信息的电子病历、诊所名单和2004-2023年期间的关联电子来源，在回顾性病例对照研究设计中识别并匹配（1:4比例）PWH病例，该研究设计包括首次HIV诊所就诊（指数日期）发生在2003年之后的PWH，以及按年龄、性别、时间、改良Charlson合并症指数（MCCI）匹配的PWoH对照组。使用ICD-9确定了作为结局的神经系统疾病诊断，\n和 -10 代码，其中最常见的累积性神经精神结局包括痴呆、抑郁、物质使用障碍 (SUD) 和其他精神健康障碍 (OMHD)，将这些结局汇总以计算一个量表，即神经精神指数 (NPI)，该指数用于衡量在指数日期后发生上述一种或多种结局的情况。PWH（n=6301）组的失智症、抑郁症、SUD、OMHD、N的发生几率比显著更高\n与 PWoH（n=25,134）相比，在指数日期后出现 PI≥2、癫痫发作、多发性神经病和死亡。该队列的中位年龄为38岁，67%为男性。在 PWH 中，CD4 T 细胞计数低（<200x106/L）的最低点和未抑制的血浆病毒血症（≥200 RNA 拷贝/mL）显著增加了发生多种累积性神经精神障碍（NPI≥2）的风险。PWH 在确诊新发性痴呆、SUD、OMHD、NPI≥2、缺血性卒中时的年龄显著更小。\n与 PWoH 相比，PWH 更容易发生肾脏疾病、肝脏疾病和癫痫发作，无论血浆病毒载量水平如何。同样，加速失效时间模型显示，HIV 感染导致 NPI≥2 更早出现。死亡风险与NPI评分的升高显著相关，且在PWH中更高。这些结果表明，与匹配的 PWoH 相比，PWH 的神经精神障碍发生率更高，尤其是累积性神经精神障碍。神经精神\n精神疾病在更小年龄时出现，并与PWH的死亡风险增加相关，这凸显了与HIV状况相关的复杂和不良神经系统结局。",
       "hit_groups": [
         "A"
       ],
@@ -351,7 +351,7 @@
       "first_seen": "2026-12-27",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43240545/",
       "abstract": "In a recent NEJM Correspondence, Dai et al. present a first-in-human trial using intrahippocampal delivery of an AAV-encoded inhibitory chemogenetic receptor, reducing seizure frequency by 92.6% in three adults with temporal lobe epilepsy. This Preview places the study within the broader context of emerging genetic approaches to epilepsy.",
-      "abstract_zh": "",
+      "abstract_zh": "在最近的一篇《新英格兰医学杂志》通信中，Dai等人介绍了一项首次在人体中进行的临床试验，该试验采用海马内递送AAV编码的抑制性化学遗传受体的方法，使三名颞叶癫痫成年患者的癫痫发作频率降低了92.6%。本篇预览将该研究置于癫痫新兴基因方法这一更广泛的背景下。",
       "hit_groups": [
         "A"
       ],
@@ -417,7 +417,7 @@
       "first_seen": "2026-12-27",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43240051/",
       "abstract": "BACKGROUND AND OBJECTIVES: The highest burden of epilepsy occurs among older adults (aged 65+ years). A significant proportion of these late-onset epilepsy diagnoses lack an identifiable cause. Proinflammatory states exist after seizures, but less is known about the role of inflammation in epilepsy onset. We investigated associations of 2 proinflammatory cytokines, interleukin-18 (IL-18) and IL-6, with prevalent and incident epilepsy in a community-dwelling cohort of older adults.\nMETHODS: Using data from the Atherosclerosis Risk in Communities Study, we evaluated (1) cross-sectional associations of IL-6 and IL-18 with prevalent epilepsy and (2) prospective associations IL-6 and IL-18 with incident epilepsy with follow-up extending from 2011 to 2013 through December 31, 2023 (median = 10.8 years [interquartile range = 7.2-11.7]). IL-6 and IL-18 were measured from plasma collected in 2011-2013 using high-sensitivity ELISAs. Epilepsy was defined using ICD-9/10 codes. Logistic regression and Cox proportional-hazards models were used to model the associations of IL-18 and IL-6 with prevalent epilepsy and with risk of incident epilepsy, respectively, with results expressed as odds ratios (ORs) and Hazard ratios (HRs). Models were adjusted for age, sex, race/center, education, smoking, alcohol consumption, hypertension, diabetes, cognitive status, stroke, and APOE ε4 genotype. Missing covariate data were imputed through multiple imputation using chained equations.\nRESULTS: Among the 5,671 included participants (5,244 no epilepsy, 133 prevalent epilepsy, and 294 incident epilepsy), the mean (SD) age was 75 years (5.1) and 58% were female. Cross-sectionally, IL-18 was not associated with prevalent epilepsy, but higher levels of IL-6 were associated with greater odds of prevalent epilepsy (Q2: OR = 1.42, 95% CI 0.81-2.49, Q3: OR = 1.36, 95% CI 0.78-2.38, Q4: OR = 1.81, 95% CI 1.06-3.08, compared with Q1). In prospective analyses, compared with IL-18 Q1, only Q2 was associated with increased risk incident epilepsy (HR = 1.42, 95% CI 1.02-1.98), although Q3 and Q4 were associated with similarly increased rates of incident epilepsy, but these associations were not statistically significant (Q3: HR = 1.39, 95% CI 0.99-1.95, Q4: HR = 1.28, 95% CI 0.90-1.82). IL-6 was not associated with risk of incident epilepsy.\nDISCUSSION: Among older adults, higher IL-6 was associated with prevalent epilepsy, and to a lesser extent, higher IL-18 was associated with risk of incident epilepsy. These findings provide mechanistic insight into biological processes associated with epilepsy/epileptogenesis. However, the observational nature of the study limits causal inference, and residual confounding cannot be excluded.",
-      "abstract_zh": "",
+      "abstract_zh": "背景和目的：癫痫的负担在老年人（65岁及以上）中最高。在这些晚发性癫痫诊断中，有相当大比例的病例缺乏可识别的病因。癫痫发作后存在促炎状态，但人们对炎症在癫痫发作中的作用知之甚少。我们研究了2种促炎性细胞因子（白细胞介素-18（IL-18）和IL-6）与社区中患病和新发癫痫的关系。\n社区居住的老年人队列。\n方法：我们利用“社区动脉粥样硬化风险”研究的数据，评估了(1) IL-6和IL-18与现有癫痫的横断面关联，以及(2) IL-6和IL-18与新发癫痫的前瞻性关联，随访期从2011年至2013年，直至2023年12月31日（中位数 = 10.8年[四分位距 = 7.2-11.7]）。IL-6和IL-18的测量基于2011年采集的血浆样本。\n-2013年使用高灵敏度ELISA检测。癫痫的定义采用ICD-9/10编码。使用Logistic回归和Cox比例风险模型分别对IL-18和IL-6与患病癫痫以及新发癫痫风险的关联进行建模，结果以优势比（OR）和风险比（HR）表示。模型根据年龄、性别、种族/中心、教育程度、吸烟、饮酒、高血压、糖尿病、认知功能进行了调整。\n认知状态、卒中和APOE ε4基因型。缺失的协变量数据通过使用链式方程的多重填补进行填补。\n结果：在纳入的5671名参与者中（5244名无癫痫、133名患有现存癫痫和294名新发癫痫），平均（标准差）年龄为75岁（5.1），58%为女性。在横断面研究中，IL-18与现患癫痫不相关，但IL-6水平较高与现患癫痫的几率更大相关。\n癫痫发病风险增加（与Q1相比，Q2：OR = 1.42，95% CI 0.81-2.49；Q3：OR = 1.36，95% CI 0.78-2.38；Q4：OR = 1.81，95% CI 1.06-3.08）。在前瞻性分析中，与IL-18 Q1相比，只有Q2与癫痫发病风险增加相关（HR = 1.42，95% CI 1.02-1.98），尽管Q3和Q4与癫痫发病率的类似增加相关，但这些关联在统计学上不显著（Q3：HR = 1.39，95% CI 0.99-1.95，\nQ4：HR = 1.28，95% CI 0.90-1.82）。IL-6与新发癫痫的风险无关。\n讨论：在老年人中，IL-6水平较高与癫痫患病率相关，IL-18水平较高与癫痫发病风险相关，但相关性较弱。这些发现为与癫痫/癫痫发生相关的生物学过程提供了机制性见解。然而，该研究的观察性质限制了因果推断，并且\n不能排除双重混杂因素。",
       "hit_groups": [
         "A"
       ],
@@ -483,7 +483,7 @@
       "first_seen": "2026-12-27",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43237117/",
       "abstract": "OBJECTIVES: Epileptiform activity (EA), including seizures and rhythmic and periodic patterns (RPPs), such as generalized and lateralized periodic discharges (GPD, LPD), and lateralized rhythmic delta activity (LRDA), are associated with poor outcomes. The objective of this study was to evaluate the association between distinct RPP subtypes, the role of the burden and frequency on functional outcomes and mortality.\nMETHODS: This is a retrospective multicenter cohort study of patients undergoing continuous electroencephalography (EEG) monitoring between 2009 and 2024 at 3 Boston hospitals participating in outcomes research. Participants included adults (>18 years) who underwent >2 hours of EEG monitoring. Automated validated algorithms segmented EEG data, classified patterns, and quantified frequency characteristics, generating 774 exposure variables reflecting burden, frequency, and combined metrics across 3-time windows (first 24 hours, first 72 hours, and peak 6 hours burden). The primary outcome was poor discharge modified Rankin scale (mRS) score (3-6). Secondary outcomes included mortality and favorable 90-day outcome (mRS, 0-2). Associations were evaluated using regularized regression, Cox models, and Fine-Gray competing risk with adjustment for clinical covariates.\nRESULTS: Of 34,773 screened individuals, 20,675 met inclusion criteria (median age, 64 years [interquartile range (IQR): 50-74], 46.7% female). Greater RPP burden was consistently associated with worse discharge mRS, lower odds of favorable outcome, and increased mortality. Each 25% increment in peak 6 hours burden corresponded to ~20% higher risk of poor outcome. GPD and LPD demonstrated the strongest associations with adverse outcomes, whereas LRDA showed no or inverse association. Frequency-only measures had limited predictive value. Incorporating frequency into burden-based models did not improve discrimination (AUC, 0.639 vs AUC, 0.631 for burden-only models).\nINTERPRETATION: RPP burden has stronger association with outcomes compared with frequency. GPD and LPD burden are strongly associated with poor prognosis, whereas LRDA appears less harmful. These findings support a pattern-specific, burden-focused risk stratification and highlight the need for prospective trials testing pattern and burden-based treatment strategies. ANN NEUROL 2026.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：癫痫样活动（EA），包括癫痫发作以及节律性和周期性波形（RPP），如全面性周期性放电（GPD）、偏侧性周期性放电（LPD）和偏侧性节律性δ波活动（LRDA），均与不良预后相关。本研究的目的是评估不同RPP亚型之间的关联，以及负荷和频率对功能结局和死亡率的作用。\n方法：这是一项回顾性研究。\n一项多中心队列研究，对象为2009年至2024年在波士顿3家参与结局研究的医院接受持续脑电图（EEG）监测的患者。参与者包括接受超过2小时脑电图监测的成年人（>18岁）。经过验证的自动化算法对脑电图数据进行分割、对模式进行分类并对频率特征进行量化，生成了774个反映负担、频率和组合的暴露变量。\n3个时间窗口（前24小时、前72小时和峰值6小时负担）的指标。主要结局是出院时改良的Rankin量表（mRS）评分较差（3-6分）。次要结局包括死亡率和90天良好结局（mRS，0-2）。使用正则化回归、Cox模型和Fine-Gray竞争风险模型对相关性进行评估，并对临床协变量进行调整。\n结果：在34773名经过筛查的受试者中，有20675人符合纳入标准。\n纳入标准（中位年龄64岁[四分位距（IQR）：50-74岁]，46.7%为女性）。RPP负荷越大，始终与出院时mRS评分更差、良好结局的几率更低以及死亡率升高相关。6小时峰值负荷每增加25%，不良结局的风险就增加约20%。GPD和LPD与不良结局的相关性最强，而LRDA则无相关性或呈负相关。仅频率测量\n的预测价值有限。将频率纳入基于负荷的模型并未提高鉴别能力（AUC 为 0.639，而仅考虑负荷的模型的 AUC 为 0.631）。\n解释：与频率相比，RPP负荷与结局的关联性更强。GPD 和 LPD 负荷与预后不良密切相关，而 LRDA 的危害似乎较小。这些发现支持基于特定模式、以负荷为重点的风险分层，并强调\n需要进行前瞻性试验，以检验模式和基于负担的治疗策略。ANN NEUROL 2026。",
       "hit_groups": [
         "A"
       ],
@@ -529,9 +529,71 @@
     },
     {
       "index": 5,
+      "pmid": "43242798",
+      "title": "Clinical phenotype and genetic characteristics analysis of SCN1A-related epilepsy: A real-world cohort study.",
+      "title_zh": "SCN1A相关癫痫的临床表型和遗传特征分析：一项真实世界队列研究。",
+      "journal": "Seizure",
+      "iso_journal": "Seizure",
+      "authors": [
+        "Zhang X",
+        "Shi D",
+        "Chen H",
+        "Zhu L",
+        "Xv N",
+        "Qiu S",
+        "Yang L"
+      ],
+      "pubdate": "2026 12 16",
+      "doi": "10.1016/j.seizure.2026.12.020",
+      "issns": [
+        "1059-1311",
+        "1532-2688"
+      ],
+      "first_seen": "2026-12-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242798/",
+      "abstract": "OBJECTIVE: SCN1A is the most common epilepsy-related gene, with a broad phenotypic spectrum. This study aimed to analyze the clinical and genetic characteristics of a large cohort of children with SCN1A-related epilepsy and to explore genotype-phenotype correlations.\nMETHODS: Trio-based whole-exome and copy number variation sequencing were performed on 1336 children with epilepsy. Sixty-four patients with SCN1A variants were enrolled. Clinical phenotypes, genetic characteristics, and three-dimensional protein structures predicted by SWISS-MODEL were analyzed.\nRESULTS: The detection rate of SCN1A variants was 4.79% (64/1336). The cohort included 33 (51.56%) cases of Dravet syndrome (DS), 8 (12.50%) of developmental epileptic encephalopathy (DEE, excluding DS), and 23 (35.94%) of non-DEE. Fifty (78.13%) carried de novo variants and 13 (20.31%) inherited variants. Sixty-two distinct variants were identified, including 60 small-scale variants and 2 copy number variations, of which 32 were novel. Significant correlations were found between clinical phenotypes and both variant origin (P < 0.01) and variant type (P < 0.05). DEE (excluding DS) predominantly harbored de novo variants and splice-site variants (50.00%), while non-DEE cases were dominated by inherited variants (43.48%) and missense variants (65.22%). We identified the first reported case of self-limited infantile epilepsy and two cases of pattern-sensitive epilepsy associated with SCN1A variants, as well as the first worldwide case of DEE (excluding DS) with compound heterozygous-like missense variants (p.S1796I and p.P1799L). SWISS-MODEL predicted altered three-dimensional protein structures for minor variants, providing a molecular basis for assessing variant pathogenicity.\nSIGNIFICANCE: This study enriches the clinical and genetic phenotypic spectrum of SCN1A-related epilepsy, identifying novel phenotypes including self-limited infantile epilepsy and pattern-sensitive epilepsy, as well as 32 novel variants. Genotype-phenotype correlations provide valuable insights for precision treatment, prognosis evaluation, and genetic counseling.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "B1"
+      ],
+      "group_count": 1,
+      "relevance_score": 15,
+      "relevance_hits": [
+        "epilepsy",
+        "epileptic"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜3区",
+      "jcr_quartile": "2026发布版（2025数据）｜CLINICAL NEUROLOGY：Q2；NEUROSCIENCES：Q3",
+      "ranking_status": "matched",
+      "reading_topics": [
+        "分子病因与精准治疗"
+      ],
+      "reading_topic_evidence": [
+        "题名线索：gria1|scn1a|scn2a|scn8a|slc6a1|stxbp1|samd12|syngap1|dhdds|hcn1|depdc5|raptor|gator|mtorc1"
+      ],
+      "reading_topic_version": "2026-12-24-v1",
+      "eeg_learning_tags": [],
+      "research_orientation": "临床应用",
+      "orientation_evidence": [
+        "人群研究对象与临床问题／研究设计同时出现"
+      ],
+      "classification_version": "2026-12-24-reading-aso-v1",
+      "topic_tags": [
+        "癫痫"
+      ]
+    },
+    {
+      "index": 6,
       "pmid": "43242463",
       "title": "Intraoperative normative brain mapping for epileptogenic tissue detection.",
-      "title_zh": "",
+      "title_zh": "用于癫痫灶组织检测的术中规范性脑功能定位。",
       "journal": "Epilepsia",
       "iso_journal": "Epilepsia",
       "authors": [
@@ -605,10 +667,10 @@
       ]
     },
     {
-      "index": 6,
+      "index": 7,
       "pmid": "43242461",
       "title": "Repeated SEEGs should be performed in (strictly) selected cases to reach seizure-free status: A 26-year single-center experience.",
-      "title_zh": "",
+      "title_zh": "应在（严格）选定的病例中进行多次SEEG，以达到无癫痫发作状态：一项26年的单中心经验。",
       "journal": "Epileptic disorders : international epilepsy journal with videotape",
       "iso_journal": "Epileptic Disord",
       "authors": [
@@ -674,10 +736,10 @@
       ]
     },
     {
-      "index": 7,
+      "index": 8,
       "pmid": "43242445",
       "title": "Association between early use of Vagus nerve stimulation therapy and outcomes in people with drug-resistant epilepsy: Observations from the CORE-VNS study.",
-      "title_zh": "",
+      "title_zh": "迷走神经刺激疗法早期使用与难治性癫痫患者结局之间的关联：来自CORE-VNS研究的观察结果。",
       "journal": "Epilepsia",
       "iso_journal": "Epilepsia",
       "authors": [
@@ -756,7 +818,7 @@
       ]
     },
     {
-      "index": 8,
+      "index": 9,
       "pmid": "43240201",
       "title": "The transition from pediatric to adult healthcare: a qualitative study of young people with epilepsy and their caregiver experiences, challenges, and needs.",
       "title_zh": "从儿科向成人医疗保健的过渡：一项针对癫痫青年及其照护者经历、挑战和需求的定性研究。",
@@ -824,7 +886,7 @@
       ]
     },
     {
-      "index": 9,
+      "index": 10,
       "pmid": "43240164",
       "title": "Recurrent PTZ-induced seizures and male reproductive dysfunction: Effects of aerobic exercise, medium-chain triglyceride supplementation and sodium valproate on testicular histology and hormonal profiles.",
       "title_zh": "复发性PTZ诱导的癫痫发作和男性生殖功能障碍：有氧运动、中链甘油三酯补充剂和丙戊酸钠对睾丸组织学和激素谱的影响。",
@@ -883,7 +945,7 @@
       ]
     },
     {
-      "index": 10,
+      "index": 11,
       "pmid": "43239682",
       "title": "Signature of ictal activity in the human thalamus during temporal lobe seizures.",
       "title_zh": "颞叶癫痫发作期间人丘脑发作性活动的特征。",
@@ -961,7 +1023,7 @@
       ]
     },
     {
-      "index": 11,
+      "index": 12,
       "pmid": "43239669",
       "title": "Intubation in status epilepticus without bilateral tonic-clonic activity at onset: Determinants, timing, and clinical outcomes.",
       "title_zh": "发作时无双侧强直-阵挛活动的癫痫持续状态插管：决定因素、时机和临床结局。",
@@ -1030,7 +1092,7 @@
       ]
     },
     {
-      "index": 12,
+      "index": 13,
       "pmid": "43239396",
       "title": "Access to new antiseizure medications: A socioeconomic and geographic assessment including impact of National Guidelines.",
       "title_zh": "获得新型抗癫痫药物：一项包括国家指南影响在内的社会经济和地理评估。",
@@ -1090,7 +1152,7 @@
       ]
     },
     {
-      "index": 13,
+      "index": 14,
       "pmid": "43239395",
       "title": "Reflex epilepsy in COL2A1-related disorders.",
       "title_zh": "COL2A1相关疾病中的反射性癫痫。",
@@ -1154,7 +1216,7 @@
       ]
     },
     {
-      "index": 14,
+      "index": 15,
       "pmid": "43239149",
       "title": "Multicenter validation of a deep learning-based algorithm for spike detection against clinical electroencephalographic reports.",
       "title_zh": "基于深度学习的尖波检测算法与临床脑电图报告对比的多中心验证。",
@@ -1232,7 +1294,7 @@
       ]
     },
     {
-      "index": 15,
+      "index": 16,
       "pmid": "43237550",
       "title": "Biological biomarkers in status epilepticus: Insights from the 2026 European Epilepsy Congress forum.",
       "title_zh": "癫痫持续状态的生物标志物：2026年欧洲癫痫大会论坛的见解。",
@@ -1292,7 +1354,7 @@
       ]
     },
     {
-      "index": 16,
+      "index": 17,
       "pmid": "43237539",
       "title": "Detection of ictal and interictal epileptiform events in patients undergoing both ambulatory electroencephalography and epilepsy monitoring unit admission.",
       "title_zh": "对接受门诊脑电图检查和癫痫监测病房住院治疗的患者进行发作期和发作间期癫痫样事件的检测。",
@@ -1363,7 +1425,7 @@
       ]
     },
     {
-      "index": 17,
+      "index": 18,
       "pmid": "43237518",
       "title": "Predicting epilepsy after a first febrile seizure: When does prediction begin?",
       "title_zh": "首次热性惊厥后癫痫的预测：何时开始预测？",
@@ -1421,7 +1483,7 @@
       ]
     },
     {
-      "index": 18,
+      "index": 19,
       "pmid": "43237093",
       "title": "Response to \"Beyond video counts: Clinical risk and exposure in epilepsy misinformation\".",
       "title_zh": "对“超越视频计数：癫痫虚假信息的临床风险和接触”的回应。",
@@ -1480,10 +1542,196 @@
       ]
     },
     {
-      "index": 19,
+      "index": 20,
+      "pmid": "43242876",
+      "title": "A shift from active inhibition to selective rehearsal: Neural mechanisms of directed forgetting in older adults.",
+      "title_zh": "从主动抑制到选择性复现的转变：老年人定向遗忘的神经机制。",
+      "journal": "NeuroImage",
+      "iso_journal": "Neuroimage",
+      "authors": [
+        "Pan C",
+        "Li F"
+      ],
+      "pubdate": "2026 12 26",
+      "doi": "10.1016/j.neuroimage.2026.122411",
+      "issns": [
+        "1053-8119",
+        "1095-9572"
+      ],
+      "first_seen": "2026-12-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242876/",
+      "abstract": "Directed forgetting is an active cognitive process that relies on both active inhibition of to‑be‑forgotten (TBF) information and selective rehearsal of to‑be‑remembered (TBR) information. However, whether these mechanisms are preserved in older adults remains unclear. We investigated the neural dynamics of directed forgetting in healthy older adults using electroencephalography (EEG) combined with representational similarity analysis (RSA) and time frequency analysis. Behaviorally, older adults showed a robust directed forgetting effect, with lower recognition accuracy for TBF than for TBR items. However, the RSA revealed no evidence of active downregulation of item-specific representations for TBF-forgotten (TBF-F) compared to TBR-forgotten (TBR-F) items. Instead, an early (0.1-0.3 s post‑cue) upregulation of item‑specific representations for TBR‑remembered (TBR-R) compared to TBF‑remembered (TBF-R) items was observed, accompanied by an increased theta/delta (2-7 Hz) activity. The theta/delta activity of the TBR-R in the left temporal pole predicted individual TBR recognition accuracy, whereas the theta/delta activity of the TBF-R in the right fusiform and precentral gyrus predicted TBF recognition accuracy, revealing a dissociation between intentional and unintentional memory. An alpha power (8-13 Hz) increase was observed for TBF cues, suggesting that alpha enhancement indexes a forgetting attempt that does not guarantee successful forgetting. These findings indicate that older adults preserve the behavioral forgetting effect but achieve it through a different mechanism, shifting from active inhibition to rapid early encoding pathways via selective rehearsal. This may reflect a compensatory strategy that preserves memory control in the aging brain despite age-related inhibitory decline.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "C",
+        "EP"
+      ],
+      "group_count": 2,
+      "relevance_score": 5,
+      "relevance_hits": [
+        "electroencephalogr",
+        "eeg",
+        "ecog"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜2区",
+      "jcr_quartile": "2026发布版（2025数据）｜NEUROIMAGING：Q1；NEUROSCIENCES：Q1；RADIOLOGY, NUCLEAR MEDICINE & MEDICAL IMAGING：Q1",
+      "ranking_status": "matched",
+      "reading_topics": [
+        "脑电、影像与脑网络标志物"
+      ],
+      "reading_topic_evidence": [
+        "摘要线索：eeg|ieeg|seeg|electroencephalogra\\w*|subscalp|hippocampal sclerosis detection|fdg pet|diffusion tensor|ictal onset|hyperconnectivity"
+      ],
+      "reading_topic_version": "2026-12-24-v1",
+      "eeg_learning_tags": [
+        "频谱与振荡"
+      ],
+      "research_orientation": "基础机制",
+      "orientation_evidence": [
+        "题名以机制、神经环路或细胞功能为主要问题线索；不依据是否涉及患者分类"
+      ],
+      "classification_version": "2026-12-24-reading-aso-v1",
+      "topic_tags": [
+        "神经记录与分析方法"
+      ]
+    },
+    {
+      "index": 21,
+      "pmid": "43243132",
+      "title": "What does resting-state EEG add to age, sex and education? Demographic baselines, leakage control and external transfer in Alzheimer's disease classification.",
+      "title_zh": "静息态脑电图对年龄、性别和教育水平有何补充？阿尔茨海默病分类中的人口学基线、泄漏控制和外部迁移。",
+      "journal": "Journal of neuroscience methods",
+      "iso_journal": "J Neurosci Methods",
+      "authors": [
+        "Selçuk EN",
+        "Gülsevinçler E",
+        "Usal MR"
+      ],
+      "pubdate": "2026 12 26",
+      "doi": "10.1016/j.jneumeth.2026.110969",
+      "issns": [
+        "0165-0270",
+        "1872-678X"
+      ],
+      "first_seen": "2026-12-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243132/",
+      "abstract": "BACKGROUND: EEG classifiers of Alzheimer's disease (AD) and mild cognitive impairment (MCI) are usually evaluated against chance, although patients and controls often differ in age, sex and education, so a high AUC does not show what EEG adds.\nNEW METHOD: We propose an evaluation framework that compares a demographic, an EEG and a combined model under identical participant-level repeated cross-validation, with the AUC gain of the combined over the demographic model as primary estimand, supplemented by age-similar-pair analysis, leave-one-cohort-out validation, external transfer and a random-label leakage control. Following an unregistered analysis plan, we applied it to published multi-cohort EEG markers (764 participants, six clinical cohorts) and OpenNeuro ds004504 (36 AD, 23 frontotemporal dementia [FTD], 29 controls).\nRESULTS: Demographics alone reached AUCs of 0.84-0.87 for AD versus controls in three of four cohorts. Adding EEG raised the AUC by 0.05-0.09 (pooled ＋0.07, 95% CI 0.05 to 0.10); among age-similar pairs EEG reached 0.76-0.82. For MCI, EEG did not improve on demographics (AUC 0.80). In age-balanced ds004504 the gain was ＋0.21 (0.06 to 0.34), and the multi-cohort model transferred (AUC 0.85) but also flagged FTD (0.75).\nCOMPARISON WITH EXISTING METHODS: Evaluation against chance overstated what EEG contributes, control-based normative adjustment gave random features AUCs of 0.56-0.76, and epoch-level splitting yielded AUCs of 0.92-0.96 with randomly reassigned labels.\nCONCLUSION: EEG carries diagnosis-related information beyond demographics that is not specific to AD, but its added value is modest where demographics separate the groups. EEG classifiers should be benchmarked against demographic baselines with participant-level validation.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "EP"
+      ],
+      "group_count": 1,
+      "relevance_score": 11,
+      "relevance_hits": [
+        "eeg"
+      ],
+      "priority": "推荐",
+      "publication_types": [
+        "Journal Article"
+      ],
+      "publication_label": "期刊论文（研究设计待核对）",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜4区",
+      "jcr_quartile": "2026发布版（2025数据）｜BIOCHEMICAL RESEARCH METHODS：Q3；NEUROSCIENCES：Q3",
+      "ranking_status": "matched",
+      "reading_topics": [
+        "脑电、影像与脑网络标志物"
+      ],
+      "reading_topic_evidence": [
+        "题名线索：eeg|ieeg|seeg|electroencephalogra\\w*|subscalp|hippocampal sclerosis detection|fdg pet|diffusion tensor|ictal onset|hyperconnectivity"
+      ],
+      "reading_topic_version": "2026-12-24-v1",
+      "eeg_learning_tags": [
+        "解码与预测",
+        "方法评价与可靠性"
+      ],
+      "research_orientation": "待判定",
+      "orientation_evidence": [
+        "题名／摘要不足以可靠判断主要研究目的，待人工判定"
+      ],
+      "classification_version": "2026-12-24-reading-aso-v1",
+      "topic_tags": [
+        "神经记录与分析方法"
+      ]
+    },
+    {
+      "index": 22,
+      "pmid": "43243150",
+      "title": "Neurovascular determinants of brain solute clearance across sleep, brain injury, neuroinflammation and neurodegenerative diseases: mechanisms, measurement and therapeutic opportunities.",
+      "title_zh": "睡眠、脑损伤、神经炎症和神经退行性疾病中脑溶质清除的神经血管决定因素：机制、测量和治疗机会。",
+      "journal": "Ageing research reviews",
+      "iso_journal": "Ageing Res Rev",
+      "authors": [
+        "Zhu F",
+        "Qiu Y",
+        "Liu Y",
+        "Wang Y",
+        "Zheng Y",
+        "Yang X",
+        "Ji Q",
+        "Zhong Y",
+        "Yin S"
+      ],
+      "pubdate": "2026 12 26",
+      "doi": "10.1016/j.arr.2026.103497",
+      "issns": [
+        "1568-1637",
+        "1872-9649"
+      ],
+      "first_seen": "2026-12-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243150/",
+      "abstract": "Sleep-dependent neurovascular coupling links patterned neural oscillations to cerebrovascular motion and cerebrospinal fluid (CSF) dynamics, with potential consequences for brain proteostasis and waste disposal. Perturbation studies support specific neural-to-fluid and vascular-to-influx mechanisms during non-rapid eye movement (NREM) sleep, whereas net molecular removal depends on cargo chemistry, perivascular and endothelial interfaces, extracranial export routes, and local enzymatic degradation. However, opposing parenchymal tracer clearance results across sleep states indicate that neither vigilance state nor starting compartment alone predicts the direction of solute removal, while dissociations between upstream CSF influx and downstream parenchymal retention or pathology indicate that enhanced perivascular fluid dynamics do not directly equate to net brain solute clearance. This Review evaluates brain clearance by tracking a specified molecular substance across source compartment, boundary interface, and destination, distinguishing upstream neural drive and vascular actuation from local interface transfer, downstream outlet capacity, and parallel synthesis or degradation. Furthermore, this Review examines how integrating genetically encoded neurochemical sensors, bioorthogonal tissue-origin protein tagging, physics-informed fluid modeling, and closed-loop phase-targeted neuromodulation separates increased fluid entry from reduced tissue retention and uncouples tracer drainage from disease modification. This framework helps interpret conflicting preclinical and clinical observations, identifies the next discriminating measurement in a given experimental preparation, and provides rational design criteria for targeted neurovascular interventions in neurodegenerative diseases.",
+      "abstract_zh": "",
+      "hit_groups": [
+        "D"
+      ],
+      "group_count": 1,
+      "relevance_score": 2,
+      "relevance_hits": [
+        "closed-loop",
+        "neuromodulation"
+      ],
+      "priority": "浏览",
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "publication_label": "综述",
+      "abstract_status": "available",
+      "related_articles": [],
+      "cas_partition": "2025版｜医学｜1区",
+      "jcr_quartile": "2026发布版（2025数据）｜CELL BIOLOGY：Q1；GERIATRICS & GERONTOLOGY：Q1",
+      "ranking_status": "matched",
+      "reading_topics": [
+        "神经调控、脑机接口与康复"
+      ],
+      "reading_topic_evidence": [
+        "摘要线索：neurostimulat\\w*|neuromodulat\\w*|brain stimulation|deep brain stimulation|responsive neurostimulation"
+      ],
+      "reading_topic_version": "2026-12-24-v1",
+      "eeg_learning_tags": [],
+      "research_orientation": "基础机制",
+      "orientation_evidence": [
+        "题名以机制、神经环路或细胞功能为主要问题线索；不依据是否涉及患者分类"
+      ],
+      "classification_version": "2026-12-24-reading-aso-v1",
+      "topic_tags": [
+        "闭环神经调控"
+      ]
+    },
+    {
+      "index": 23,
       "pmid": "43242345",
       "title": "Vagus Nerve Stimulation: From Implantable Devices to Non-Invasive Neuromodulation and Precision Bioelectronic Medicine.",
-      "title_zh": "",
+      "title_zh": "迷走神经刺激：从植入式器械到非侵入性神经调节和精准生物电子医学。",
       "journal": "The Neuroscientist : a review journal bringing neurobiology, neurology and psychiatry",
       "iso_journal": "Neuroscientist",
       "authors": [
@@ -1543,7 +1791,7 @@
       ]
     },
     {
-      "index": 20,
+      "index": 24,
       "pmid": "43240787",
       "title": "Function-specific targeting of repetitive transcranial magnetic stimulation for action, motor control, and cognitive-motor integration.",
       "title_zh": "针对动作、运动控制和认知-运动整合的重复经颅磁刺激的功能特异性靶向。",
@@ -1613,7 +1861,7 @@
       ]
     },
     {
-      "index": 21,
+      "index": 25,
       "pmid": "43236865",
       "title": "Protecting Cognitive Autonomy: Perspective on Cyberneurosecurity.",
       "title_zh": "保护认知自主性：网络神经安全的视角。",
@@ -1670,7 +1918,7 @@
       ]
     },
     {
-      "index": 22,
+      "index": 26,
       "pmid": "43235911",
       "title": "[Responsive Neurostimulation (RNS)].",
       "title_zh": "[反应性神经刺激（RNS）]。",
@@ -1737,7 +1985,7 @@
       ]
     },
     {
-      "index": 23,
+      "index": 27,
       "pmid": "43235908",
       "title": "[Neuromodulation for Medically Refractory Epilepsy].",
       "title_zh": "[难治性癫痫的神经调节]。",
@@ -1801,7 +2049,7 @@
       ]
     },
     {
-      "index": 24,
+      "index": 28,
       "pmid": "43235902",
       "title": "[Advances in Targeting of Stereotactic Functional Neurosurgery].",
       "title_zh": "[立体定向功能神经外科靶向定位的进展]。",
@@ -1860,7 +2108,7 @@
       ]
     },
     {
-      "index": 25,
+      "index": 29,
       "pmid": "43235901",
       "title": "[Progress in Neuromodulation Technology and Devices].",
       "title_zh": "[神经调节技术和器械的进展]。",
@@ -1924,7 +2172,7 @@
       ]
     },
     {
-      "index": 26,
+      "index": 30,
       "pmid": "43239896",
       "title": "New approach could create richer vision for blind people.",
       "title_zh": "新方法有望为盲人带来更丰富的视觉体验。",
@@ -1980,7 +2228,7 @@
       ]
     },
     {
-      "index": 27,
+      "index": 31,
       "pmid": "43234969",
       "title": "Rapid neocortical network changes via dendritic plateau-induced plasticity.",
       "title_zh": "通过树突高原诱导的可塑性实现新皮层网络的快速变化。",
@@ -2037,7 +2285,7 @@
       ]
     },
     {
-      "index": 28,
+      "index": 32,
       "pmid": "43234965",
       "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex.",
       "title_zh": "树突高原电位驱动新皮层的快速可塑性和学习。",
@@ -2096,7 +2344,7 @@
       ]
     },
     {
-      "index": 29,
+      "index": 33,
       "pmid": "43239912",
       "title": "Implantable bioelectronic medicine for spinal cord injury.",
       "title_zh": "用于脊髓损伤的可植入生物电子医学。",
