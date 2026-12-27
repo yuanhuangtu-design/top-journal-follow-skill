@@ -3121,5 +3121,21 @@
       "title_zh": "针对动作、运动控制和认知-运动整合的重复经颅磁刺激的功能特异性靶向。"
     }
   },
-  "pending": {}
+  "pending": {
+    "43242288": {
+      "title": "Cumulative neuropsychiatric disorders in HIV: a case-control study."
+    },
+    "43242463": {
+      "title": "Intraoperative normative brain mapping for epileptogenic tissue detection."
+    },
+    "43242461": {
+      "title": "Repeated SEEGs should be performed in (strictly) selected cases to reach seizure-free status: A 26-year single-center experience."
+    },
+    "43242445": {
+      "title": "Association between early use of Vagus nerve stimulation therapy and outcomes in people with drug-resistant epilepsy: Observations from the CORE-VNS study."
+    },
+    "43242345": {
+      "title": "Vagus Nerve Stimulation: From Implantable Devices to Non-Invasive Neuromodulation and Precision Bioelectronic Medicine."
+    }
+  }
 }
