@@ -3163,6 +3163,50 @@
     "43243476": {
       "title": "State-Dependent Neuromodulatory Effects of Thalamic Deep Brain Stimulation on Epileptogenic Network: A Deep Brain Stimulation-Magnetoencephalography Feasibility Study.",
       "title_zh": "丘脑深部脑刺激对癫痫致病网络的脑状态依赖性神经调节作用：一项深部脑刺激-脑磁图可行性研究。"
+    },
+    "43245345": {
+      "title": "Association between prenatal exposure to antiseizure medications and DNA methylation in cord blood.",
+      "title_zh": "产前接触抗癫痫药物与脐带血DNA甲基化之间的关联。"
+    },
+    "43245047": {
+      "title": "A scoping review of antiseizure medication clinical guidelines for high- and upper-middle-income countries.",
+      "title_zh": "针对高收入和中高收入国家/地区的抗癫痫药物临床指南的范围综述。"
+    },
+    "43244964": {
+      "title": "Long-term seizure outcomes for laser interstitial thermal therapy of refractory mesial temporal lobe epilepsy.",
+      "title_zh": "难治性颞叶内侧癫痫激光间质热疗的长期发作结局。"
+    },
+    "43245325": {
+      "title": "Template-Location Iterative Optimization for Removing ECG Artifacts from Deep Brain LFP Signals.",
+      "title_zh": "用于从深部脑LFP信号中去除心电图伪影的模板位置迭代优化。"
+    },
+    "43245323": {
+      "title": "From Routing to Diffusion: Process-Aware Modeling of Stimulation-Evoked Propagation in Human SEEG Networks.",
+      "title_zh": "从通路到扩散：对人类SEEG网络中刺激诱发传播的流程感知建模。"
+    },
+    "43245327": {
+      "title": "Multimodal Seizure Detection with Long-Term Ambulatory ECG and Accelerometry Data.",
+      "title_zh": "使用长期动态心电图和加速度计数据进行多模态癫痫发作检测。"
+    },
+    "43248910": {
+      "title": "Impact of stimulation intensity, clinical care, and research on battery longevity of a sensing-enabled neurostimulator; a one-year follow-up.",
+      "title_zh": "刺激强度、临床护理和研究对具备传感功能的神经刺激器电池寿命的影响：一年随访。"
+    },
+    "43247535": {
+      "title": "Digital-twin-based reinforcement learning for adaptive TEAS scheduling in perioperative sleep disturbance: a simulation study.",
+      "title_zh": "基于数字孪生的强化学习用于围手术期睡眠障碍的自适应TEAS调度：一项模拟研究。"
+    },
+    "43247523": {
+      "title": "Advances in neuromodulation for brain-muscle-joint functional remodeling in knee disorders.",
+      "title_zh": "神经调节在膝关节疾病中脑-肌肉-关节功能重塑方面的进展。"
+    },
+    "43246781": {
+      "title": "Transcutaneous auricular vagus nerve stimulation enhances the response to subsequent intermittent theta burst stimulation.",
+      "title_zh": "经皮迷走神经耳廓刺激增强了对随后间歇性θ爆发刺激的反应。"
+    },
+    "43245509": {
+      "title": "Pathophysiological basis and brain-computer interface standardization of depression and anxiety.",
+      "title_zh": "抑郁和焦虑的病理生理学基础及脑机接口标准化。"
     }
   },
   "pending": {}
