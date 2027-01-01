@@ -3275,32 +3275,39 @@
     "43254036": {
       "title": "Building, preserving, and extending body maps in somatosensory cortex.",
       "title_zh": "在体感皮层中建立、保留和扩展身体图谱。"
-    }
-  },
-  "pending": {
+    },
     "43262323": {
-      "title": "A dual-start codon module broadly controls voltage-gated sodium channel translation and shapes channelopathy-relevant excitability."
+      "title": "A dual-start codon module broadly controls voltage-gated sodium channel translation and shapes channelopathy-relevant excitability.",
+      "title_zh": "双起始密码子模块广泛控制电压门控钠通道的翻译，并塑造与通道病相关的兴奋性。"
     },
     "43262040": {
-      "title": "Automated detection of spike-and-wave discharges in genetic absence epilepsy rats using artificial intelligence."
+      "title": "Automated detection of spike-and-wave discharges in genetic absence epilepsy rats using artificial intelligence.",
+      "title_zh": "使用人工智能对遗传性失神癫痫大鼠的尖-慢波放电进行自动检测。"
     },
     "43261873": {
-      "title": "A method for obtaining epileptic brain tissue for RNA and protein analyses using electrodes from clinical stereoelectroencephalographic studies."
+      "title": "A method for obtaining epileptic brain tissue for RNA and protein analyses using electrodes from clinical stereoelectroencephalographic studies.",
+      "title_zh": "一种使用来自临床立体脑电图研究的电极来获取癫痫脑组织以进行RNA和蛋白质分析的方法。"
     },
     "43261865": {
-      "title": "Identification of functional/dissociative seizures with and without co-occurring epilepsy in electronic health records."
+      "title": "Identification of functional/dissociative seizures with and without co-occurring epilepsy in electronic health records.",
+      "title_zh": "在电子健康记录中识别伴有和不伴有癫痫共病的机能性/分离性癫痫发作。"
     },
     "43258348": {
-      "title": "Ofatumumab treatment in LGI1 antibody encephalitis with recurrent faciobrachial dystonic seizures."
+      "title": "Ofatumumab treatment in LGI1 antibody encephalitis with recurrent faciobrachial dystonic seizures.",
+      "title_zh": "奥法木单抗治疗伴有复发性面臂肌张力障碍性癫痫发作的LGI1抗体性脑炎。"
     },
     "43258346": {
-      "title": "Real-world multicenter experience with fenfluramine in developmental and epileptic encephalopathies: a retrospective cohort study."
+      "title": "Real-world multicenter experience with fenfluramine in developmental and epileptic encephalopathies: a retrospective cohort study.",
+      "title_zh": "芬氟拉明在发育性和癫痫性脑病中的真实世界多中心经验：一项回顾性队列研究。"
     },
     "43258332": {
-      "title": "Deep brain stimulation for drug-resistant temporal lobe epilepsy: A systematic review of controlled and observational evidence."
+      "title": "Deep brain stimulation for drug-resistant temporal lobe epilepsy: A systematic review of controlled and observational evidence.",
+      "title_zh": "对难治性颞叶癫痫的深部脑刺激：对对照和观察证据的系统综述。"
     },
     "43258646": {
-      "title": "Frontal theta phase modulates asymmetric posterior neural mechanisms of spatial attention."
+      "title": "Frontal theta phase modulates asymmetric posterior neural mechanisms of spatial attention.",
+      "title_zh": "额叶θ相位调节空间注意力的不对称后部神经机制。"
     }
-  }
+  },
+  "pending": {}
 }

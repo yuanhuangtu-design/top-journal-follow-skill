@@ -4,7 +4,7 @@
     "target_edat": "2026-12-31",
     "pipeline": "PubMed E-utilities",
     "source": "NCBI PubMed（GitHub Actions 定时抓取）",
-    "generated_at": "2027-01-01 01:58:00",
+    "generated_at": "2027-01-01 03:52:35",
     "strategy_version": "2026-12-01-neuroscience-topics-v1",
     "priority_note": "自动相关度仅作推荐；必读由读者判断",
     "search_complete": true,
@@ -26,36 +26,27 @@
       "reading_topics_pending": 2
     },
     "title_translation_diag": {
-      "status": "partial",
-      "missing_title_pmids": [
-        "43262323",
-        "43262040",
-        "43261873",
-        "43261865",
-        "43258348",
-        "43258346",
-        "43258332",
-        "43258646"
-      ],
-      "pending_titles": 8,
-      "cached_titles": 819
+      "status": "ok",
+      "missing_title_pmids": [],
+      "pending_titles": 0,
+      "cached_titles": 827
     },
     "feishu_diag": {
-      "status": "ok",
+      "status": "empty",
       "stage": "complete",
       "searched": 25,
-      "created": 8,
-      "expected": 8,
+      "created": 0,
+      "expected": 0,
       "verified": true,
       "candidates": 25,
       "author_field": "作者（Community）",
-      "dedup_skipped": 17,
-      "authors_verified": 8,
-      "reading_topics_verified": 8,
+      "dedup_skipped": 25,
+      "authors_verified": 0,
+      "reading_topics_verified": 0,
       "classifications_updated": 0,
       "rankings_updated": 0,
-      "titles_updated": 0,
-      "missing_titles": 8,
+      "titles_updated": 8,
+      "missing_titles": 0,
       "closed_loop_papers": 193,
       "closed_loop_missing_titles": 0,
       "pending": 0
@@ -272,7 +263,7 @@
       "index": 1,
       "pmid": "43262323",
       "title": "A dual-start codon module broadly controls voltage-gated sodium channel translation and shapes channelopathy-relevant excitability.",
-      "title_zh": "",
+      "title_zh": "双起始密码子模块广泛控制电压门控钠通道的翻译，并塑造与通道病相关的兴奋性。",
       "journal": "The Journal of clinical investigation",
       "iso_journal": "J Clin Invest",
       "authors": [
@@ -298,7 +289,7 @@
       "first_seen": "2027-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43262323/",
       "abstract": "Voltage-gated Na+ (NaV) channels, encoded by SCN-family genes, are essential for electrical excitability, and pathogenic mutations in SCN genes cause a broad spectrum of life-threatening channelopathies. We discovered that nearly all SCN genes harbor an ultra-conserved CAGGATG sequence element located proximally upstream of their canonical ATG start codons. This element functioned as an alternative translation initiation site (altATG) that repressed downstream NaV channel translation. Ribosome profiling and mutational analyses supported translation of the alternative open reading frames (ORFs) in most SCN family genes, potentially producing eight microproteins with varying possible functions. AltATG mutations universally increased translation of downstream NaV channel ORFs. Notably, we found rare human SCN altATG mutations in individuals exhibiting phenotypes consistent with NaV channel gain-of-function (e.g. QTc prolongation and epilepsy for SCN5A and SCN3A respectively). To assess causality, we generated knock-in mice harboring a human SCN5A altATG mutation, which exhibited enhanced NaV1.5 protein and Na+ current densities (peak and late), along with increased cardiac conduction and arrhythmia susceptibility. Overall, our study revealed a conserved dual-start codon regulatory architecture that broadly controls NaV channel expression across excitable systems and identified altATG-disrupting variants as a mechanism for altering NaV channel dosage with potential relevance to channelopathies.",
-      "abstract_zh": "",
+      "abstract_zh": "由SCN家族基因编码的电压门控Na+（NaV）通道对于电兴奋性至关重要，而SCN基因的致病性突变会导致多种危及生命的通道病。我们发现，几乎所有SCN基因都含有位于其规范ATG起始密码子上游近端的超保守CAGGATG序列元件。该元件起到替代翻译起始位点（altATG）的作用，其抑制\n抑制下游NaV通道翻译。核糖体谱分析和突变分析支持大多数SCN家族基因中替代开放阅读框（ORF）的翻译，可能产生八种具有不同可能功能的微蛋白。AltATG突变普遍增加了下游NaV通道ORF的翻译。值得注意的是，我们在表现出与NaV通道相关的表型的个体中发现了罕见的人类SCN altATG突变。\n功能获得（例如，SCN5A和SCN3A分别导致QTc延长和癫痫）。为了评估因果关系，我们产生了携带人SCN5A altATG突变的敲入小鼠，这些小鼠表现出NaV1.5蛋白和Na+电流密度（峰值和后期）的增强，以及心脏传导和心律失常易感性的增加。总体而言，我们的研究揭示了一种保守的双起始密码子调控结构，该结构广泛控制NaV通道表达。\n在兴奋性系统中的表达，并确定altATG破坏性变异是改变NaV通道剂量的机制，可能与通道病有关。",
       "hit_groups": [
         "A"
       ],
@@ -338,7 +329,7 @@
       "index": 2,
       "pmid": "43262040",
       "title": "Automated detection of spike-and-wave discharges in genetic absence epilepsy rats using artificial intelligence.",
-      "title_zh": "",
+      "title_zh": "使用人工智能对遗传性失神癫痫大鼠的尖-慢波放电进行自动检测。",
       "journal": "Epilepsia open",
       "iso_journal": "Epilepsia Open",
       "authors": [
@@ -360,7 +351,7 @@
       "first_seen": "2027-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43262040/",
       "abstract": "OBJECTIVE: Scoring spike-and-wave discharges (SWDs) in preclinical studies is time-consuming and prone to interobserver variability. Existing models lack precise SWD onset and offset timepoint detection, thereby limiting their applicability. We developed a deep learning (DL) model integrating reliable SWD detection with human-level onset-offset demarcation.\nMETHODS: Our dual-model framework comprises the CWT-hybrid CNN for high-performance detection and the Attention-ResUNet that maintains strong detection capability while being faster and more efficient. The models provide alternative operating modes, while an optional combined output accommodates scoring variability. Both models were developed on GAERS using leave-one-animal-out-cross-validation and evaluated without retraining on independent GAERS recordings and cross-strain WAG/Rij datasets from two external laboratories. Performance was benchmarked against two independent human scorers, with the second scorer establishing the human interobserver agreement.\nRESULTS: In cross-validation, the CWT-hybrid CNN achieved a median F1 score of 94.7% and accuracy of 96.9% across folds. The Attention-ResUNet provided complementary performance, achieving a median specificity of 98.08% across folds. On independent GAERS recordings, the CWT-hybrid CNN, Combined, and Attention-ResUNet achieved median Cohen's kappa (κ) of 93.37% [93.12%, 94.69%], 93.53% [91.47%, 94.71%], and 92.37% [90.09%, 93.64%], and F1 scores of 95.18% [94.95%, 96.08%], 95.38% [93.26%, 96.01%], and 95.05% [92.20%, 95.32%]. The two human experts' agreement was κ = 92.84% [90.45%, 94.90%] and F1 = 94.96% [91.99%, 96.26%]. During cross-strain validation on Wistar Albino Glaxo from Rijswijk datasets, models yielded κ of 94.04% [92.64%-94.52%], 92.56% [91.22%-92.95%], and 89.91% [87.43%-91.59%], and F1 scores of 94.21% [92.68%-94.72%], 92.93% [91.33%-93.12%], and 90.33% [88.03%-92.02%], mirroring human variance of κ = 95.05% [89.18%-96.73%] and F1 = 95.25% [89.75%-96.82%].\nSIGNIFICANCE: We present an open-source dual-model DL framework achieving high agreement with expert SWD annotations. External validation using independently acquired recordings from different genetic absence epilepsy rat strains and laboratories supports model transferability without retraining under heterogeneous experimental conditions. The accompanying graphical interface enables interactive review and standardized data export for preclinical research.\nPLAIN LANGUAGE SUMMARY: Scoring SWDs, hallmark of absence seizures, manually in pre-clinical studies is a time-consuming process. We developed a model to automate SWD detection and to resolve potential disagreements among human raters arising from ambiguity in the transition zone between SWDs and the baseline EEG. We tested our model's performance by comparing it to different human scorers and using data of another absence epilepsy animal model from external laboratories. Our model demonstrates a human-expert level of performance. The model together with a graphical user interface is openly available.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：在临床前研究中对尖-慢波发放（SWD）进行评分既耗时，又容易出现观察者间差异。现有模型缺乏对SWD发作和消退时间点的精确检测，因此限制了其适用性。我们开发了一种深度学习（DL）模型，将可靠的SWD检测与人类水平的发作-消退分界相结合。\n方法：我们的双模型框架包括用于高性能检测的CWT-混合CNN。\n以及Attention-ResUNet，后者在保持强大检测能力的同时，速度更快、效率更高。这些模型提供了替代的操作模式，而可选的组合输出则可适应评分的变异性。两种模型均在GAERS上使用留一动物交叉验证法开发，并在来自两个外部实验室的独立GAERS记录和跨品系WAG/Rij数据集上未经再训练进行了评估。性能\n与两位独立的人工评分者进行了比较，第二位评分者确定了人工评分者间的一致性。\n结果：在交叉验证中，CWT-混合CNN在所有折叠中实现了94.7%的中位数F1得分和96.9%的准确率。Attention-ResUNet提供了互补性能，在所有折叠中实现了98.08%的中位数特异性。在独立的GAERS记录中，CWT-混合CNN、组合模型和Attention-ResUNet达到的\nCohen's kappa (κ) 中位数分别为 93.37% [93.12%，94.69%]、93.53% [91.47%，94.71%] 和 92.37% [90.09%，93.64%]，F1 分数分别为 95.18% [94.95%，96.08%]、95.38% [93.26%，96.01%] 和 95.05% [92.20%，95.32%]。两位人类专家的一致性为κ = 92.84% [90.45%，94.90%]，F1 = 94.96% [91.99%，96.26%]。在对来自Rijswijk数据集的Wistar Albino Glaxo进行跨品系验证期间，模型得出的κ分别为94.04% [92.64%-94.52%]、92.56% [91.22%-92.95%]\n]和89.91% [87.43%-91.59%]，F1分数为94.21% [92.68%-94.72%]、92.93% [91.33%-93.12%]和90.33% [88.03%-92.02%]，反映了人类的变异性，即κ = 95.05% [89.18%-96.73%]和F1 = 95.25% [89.75%-96.82%]。\n意义：我们提出了一种开源的双模型深度学习框架，该框架与专家SWD注释具有高度一致性。使用从不同遗传性失神癫痫大鼠品系和实验室独立获得的记录进行外部验证\n实验室支持模型在异质实验条件下无需再训练即可实现可迁移性。随附的图形界面支持交互式审核和标准化数据导出，用于临床前研究。\n浅显易懂的摘要：在临床前研究中，手动对失神癫痫的标志性表现——尖慢波发放（SWD）进行评分是一个耗时的过程。我们开发了一种模型，用于自动化SWD检测，并解决人类观察者之间可能存在的分歧，\n由于SWD与基线EEG之间过渡区域的模糊性而导致的评分者。我们通过将模型与不同的人类评分者进行比较，并使用外部实验室提供的另一种失神癫痫动物模型的数据，来测试模型的性能。我们的模型表现出人类专家水平的性能。该模型以及图形用户界面均已公开提供。",
       "hit_groups": [
         "B1",
         "EP"
@@ -407,7 +398,7 @@
       "index": 3,
       "pmid": "43261873",
       "title": "A method for obtaining epileptic brain tissue for RNA and protein analyses using electrodes from clinical stereoelectroencephalographic studies.",
-      "title_zh": "",
+      "title_zh": "一种使用来自临床立体脑电图研究的电极来获取癫痫脑组织以进行RNA和蛋白质分析的方法。",
       "journal": "Epilepsia",
       "iso_journal": "Epilepsia",
       "authors": [
@@ -441,7 +432,7 @@
       "first_seen": "2027-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43261873/",
       "abstract": "OBJECTIVE: This study was undertaken to develop a valid and practical method for obtaining brain tissue suitable for transcriptomic and proteomic analyses from tissue adhering to stereoelectroencephalographic (SEEG) electrodes, to enable investigation of the molecular mechanisms underlying chronic epilepsy.\nMETHODS: Brain tissue adhering to SEEG electrodes was collected from six patients with drug-resistant epilepsy and preprocessed in a hospital environment after electrode removal. RNA extraction was initiated immediately after sample collection, whereas samples intended for proteomic analysis were snap-frozen until further processing. Samples were categorized into three groups according to their electrophysiological profile: epileptogenic zone, propagation zone, and least involved zone. Transcriptomic and proteomic profiles were compared across electrophysiological zones and anatomical brain regions.\nRESULTS: Tissue recovered from SEEG electrodes yielded high-quality RNA and protein suitable for downstream molecular analyses. Transcriptomic and proteomic profiling demonstrated the presence of neuron- and brain-specific molecular signatures, supporting the brain-tissue origin of the collected material. Inflammatory processes were most prominently activated in the epileptogenic zone. Directional changes between zones agreed at the RNA and protein level for roughly half to two thirds of matched genes.\nSIGNIFICANCE: Tissue adhering to SEEG electrodes provides a valuable and minimally invasive source of brain material for molecular characterization of chronic epilepsy. This approach enables transcriptomic and proteomic profiling of electrophysiologically defined brain regions and may facilitate the identification of both shared and patient-specific molecular mechanisms across different epilepsy etiologies.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：本研究旨在开发一种有效且实用的方法，从粘附在立体脑电图（SEEG）电极上的组织中获取适合转录组和蛋白质组分析的脑组织，以便研究慢性癫痫的分子机制。\n方法：从6名难治性癫痫患者身上采集附着在SEEG电极上的脑组织，并在医院进行预处理。\n电极移除后的环境。RNA提取在样本采集后立即开始，而用于蛋白质组学分析的样本则在进一步处理前进行速冻。根据电生理特征，将样本分为三组：致痫区、传播区和受累最少的区域。对不同电生理区域和解剖区域的转录组和蛋白质组谱进行了比较。\n脑区。\n结果：从SEEG电极中回收的组织获得了适合下游分子分析的高质量RNA和蛋白质。转录组和蛋白质组谱分析表明存在神经元和脑特异性分子特征，证实了所收集材料的脑组织来源。炎症过程在致痫区最为显著地激活。各区域之间的方向性变化在t时刻一致。\n对于大约一半到三分之二的匹配基因，其RNA和蛋白质水平。\n意义：粘附在SEEG电极上的组织为慢性癫痫的分子表征提供了宝贵的、微创的大脑材料来源。这种方法可以对电生理学上定义的大脑区域进行转录组和蛋白质组分析，并可能有助于识别共同分子机制和患者特异性分子机制。\n不同癫痫病因。",
       "hit_groups": [
         "B1"
       ],
@@ -488,7 +479,7 @@
       "index": 4,
       "pmid": "43261865",
       "title": "Identification of functional/dissociative seizures with and without co-occurring epilepsy in electronic health records.",
-      "title_zh": "",
+      "title_zh": "在电子健康记录中识别伴有和不伴有癫痫共病的机能性/分离性癫痫发作。",
       "journal": "Epilepsia",
       "iso_journal": "Epilepsia",
       "authors": [
@@ -518,7 +509,7 @@
       "first_seen": "2027-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43261865/",
       "abstract": "OBJECTIVE: Functional/dissociative seizures (FDS) are episodic neurological symptoms commonly associated with biopsychosocial stressors. To enable studies of FDS with and without co-occurring epilepsy, we evaluated the performance of the International Classification of Diseases version 10 (ICD-10) FDS code.\nMETHODS: Patients at least 12 years old seen at the University of Pittsburgh Medical Center from 2014 through 2025 with epilepsy, FDS, or co-occurring FDS and epilepsy were included. Patients were identified from FDS clinic referrals and ICD-10 codes (F44.5 for FDS and G40 for epilepsy). We used contingency table statistics to evaluate the performance of ICD-10 codes as compared to expert annotation.\nRESULTS: We manually annotated 934 patient records (661 from FDS clinic), of which 433 had FDS (77% female, median age = 36 years), 155 had co-occurring FDS and epilepsy (81% female, median age = 34 years), 216 had epilepsy without FDS, 18 had neither FDS nor epilepsy, and 112 had uncertain diagnosis. The FDS ICD-10 code (F44.5) had a predictive value of 80% and sensitivity of 85% for FDS with or without epilepsy. When excluding FDS clinic encounters, sensitivity was 57%. Of patients with the FDS ICD-10 code (F44.5) without any subsequent epilepsy codes (G40), 71% had FDS, and 9% had co-occurring FDS and epilepsy. Simultaneous FDS and epilepsy codes had predictive value of 67% for co-occurring FDS and epilepsy but sensitivity of 43%. Alternatively, an FDS code with subsequent epilepsy codes had 34% predictive value and 66% sensitivity.\nSIGNIFICANCE: The ICD-10 code for FDS had high predictive value for FDS. Sensitivity was higher in the FDS clinic than the broader health system. An FDS code without subsequent epilepsy codes had good predictive value and moderate sensitivity for FDS alone. An FDS and epilepsy code in the same encounter had high predictive value but poor sensitivity.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：功能性/分离性癫痫发作（FDS）是通常与生物-心理-社会应激因素相关的发作性神经系统症状。为了能够对伴有和不伴有癫痫共病的FDS进行研究，我们评估了国际疾病分类第10版（ICD-10）FDS编码的性能。\n方法：2014年至2025年期间在匹兹堡大学医学中心就诊的患有癫痫、FDS或伴发癫痫的12岁及以上患者。\n包括发生FDS和癫痫的患者。患者通过FDS诊所转诊和ICD-10编码（FDS为F44.5，癫痫为G40）确定。我们使用列联表统计数据来评估ICD-10编码与专家注释相比的表现。\n结果：我们手动标注了934份患者病历（661份来自FDS诊所），其中433人患有FDS（77%为女性，中位年龄 = 36岁），155人同时患有FDS和癫痫（81%为女性，中位\n年龄 = 34 岁），216人患有癫痫但没有FDS，18人既没有FDS也没有癫痫，112人诊断不确定。对于伴有或不伴有癫痫的FDS，FDS的ICD-10编码（F44.5）的预测值为80%，敏感性为85%。在排除FDS门诊就诊后，敏感性为57%。在具有FDS ICD-10编码（F44.5）但随后未有任何癫痫编码（G40）的患者中，71%患有FDS，9%同时患有FDS和癫痫。同时患有FD\nFDS和癫痫的编码对于同时发生的FDS和癫痫具有67%的预测价值，但敏感性为43%。或者，FDS编码与随后的癫痫编码具有34%的预测价值和66%的敏感性。\n意义：FDS的ICD-10编码对FDS具有较高的预测价值。FDS诊所的敏感性高于更广泛的卫生系统。没有后续癫痫代码的FDS代码具有良好的预测价值和中等敏感性。\n仅对于FDS的特异性。在同一次就诊中，FDS和癫痫代码具有较高的预测价值，但敏感性较差。",
       "hit_groups": [
         "B1"
       ],
@@ -560,7 +551,7 @@
       "index": 5,
       "pmid": "43258348",
       "title": "Ofatumumab treatment in LGI1 antibody encephalitis with recurrent faciobrachial dystonic seizures.",
-      "title_zh": "",
+      "title_zh": "奥法木单抗治疗伴有复发性面臂肌张力障碍性癫痫发作的LGI1抗体性脑炎。",
       "journal": "Seizure",
       "iso_journal": "Seizure",
       "authors": [
@@ -619,7 +610,7 @@
       "index": 6,
       "pmid": "43258346",
       "title": "Real-world multicenter experience with fenfluramine in developmental and epileptic encephalopathies: a retrospective cohort study.",
-      "title_zh": "",
+      "title_zh": "芬氟拉明在发育性和癫痫性脑病中的真实世界多中心经验：一项回顾性队列研究。",
       "journal": "Seizure",
       "iso_journal": "Seizure",
       "authors": [
@@ -645,7 +636,7 @@
       "first_seen": "2027-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43258346/",
       "abstract": "PURPOSE: To examine the use of adjunctive fenfluramine in children with developmental and epileptic encephalopathies (DEEs), specifically Dravet syndrome (DS) and Lennox-Gastaut syndrome (LGS), and to assess its impact on seizure burden, tolerability, and safety in routine clinical practice.\nMETHODS: A multicenter retrospective study of patients with DEEs treated with fenfluramine in 5 tertiary epilepsy centers. Outcomes included the percentage change in weekly seizure frequency from baseline to the last follow-up, stratified by seizure type; treatment response, defined as patients with ≥50% motor seizure reduction/week, and adverse events (AEs).\nRESULTS: Seventy-two patients (52.7% male, mean age 10.04±5.75 years) were included. Mean duration of fenfluramine treatment was 12.44±10.16 months, with significantly longer treatment duration among patients with DS compared to those with LGS (15.37±10.85 months vs. 8.61±7.79 months, p = 0.022). Thirty-two patients (44.4%) showed ≥50% reduction in motor seizure frequency per week. The proportion of responders was 58%, 22% and 45% among patients with DS, LGS, other DEEs, respectively. Seizure worsening was documented in 9 patients. AEs were reported in 31.9% of patients, including somnolence (n = 10), decreased appetite (n = 6), valvular heart regurgitation (n = 1), gastrointestinal symptoms (n = 2), and behavioral changes (n = 4). The probability of treatment continuation remained above 40% after 45 months of treatment.\nCONCLUSIONS: The study supports the effectiveness and overall tolerability of fenfluramine in pediatric patients with DEE, with the greatest benefit observed in DS. Fenfluramine response (44%) was lower than in randomized trials, likely reflecting real-world heterogeneity and small-sample size. The safety profile was consistent with prior evidence.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：探讨芬氟拉明作为辅助药物用于治疗患有发育性和癫痫性脑病（DEE），特别是Dravet综合征（DS）和Lennox-Gastaut综合征（LGS）的儿童，并评估其在常规临床实践中对癫痫发作负担、耐受性和安全性的影响。\n方法：在5个三级癫痫中心对使用芬氟拉明治疗的DEE患者进行多中心回顾性研究。结果包括百分比c\n从基线到最后一次随访期间每周癫痫发作频率的变化（按癫痫发作类型分层）；治疗缓解（定义为运动性癫痫发作减少≥50%/周的患者）和不良事件（AE）。\n结果：纳入72例患者（52.7%为男性，平均年龄为10.04±5.75岁）。芬氟拉明治疗的平均持续时间为12.44±10.16个月，与LGS患者相比，DS患者的治疗持续时间显著更长（\n15.37±10.85个月 vs. 8.61±7.79个月，p = 0.022）。32名患者（44.4%）的每周运动性癫痫发作频率降低≥50%。DS、LGS、其他DEE患者的缓解者比例分别为58%、22%和45%。9例患者记录有癫痫发作恶化。31.9%的患者报告发生不良事件，包括嗜睡（n = 10）、食欲下降（n = 6）、心脏瓣膜返流（n = 1）、胃肠道症状\n症状（n = 2）和行为变化（n = 4）。治疗45个月后，继续治疗的概率仍高于40%。\n结论：该研究支持芬氟拉明在DEE儿科患者中的有效性和总体耐受性，其中在DS患者中观察到最大的获益。芬氟拉明的缓解率（44%）低于随机对照试验，这可能反映了真实世界的异质性和样本量小。安全性特征\n与先前的证据一致。",
       "hit_groups": [
         "B1"
       ],
@@ -687,7 +678,7 @@
       "index": 7,
       "pmid": "43258332",
       "title": "Deep brain stimulation for drug-resistant temporal lobe epilepsy: A systematic review of controlled and observational evidence.",
-      "title_zh": "",
+      "title_zh": "对难治性颞叶癫痫的深部脑刺激：对对照和观察证据的系统综述。",
       "journal": "Epilepsy research",
       "iso_journal": "Epilepsy Res",
       "authors": [
@@ -709,7 +700,7 @@
       "first_seen": "2027-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43258332/",
       "abstract": "OBJECTIVE: To characterize the clinical evidence for implanted DBS in drug-resistant temporal lobe epilepsy (TLE), separating anatomical targets, stimulation paradigms, age groups, design phases, and overlapping publications.\nMETHODS: We synthesized controlled and observational DBS reports with separable adult TLE data. Revision-stage verification preserved prior selection decisions, distinguished reports from overlapping cohorts, and separated randomized contrasts from open follow-up. Adult-only source-table derivations were identified as additional analyses. Heterogeneity and publication overlap precluded pooling.\nRESULTS: Thirty-two primary reports contribute adult TLE data; eleven companion reports provide context or linkage without a new adult denominator. Kaufmann 2021 remains awaiting classification because its complete text was unavailable. Five randomized contrasts, three nonrandom outcome contrasts and 27 descriptive report phases were appraised separately. Carryover, confounding, mixed-age reporting, heterogeneous endpoints and overlap limit interpretation.\nCONCLUSION: Published reports describe seizure reductions after DBS in selected patients with TLE, but do not establish an optimal target, stimulation paradigm or durable treatment effect. Interpretation is limited by risk of bias, overlap, missing source information and reconstruction of the historical selection flow.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：对植入式DBS治疗药物难治性颞叶癫痫（TLE）的临床证据进行描述，区分解剖靶点、刺激范式、年龄组、设计阶段和重叠的文献。\n方法：我们对具有可分离的成人颞叶癫痫（TLE）数据的对照和观察性DBS报告进行了综合分析。修订阶段的验证保留了先前的选择决定，区分了来自重叠队列的报告，并分离了r\n来自开放性随访的随机对照。仅针对成年人的源表推导被确定为附加分析。异质性和文献重叠排除了汇总的可能性。\n结果：32篇主要报告提供了成人TLE数据；11篇伴随报告提供了背景信息或关联信息，但没有新的成人分母。Kaufmann 2021仍有待分类，因为其全文无法获得。五项随机对照研究，三项非随机对照研究\n分别评估了dom结果对比和27个描述性报告阶段。残留效应、混杂因素、混合年龄报告、异质性终点和重叠限制了结果的解释。\n结论：已发表的报告描述了部分TLE患者在DBS后癫痫发作减少的情况，但并未确定最佳靶点、刺激范式或持久的治疗效果。由于存在偏倚风险、重叠、缺少来源信息，因此解释受到限制。\n以及历史选择流程的重建。",
       "hit_groups": [
         "B1"
       ],
@@ -782,7 +773,7 @@
       "first_seen": "2027-01-01",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43257492/",
       "abstract": "OBJECTIVE: Several factors have been associated with neurological outcomes in children with febrile convulsive status epilepticus (FCSE), but evidence from prospective multicenter cohorts is limited, and pre-onset clinical factors have rarely been investigated. We evaluated factors associated with neurological outcomes in pediatric FCSE, focusing on pre-seizure fasting duration.\nMETHODS: This exploratory study analyzed prospectively collected data from the multicenter Febrile Acute Convulsion and Encephalopathy registry. Children with FCSE lasting ≥30 min and normal baseline neurological function were included. The primary outcome was an unfavorable neurological outcome, defined as a worse Pediatric Cerebral Performance Category (PCPC) score at discharge than at baseline. Multivariable logistic regression evaluated the association between pre-seizure fasting duration and neurological outcomes after adjustment for previously reported clinical and laboratory prognostic factors. Natural cubic spline analysis was performed to assess potential nonlinear associations.\nRESULTS: Among 711 children, 50 (7.0%) had unfavorable neurological outcomes. Longer pre-seizure fasting duration was associated with unfavorable neurological outcomes (adjusted odds ratio 1.12 per hour; 95% confidence interval 1.04-1.21; p = .002). Prolonged seizure duration, refractory status epilepticus, and lower pH were also associated with unfavorable outcomes in multivariable analysis. Natural cubic spline analysis demonstrated a significant nonlinear association (p for nonlinearity = .020), with increasing adjusted odds at longer fasting durations. Pre-seizure fasting duration was not significantly correlated with age, seizure duration, or blood glucose.\nSIGNIFICANCE: Prolonged pre-seizure fasting was associated with unfavorable neurological outcomes after adjustment for previously reported post-onset prognostic factors. Pre-seizure fasting duration, a pre-onset clinical factor readily assessed during routine history taking, may provide useful information for early neurological risk stratification when evaluated together with acute clinical and laboratory findings.",
-      "abstract_zh": "",
+      "abstract_zh": "目的：若干因素与发热性惊厥性癫痫持续状态（FCSE）患儿的神经系统结局相关，但来自前瞻性多中心队列的证据有限，且发作前临床因素的研究甚少。我们评估了与儿童FCSE神经系统结局相关的因素，重点关注发作前禁食时长。\n方法：本探索性研究分析了前瞻性收集的数据。\na 来自多中心发热性急性惊厥和脑病登记册。纳入了FCSE持续时间≥30分钟且基线神经功能正常的儿童。主要结局是不良神经系统结局，定义为出院时的儿科脑功能分级（PCPC）评分比基线时更差。多变量Logistic回归评估了癫痫发作前禁食持续时间与神经系统结局之间的关联。\n是在对既往报道的临床和实验室预后因素进行调整后得出的。进行了自然三次样条分析，以评估潜在的非线性关联。\n结果：在711名儿童中，50名（7.0%）出现不良神经系统结局。发作前禁食时间越长，与不良神经系统结局的关联性越大（调整后的比值比为每小时1.12；95%置信区间为1.04-1.21；p = 0.002）。发作时间延长\n在多变量分析中，难治性癫痫持续状态和较低的pH值也与不良结局相关。自然三次样条分析显示出显著的非线性关联（非线性p值 = 0.020），且在禁食时间较长时，调整后的比值比增加。癫痫发作前禁食时间与年龄、癫痫发作持续时间或血糖水平无显著相关性。\n意义：长时间的癫痫发作前禁食与\n在对既往报道的发病后预后因素进行调整后，与不良神经系统结局相关。发作前禁食时间是在常规病史采集过程中易于评估的发作前临床因素，当与急性临床和实验室结果一起评估时，可能为早期神经系统风险分层提供有用的信息。",
       "hit_groups": [
         "B1"
       ],
@@ -1359,7 +1350,7 @@
       "index": 17,
       "pmid": "43258646",
       "title": "Frontal theta phase modulates asymmetric posterior neural mechanisms of spatial attention.",
-      "title_zh": "",
+      "title_zh": "额叶θ相位调节空间注意力的不对称后部神经机制。",
       "journal": "NeuroImage",
       "iso_journal": "Neuroimage",
       "authors": [
