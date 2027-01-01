@@ -1,6 +1,12 @@
 # 检索策略与运行说明
 
-当前配置版本：`2026-12-01-neuroscience-topics-v1`；2026-12-16 增加独立 EP 组，保留旧组的版本和检索进度。完整期刊名单与原始查询以 `config/daily_config.json` 为准。
+当前配置版本：`2026-12-01-neuroscience-topics-v1`；2026-12-16 增加独立 EP 组。2027-01-02仅在A组追加Science Translational Medicine（Sci Transl Med），不改全局版本，避免使无关组的检索进度指纹同时变化。完整期刊名单与原始查询以 `config/daily_config.json` 为准。
+
+## 2027-01-02 已知漏收回检
+
+- PMID 43197872（腺苷缺陷与ANT-DBS）：PubMed EDAT为2026-12-16；原A组缺少Sci Transl Med，原D组闭环限定亦不命中。补上A组期刊入口后可命中，不为此放宽D组或一般癫痫词。2026年12月，该刊的癫痫主题EDAT命中量为3篇，此样本仅用于估计新增量。
+- PMID 42685196（CSTB–SHH–EV与EPM1）：PubMed EDAT为2026-09-02；不加日期限制时原A组已命中，但早于原日报回溯起点。作为历史补遗单独处理，不把扩大全库日常回溯作为修复措施。
+- 两篇均加入A组无日期覆盖样例。历史补录日期与原始发表日期分别记录，按PMID/DOI全表查重后写入；PubMed可命中不代表历史日期已被覆盖。
 
 ## 收录范围
 
