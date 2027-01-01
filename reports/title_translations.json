@@ -3277,5 +3277,30 @@
       "title_zh": "在体感皮层中建立、保留和扩展身体图谱。"
     }
   },
-  "pending": {}
+  "pending": {
+    "43262323": {
+      "title": "A dual-start codon module broadly controls voltage-gated sodium channel translation and shapes channelopathy-relevant excitability."
+    },
+    "43262040": {
+      "title": "Automated detection of spike-and-wave discharges in genetic absence epilepsy rats using artificial intelligence."
+    },
+    "43261873": {
+      "title": "A method for obtaining epileptic brain tissue for RNA and protein analyses using electrodes from clinical stereoelectroencephalographic studies."
+    },
+    "43261865": {
+      "title": "Identification of functional/dissociative seizures with and without co-occurring epilepsy in electronic health records."
+    },
+    "43258348": {
+      "title": "Ofatumumab treatment in LGI1 antibody encephalitis with recurrent faciobrachial dystonic seizures."
+    },
+    "43258346": {
+      "title": "Real-world multicenter experience with fenfluramine in developmental and epileptic encephalopathies: a retrospective cohort study."
+    },
+    "43258332": {
+      "title": "Deep brain stimulation for drug-resistant temporal lobe epilepsy: A systematic review of controlled and observational evidence."
+    },
+    "43258646": {
+      "title": "Frontal theta phase modulates asymmetric posterior neural mechanisms of spatial attention."
+    }
+  }
 }
