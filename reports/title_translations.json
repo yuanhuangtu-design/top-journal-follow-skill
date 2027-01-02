@@ -3307,6 +3307,14 @@
     "43258646": {
       "title": "Frontal theta phase modulates asymmetric posterior neural mechanisms of spatial attention.",
       "title_zh": "额叶θ相位调节空间注意力的不对称后部神经机制。"
+    },
+    "43263394": {
+      "title": "Simultaneous tNIRS-tDCS: Exploratory Analysis of Brain Network Interaction and Cognitive Function.",
+      "title_zh": "同步tNIRS-tDCS：脑网络相互作用和认知功能的探索性分析。"
+    },
+    "43265411": {
+      "title": "KoBN-TTA: Gradient-Free Online Test-Time Adaptation for EEG-BCIs via Koopman-Guided Batch Normalization Dynamics.",
+      "title_zh": "KoBN-TTA：通过Koopman引导的批量归一化动力学实现的EEG-BCI无梯度在线测试时自适应。"
     }
   },
   "pending": {}
